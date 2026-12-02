@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { matriculaValida } from "@/lib/ead/acesso";
 import { db } from "@/lib/db";
 import {
   eadLessons,
@@ -67,6 +68,7 @@ export async function GET(
         and(
           eq(eadEnrollments.userId, payload.userId),
           eq(eadEnrollments.courseId, mod.courseId),
+          matriculaValida(),
         ),
       )
       .limit(1);

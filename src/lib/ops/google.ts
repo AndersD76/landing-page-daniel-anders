@@ -23,7 +23,8 @@ interface ContaServico {
 }
 
 function conta(): ContaServico | null {
-  const bruto = process.env.GOOGLE_SERVICE_ACCOUNT_JSON;
+  // No Railway a variável foi criada como _BASE64; aceita os dois nomes.
+  const bruto = process.env.GOOGLE_SERVICE_ACCOUNT_JSON || process.env.GOOGLE_SERVICE_ACCOUNT_JSON_BASE64;
   if (!bruto) return null;
   try {
     const json = bruto.trim().startsWith("{") ? bruto : Buffer.from(bruto, "base64").toString("utf8");

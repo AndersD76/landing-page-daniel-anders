@@ -9,6 +9,7 @@ import {
   urlsCustos,
   urlsFerramentasEHubs,
   urlsFixas,
+  urlsLoja,
   urlsServicos,
   urlsSetores,
 } from "@/data/urls";
@@ -33,6 +34,7 @@ export function GET() {
     ["sitemap-setores.xml", urlsSetores()],
     ["sitemap-cidades.xml", urlsCidades()],
     ["sitemap-alternativas.xml", urlsAlternativas()],
+    ["sitemap-loja.xml", urlsLoja()],
     ["sitemap-ferramentas.xml", urlsFerramentasEHubs()],
     ...TIPOS_SITEMAP.map((t) => [t.arquivo, urlsConteudo(t.tipo)] as [string, UrlSitemap[]]),
   ];

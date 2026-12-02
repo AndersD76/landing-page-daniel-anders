@@ -1,0 +1,680 @@
+{
+  "slug": "crie-seu-sistema-com-ia",
+  "titulo": "Crie seu sistema com IA: do papel ao app no ar",
+  "subtitulo": "Aprenda a especificar, construir, testar e publicar um app simples com assistentes de programação, sem abrir mão de qualidade e segurança.",
+  "descricao": "Um curso prático para tirar um sistema do papel usando IA como parceira de programação. Você escreve a especificação, constrói em passos pequenos com revisão e testes, cuida de segurança e LGPD e publica em hospedagem gerenciada. Sai com um projeto seu rodando e um método que serve para o próximo.",
+  "cargaHoraria": "12h",
+  "nivel": "intermediário",
+  "preco": 397,
+  "publico": "Empreendedores, profissionais técnicos e desenvolvedores iniciantes que querem tirar um app ou sistema simples do papel com assistentes de programação por IA.",
+  "prerequisito": "Estar disposto a instalar ferramentas no computador e mexer em código com a IA ajudando; não é preciso saber programar.",
+  "objetivo": "Construir, revisar, testar e publicar um sistema simples seu, usando IA com método e sem comprometer segurança nem dados pessoais.",
+  "paraQuem": [
+    "Dono de pequena empresa que tem uma ideia de sistema interno (controle de estoque, agenda, orçamentos) e quer testá-la sem depender de uma fábrica de software.",
+    "Profissional de operações, financeiro ou atendimento que quer automatizar um processo com um app próprio.",
+    "Desenvolvedor iniciante que quer usar IA com disciplina, sem aceitar código às cegas.",
+    "Empreendedor que quer validar um produto digital com um MVP antes de investir mais.",
+    "Profissional técnico (analista, suporte, infraestrutura) que quer ampliar o que entrega com apoio de IA."
+  ],
+  "naoEParaQuem": [
+    "Quem espera apertar um botão e ter um sistema complexo e seguro pronto, sem instalar nada nem revisar nada.",
+    "Quem precisa de um sistema que lida com pagamentos, dados de saúde ou grande volume de usuários sem apoio de especialistas; o curso mostra o caminho, mas esses casos pedem profissionais.",
+    "Quem busca só uma lista de ferramentas da moda: o curso ensina método, e as ferramentas mudam."
+  ],
+  "resultados": [
+    "Ao final, você consegue escrever uma especificação completa (problema, usuários, telas, dados e regras) que uma IA consegue executar.",
+    "Ao final, você consegue manter seu projeto em um repositório Git e desfazer qualquer mudança da IA que não deu certo.",
+    "Ao final, você consegue revisar o diff de uma mudança gerada por IA e apontar o que saiu do escopo, o que foi removido e o que traz risco.",
+    "Ao final, você consegue construir banco de dados, login com permissões e telas com validação no servidor, uma história por vez.",
+    "Ao final, você consegue escrever testes automatizados a partir das regras de negócio e verificar se eles realmente protegem o sistema.",
+    "Ao final, você consegue manter segredos fora do código, conferir dependências e adequar um cadastro aos princípios da LGPD.",
+    "Ao final, você consegue publicar o app em hospedagem gerenciada, com domínio, backup e monitoramento, e definir quando chamar um profissional."
+  ],
+  "ferramentas": [
+    "Um assistente de programação com IA (chat, no editor ou no terminal), com opção de plano gratuito",
+    "Editor de código",
+    "Git e um serviço de repositório",
+    "Node.js, Next.js, TypeScript e PostgreSQL (como exemplo; os conceitos valem para outras pilhas)",
+    "Serviço de hospedagem gerenciada"
+  ],
+  "faq": [
+    {
+      "pergunta": "Preciso saber programar para fazer este curso?",
+      "resposta": "Não precisa ser programador, mas precisa estar disposto a instalar ferramentas e mexer em código com a IA ajudando. Você aprende a especificar, revisar e testar. Quem já programa um pouco aproveita ainda mais. Se você nunca abriu um terminal, reserve mais tempo nas aulas do módulo 3 e use a primeira aula grátis para experimentar."
+    },
+    {
+      "pergunta": "Funciona no celular?",
+      "resposta": "Você pode assistir às aulas, ler os materiais e fazer os quizzes no celular. Para os exercícios práticos, como instalar o ambiente, rodar o projeto e usar o Git, é necessário um computador. Pense no celular como apoio para estudar e no computador como a bancada de trabalho do curso."
+    },
+    {
+      "pergunta": "Quanto tempo tenho de acesso?",
+      "resposta": "O acesso é de 12 meses a partir da matrícula. Você estuda no seu ritmo, volta às aulas quantas vezes quiser e baixa os materiais de apoio, como o modelo de especificação e os checklists. A carga horária de 12 horas considera aulas e exercícios, e cada módulo pode ser feito em uma semana."
+    },
+    {
+      "pergunta": "Tem certificado?",
+      "resposta": "Sim. Ao ser aprovado na prova final, com nota mínima de 70%, você recebe um certificado digital com código de verificação, que qualquer pessoa pode conferir. A prova tem perguntas de aplicação, e você pode refazê-la se precisar. O certificado atesta a conclusão do curso, não substitui uma formação técnica formal."
+    },
+    {
+      "pergunta": "E se eu não gostar do curso?",
+      "resposta": "A primeira aula é grátis para você experimentar o método antes de pagar. Depois da compra, há garantia de 7 dias: se o curso não for o que você esperava, basta pedir o reembolso na área \"Meus cursos\". Sem burocracia e sem precisar explicar muito. Assim você decide com segurança, vendo o conteúdo de verdade."
+    },
+    {
+      "pergunta": "As ferramentas usadas são pagas?",
+      "resposta": "O curso ensina um método que vale em qualquer ferramenta. Existem assistentes de IA, editores de código, serviços de repositório, hospedagem e banco de dados com plano gratuito, suficientes para praticar. Planos pagos podem ser úteis em projetos maiores, mas não são exigidos para fazer o curso. Confira as condições atuais no site de cada ferramenta."
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "O que a IA faz bem e onde ela quebra",
+      "descricao": "Você escreve sua primeira especificação, gera uma tela com IA e aprende a revisar o resultado antes de confiar nele.",
+      "aulas": [
+        {
+          "slug": "primeira-tela-da-especificacao-ao-codigo",
+          "titulo": "Sua primeira tela: da especificação ao código revisado",
+          "duracao": "40 min",
+          "conteudo": "<h2>O problema: pedir \"faz um sistema\" e receber um monte de código que ninguém entende</h2>\n<p>Quem testa um assistente de programação pela primeira vez costuma escrever algo como \"crie um sistema de agendamento\". A IA responde rápido, com muito código. Parece mágica. Dois dias depois, você não sabe o que ele faz, não consegue pedir ajustes sem quebrar outra coisa e não sabe se é seguro colocar no ar.</p>\n<p>O defeito não está na IA. Está no pedido. Nesta aula, que é a aula grátis, você vai fazer o caminho curto e correto: escrever uma <strong>especificação de uma tela</strong>, gerar essa tela com IA e <strong>revisar o resultado com um checklist</strong>. É o ciclo que você repetirá no curso inteiro.</p>\n<h2>O método em três passos</h2>\n<ol>\n<li><strong>Especifique.</strong> Descreva a tela em linguagem comum: quem usa, o que vê, o que faz, o que acontece quando dá errado.</li>\n<li><strong>Gere.</strong> Entregue a especificação à IA e peça uma tela pequena, de um arquivo só.</li>\n<li><strong>Revise.</strong> Abra o resultado, rode, compare com a especificação e use o checklist antes de aceitar.</li>\n</ol>\n<h3>Anatomia de uma boa especificação de tela</h3>\n<ul>\n<li><strong>Objetivo:</strong> uma frase sobre o que a pessoa consegue fazer nessa tela.</li>\n<li><strong>Quem usa:</strong> o perfil real (ex.: recepcionista de uma clínica).</li>\n<li><strong>Campos e botões:</strong> cada elemento, com tipo e se é obrigatório.</li>\n<li><strong>Regras:</strong> o que valida, o que bloqueia, o que calcula.</li>\n<li><strong>Estados:</strong> vazio, carregando, erro e sucesso.</li>\n<li><strong>Fora do escopo:</strong> o que a tela <em>não</em> faz. Isso impede a IA de inventar funções.</li>\n</ul>\n<div class=\"exemplo\">\n<p><strong>Exemplo: tela de cadastro de orçamento de uma oficina mecânica.</strong></p>\n<pre>Crie uma página única de \"Novo orçamento\" para a recepção de uma oficina.\n\nObjetivo: registrar um orçamento com cliente, veículo e itens.\nCampos: nome do cliente (obrigatório), telefone (obrigatório),\nplaca (obrigatória, formato brasileiro), lista de itens com\ndescrição e valor, e um total calculado automaticamente.\nRegras: não permitir valor negativo; não permitir salvar sem\nao menos um item; mostrar o total em reais, com vírgula.\nEstados: mensagem clara de erro em cada campo; mensagem de\nsucesso ao salvar.\nFora do escopo: login, envio por WhatsApp, impressão.\nPor enquanto, guarde os dados só na memória da página.\nUse HTML, CSS e JavaScript simples, em um único arquivo.\nAntes do código, liste em 5 linhas o que você vai fazer.</pre>\n<p>Repare no último pedido: a IA explica o plano antes de programar. Se o plano já estiver errado, você corrige antes de gastar tempo com o código.</p>\n</div>\n<h2>O que esperar da resposta</h2>\n<p>Você deve receber um plano curto e um arquivo com a página funcionando. Salve o arquivo com extensão <code>.html</code> e abra no navegador. Não é preciso instalar nada para esta aula.</p>\n<h2>O checklist de revisão rápida</h2>\n<p>Depois de abrir a tela, passe por estas perguntas, na ordem:</p>\n<ol>\n<li>Ela faz <strong>tudo</strong> o que a especificação pediu? Teste campo por campo.</li>\n<li>Ela faz <strong>algo que você não pediu</strong>? Funções extras são risco: mais código para entender e manter.</li>\n<li>O que acontece com campo vazio, texto no lugar de número e valor negativo?</li>\n<li>O total bate com a conta feita à mão? Teste com dois ou três valores.</li>\n<li>Você entende cada bloco do código, ao menos em linhas gerais? Se não, pergunte à IA: \"explique este trecho como se eu fosse leigo\".</li>\n<li>Há alguma senha, chave ou endereço de servidor escrito no código? Nesta tela não deveria haver.</li>\n</ol>\n<div class=\"callout\">\n<p><strong>Regra de ouro do curso:</strong> o código só é seu depois que você o testou e entendeu o que ele faz. A IA escreve rápido, mas quem responde pelo sistema é você.</p>\n</div>\n<h2>Por que isso importa para o resto do curso</h2>\n<p>Esta tela mínima já contém, em miniatura, os temas dos próximos módulos: especificação (módulo 2), ambiente e revisão de mudanças (módulo 3), dados e telas de verdade (módulo 4), qualidade e segurança (módulo 5) e publicação (módulo 6). Quem domina o ciclo especificar, gerar e revisar numa tela consegue repeti-lo em um sistema inteiro, uma peça de cada vez.</p>\n<div class=\"exercicio\">\n<p><strong>Exercício (30 minutos).</strong> Escolha uma tela simples do seu negócio: cadastro de cliente, lista de tarefas, calculadora de preço. Escreva a especificação com os seis itens acima, peça o plano e depois o código a um assistente de IA de sua preferência (há opções com plano gratuito). Abra o arquivo, passe pelo checklist e anote três coisas: o que veio certo, o que veio errado e o que veio a mais. Guarde essa anotação: ela vira seu primeiro registro de revisão.</p>\n</div>",
+          "material": {
+            "titulo": "Checklist de revisão rápida de uma tela gerada por IA",
+            "conteudo": "CHECKLIST DE REVISÃO RÁPIDA - TELA GERADA POR IA\n\nAntes de aceitar o código, marque cada item:\n\n[ ] A tela abre e roda sem erro.\n[ ] Todos os campos da especificação existem.\n[ ] Todos os botões fazem o que a especificação descreve.\n[ ] Nada foi acrescentado além do pedido (funções extras, menus, bibliotecas).\n[ ] Campo obrigatório vazio mostra mensagem clara.\n[ ] Texto digitado onde deveria ser número não quebra a tela.\n[ ] Valores negativos ou absurdos são tratados.\n[ ] Cálculos conferem com uma conta feita à mão (testei 3 casos).\n[ ] Mensagens de erro e sucesso estão em português e fazem sentido para o usuário.\n[ ] Não há senha, chave, token ou endereço interno escrito no código.\n[ ] Entendi o que cada bloco do código faz (ou pedi explicação à IA).\n[ ] Anotei o que veio certo, o que veio errado e o que veio a mais.\n\nPrompt para pedir explicação:\n\"Explique este código em passos numerados, em português simples, apontando onde ficam: a validação dos campos, o cálculo do total e o tratamento de erro.\""
+          }
+        },
+        {
+          "slug": "onde-a-ia-acerta-e-onde-quebra",
+          "titulo": "Onde a IA acerta e onde ela quebra no desenvolvimento",
+          "duracao": "35 min",
+          "conteudo": "<h2>O problema: confiar demais ou de menos</h2>\n<p>Há dois erros comuns com assistentes de programação. O primeiro é confiar em tudo: aceitar o código porque \"rodou\". O segundo é desconfiar de tudo e jogar fora uma ajuda enorme. Um sistema bem feito com IA exige saber <strong>onde ela é forte</strong> e <strong>onde ela costuma falhar</strong>, para dividir o trabalho com critério.</p>\n<h2>Onde a IA costuma acertar</h2>\n<ul>\n<li><strong>Tarefas pequenas e bem descritas:</strong> uma tela, uma função, um formulário, uma consulta ao banco.</li>\n<li><strong>Código repetitivo:</strong> cadastros, listas, filtros, formulários com validação.</li>\n<li><strong>Padrões conhecidos:</strong> estrutura de projeto, rotas, conexão com banco, login em arquivos de exemplo.</li>\n<li><strong>Explicar código:</strong> traduzir um trecho obscuro para português claro.</li>\n<li><strong>Sugerir testes e casos de borda</strong> em que você não pensou.</li>\n<li><strong>Converter e reformatar:</strong> mudar um trecho de uma tecnologia para outra, renomear, organizar.</li>\n</ul>\n<h2>Onde a IA costuma quebrar</h2>\n<ul>\n<li><strong>Inventar o que não existe:</strong> chamar uma função, biblioteca ou opção de configuração que não existe ou que mudou de nome.</li>\n<li><strong>Perder o contexto:</strong> em conversas longas, esquecer decisões antigas e contradizer o que já foi feito.</li>\n<li><strong>Fazer demais:</strong> reescrever arquivos inteiros quando você pediu uma mudança pequena.</li>\n<li><strong>Segurança:</strong> aceitar qualquer entrada do usuário, esquecer de checar permissões, deixar segredos no código.</li>\n<li><strong>Regras de negócio:</strong> ela não conhece seu negócio. Se a regra não está escrita, ela chuta.</li>\n<li><strong>Dizer que testou:</strong> afirmar que \"tudo funciona\" sem ter rodado nada.</li>\n</ul>\n<div class=\"callout\">\n<p>Um código que roda não é um código correto. A IA otimiza para parecer certo e rodar. Você otimiza para estar certo.</p>\n</div>\n<h2>A divisão de trabalho que funciona</h2>\n<table>\n<thead><tr><th>Você decide</th><th>A IA executa</th><th>Você confere</th></tr></thead>\n<tbody>\n<tr><td>O problema, os usuários e as regras</td><td>Rascunho de telas e código</td><td>Se a regra foi respeitada</td></tr>\n<tr><td>O tamanho de cada passo</td><td>A mudança pedida</td><td>O que mudou (o diff)</td></tr>\n<tr><td>Que dados são guardados</td><td>Estrutura do banco e consultas</td><td>Se há dado pessoal desnecessário</td></tr>\n<tr><td>Quando publicar</td><td>Configurações de publicação</td><td>Segredos, acessos, backup</td></tr>\n</tbody>\n</table>\n<div class=\"exemplo\">\n<p><strong>Exemplo: uma alucinação típica.</strong> Você pede a uma IA \"valide o CPF no cadastro usando a biblioteca de validação\". Ela escreve um import de uma biblioteca com um nome plausível. Ao rodar, o projeto acusa que o pacote não existe. Resultado possível: ela insiste e inventa outro nome. A saída correta é pedir a validação em código simples, sem biblioteca externa, ou conferir o nome do pacote no site oficial do gerenciador de pacotes antes de instalar.</p>\n<pre>Não use bibliotecas externas para isso. Escreva a validação\nde CPF em uma função pura de 15 linhas, com comentários,\ne me dê 5 casos de teste: 3 válidos e 2 inválidos.</pre>\n<p>Pedir casos de teste junto com o código permite que você verifique a resposta sem confiar na palavra da IA.</p>\n</div>\n<h2>Três hábitos que reduzem os erros</h2>\n<ol>\n<li><strong>Mudanças pequenas.</strong> Um pedido, uma mudança, um teste. Quanto menor o passo, mais fácil achar o erro.</li>\n<li><strong>Pedir o plano antes.</strong> \"Antes de alterar qualquer arquivo, liste o que pretende mudar.\" Você barra exageros cedo.</li>\n<li><strong>Verificar fora da conversa.</strong> Rodar, abrir a tela, consultar a documentação oficial. A palavra da IA não é evidência.</li>\n</ol>\n<h2>Quando a IA não resolve</h2>\n<p>Se você pediu a mesma correção três vezes e o erro continua, pare. Copie a mensagem de erro exata, descreva o que já tentou e peça hipóteses, não uma nova versão do código. Se ainda assim não sair, é um sinal para reduzir o escopo ou chamar alguém com experiência. Isso será tema da última aula do curso.</p>\n<div class=\"exercicio\">\n<p><strong>Exercício.</strong> Pegue o código gerado na aula anterior (ou gere uma tela nova) e faça um teste de estresse: peça à IA que liste cinco coisas que podem dar errado nessa tela. Depois teste você mesmo três delas. Registre em uma tabela de três colunas: o que a IA apontou, o que aconteceu de fato e se precisou de correção.</p>\n</div>"
+        },
+        {
+          "slug": "escolhendo-seu-kit-de-ferramentas-de-ia",
+          "titulo": "Chat, agente de código ou construtor de app: escolhendo seu kit",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: tanta ferramenta, qual usar?</h2>\n<p>As ferramentas de IA para programar mudam toda semana. Escolher pela moda é receita de retrabalho. Este curso ensina o método, e o método vale em qualquer ferramenta. Aqui você aprende a classificar as opções pelo <strong>tipo de trabalho</strong> que elas fazem e a montar o seu kit.</p>\n<h2>Os três tipos principais</h2>\n<h3>1. Assistente de chat</h3>\n<p>Você conversa, cola um trecho e recebe código ou explicação. Serve para aprender, tirar dúvidas, gerar uma peça isolada. Limitação: ele não enxerga o seu projeto inteiro, a menos que você cole o contexto. Você copia e cola o resultado, o que gera erro de transcrição.</p>\n<h3>2. Assistente dentro do editor ou agente no terminal</h3>\n<p>Aqui a IA lê os arquivos do seu projeto, propõe mudanças e, em alguns casos, as aplica e roda comandos. É o tipo mais produtivo para um sistema com várias telas, e também o que exige mais disciplina, porque ele altera arquivos de verdade. Por isso o módulo 3 trata de Git e revisão de mudanças.</p>\n<h3>3. Construtor de app por IA</h3>\n<p>Você descreve o app e a ferramenta monta tudo, muitas vezes já com banco e publicação. Ótimo para protótipo e validação de ideia. Cuidados: o código pode ficar preso à plataforma, você entende menos do que foi gerado e a revisão de segurança continua sendo sua responsabilidade.</p>\n<table>\n<thead><tr><th>Tipo</th><th>Melhor para</th><th>Risco principal</th></tr></thead>\n<tbody>\n<tr><td>Chat</td><td>Aprender, peças isoladas, dúvidas</td><td>Erro ao copiar e colar; falta de contexto</td></tr>\n<tr><td>Editor ou terminal</td><td>Sistema com várias partes</td><td>Mudanças grandes sem revisão</td></tr>\n<tr><td>Construtor de app</td><td>Protótipo rápido</td><td>Pouco controle e pouca compreensão do código</td></tr>\n</tbody>\n</table>\n<h2>Como escolher sem cair em moda</h2>\n<ol>\n<li><strong>Tenha opção com plano gratuito</strong> para testar antes de decidir. Procure essa informação na página oficial da ferramenta, pois as condições mudam.</li>\n<li><strong>Verifique a política de dados.</strong> Procure, nos termos da ferramenta, se o conteúdo que você envia é usado para treinar modelos e se existe configuração para desligar isso. Isto vale muito se seu projeto envolver dados de clientes.</li>\n<li><strong>Prefira código que você possa levar embora.</strong> Se a ferramenta deixa você baixar o projeto e guardá-lo em seu próprio repositório, a troca de ferramenta depois é possível.</li>\n<li><strong>Troque quando fizer sentido.</strong> O método (especificação, mudança pequena, revisão, teste) funciona em todas.</li>\n</ol>\n<div class=\"callout\">\n<p><strong>Segurança desde já:</strong> nunca cole em uma IA senhas, chaves de acesso, dados pessoais reais de clientes ou documentos internos sem avaliar a política da ferramenta. Para desenvolver, use dados de mentira (nome \"Cliente Teste\", CPF fictício).</p>\n</div>\n<h2>O kit mínimo para este curso</h2>\n<ul>\n<li>Um assistente de IA, de qualquer tipo, para conversar e gerar código.</li>\n<li>Um editor de código (existem opções gratuitas e muito usadas).</li>\n<li>Git instalado e uma conta em um serviço de repositório (módulo 3).</li>\n<li>Um runtime para executar o projeto no seu computador. Nos exemplos, usamos Node.js com Next.js e TypeScript, e o banco PostgreSQL. Eles são exemplos: se você preferir outra pilha, os conceitos são os mesmos.</li>\n</ul>\n<div class=\"exemplo\">\n<p><strong>Exemplo: decidindo para uma loja de peças.</strong> A dona quer um painel interno para controlar encomendas. Ela não precisa de algo pronto em um dia, e quer manter o código. Escolha provável: assistente no editor, com projeto salvo em repositório próprio. Se ela só quisesse testar se a equipe usaria um painel, um construtor de app para protótipo descartável bastaria.</p>\n</div>\n<h2>Pergunta de controle antes de começar qualquer projeto</h2>\n<pre>Estou construindo [descreva em 1 frase]. Tenho [seu nível].\nQuero manter o código sob meu controle e ir publicando aos\npoucos. Com que tipo de ferramenta de IA devo começar e que\nriscos devo vigiar? Responda em 8 linhas.</pre>\n<p>Use a resposta como ponto de partida, não como sentença. Confirme informações sobre ferramentas no site oficial delas.</p>\n<div class=\"exercicio\">\n<p><strong>Exercício.</strong> Monte sua ficha de ferramentas: escreva quais tipos você vai usar neste curso, por quê, onde conferiu a política de dados de cada uma e qual é o plano B se uma delas deixar de atender. Instale o editor e confirme que consegue abrir uma pasta de projeto nele.</p>\n</div>"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Você pediu uma pequena mudança num botão e a IA reescreveu cinco arquivos. Qual é a melhor reação?",
+          "alternativas": [
+            "Aceitar, porque a IA sabe o que faz.",
+            "Apagar o projeto e começar do zero.",
+            "Pedir de novo a mudança isolada, limitando os arquivos que ela pode tocar, e revisar o que mudou.",
+            "Pedir à IA que garanta que não há erros."
+          ],
+          "correta": 2,
+          "explicacao": "Mudanças pequenas e revisáveis são a base do método. Reescritas grandes escondem erros e dificultam voltar atrás."
+        },
+        {
+          "pergunta": "Qual item NÃO faz parte de uma boa especificação de tela?",
+          "alternativas": [
+            "O nome da biblioteca de cores preferida da IA.",
+            "Os estados de erro e sucesso.",
+            "O que a tela não faz (fora do escopo).",
+            "As regras de validação dos campos."
+          ],
+          "correta": 0,
+          "explicacao": "A especificação descreve objetivo, campos, regras, estados e limites. Detalhes de implementação ficam para depois."
+        },
+        {
+          "pergunta": "A IA importou um pacote que o projeto não encontra. O que fazer primeiro?",
+          "alternativas": [
+            "Instalar qualquer pacote com nome parecido.",
+            "Pedir que a IA tente de novo até funcionar.",
+            "Ignorar o erro e seguir em frente.",
+            "Conferir se o pacote existe no site oficial do gerenciador de pacotes ou pedir uma solução sem biblioteca."
+          ],
+          "correta": 3,
+          "explicacao": "A IA pode inventar nomes de pacotes. Instalar às cegas também é risco de segurança. Confirme a existência na fonte oficial."
+        },
+        {
+          "pergunta": "Para testar o sistema, que tipo de dado você deve colar na IA?",
+          "alternativas": [
+            "Clientes reais, para ficar mais realista.",
+            "Dados fictícios, como Cliente Teste e CPF de exemplo.",
+            "A senha do banco, para ela conectar.",
+            "Qualquer dado, desde que a IA prometa sigilo."
+          ],
+          "correta": 1,
+          "explicacao": "Dados pessoais e segredos não devem ir a uma IA sem avaliar a política da ferramenta. Dados fictícios resolvem o desenvolvimento."
+        }
+      ]
+    },
+    {
+      "titulo": "Especificação antes do código",
+      "descricao": "Você transforma uma ideia em problema, usuários, telas, dados, regras e um MVP, escritos de forma que a IA consiga executar.",
+      "aulas": [
+        {
+          "slug": "problema-usuarios-e-mvp",
+          "titulo": "Problema, usuários e o menor produto que resolve",
+          "duracao": "35 min",
+          "conteudo": "<h2>O problema: começar pelo código e descobrir tarde que ninguém precisava daquilo</h2>\n<p>Com IA, gerar telas é tão rápido que dá vontade de pular o planejamento. O custo aparece depois: um sistema grande, cheio de funções que ninguém usa, difícil de manter e ainda sem resolver a dor original. Quanto mais barato é produzir código, mais valioso é decidir <strong>o que não construir</strong>.</p>\n<h2>Passo 1: escreva o problema em uma frase</h2>\n<p>Use este molde: <em>\"[Quem] tem dificuldade de [fazer o quê] porque [causa], e hoje resolve com [gambiarra atual].\"</em></p>\n<div class=\"exemplo\">\n<p><strong>Exemplo: distribuidora de bebidas.</strong> \"Os vendedores externos têm dificuldade de saber se um produto está em estoque porque a planilha é atualizada só no fim do dia, e hoje ligam para o escritório.\"</p>\n</div>\n<p>Se você não consegue escrever isso, ainda não tem um projeto, tem uma vontade. Converse com duas ou três pessoas que vivem o problema antes de continuar.</p>\n<h2>Passo 2: defina quem usa</h2>\n<p>Liste os perfis, no máximo três para começar. Para cada um, escreva: o que faz no dia a dia, em que dispositivo trabalha (celular, computador), e o que o faria abandonar o sistema. O vendedor externo usa celular com internet instável. A pessoa do escritório usa computador. Essas diferenças mudam o desenho das telas.</p>\n<h2>Passo 3: separe o essencial do desejável</h2>\n<p>Faça uma lista de tudo que o sistema poderia fazer. Depois, classifique cada item:</p>\n<ul>\n<li><strong>Essencial:</strong> sem isso, o problema da frase não é resolvido.</li>\n<li><strong>Importante:</strong> melhora muito, mas dá para lançar sem.</li>\n<li><strong>Desejável:</strong> seria bom, fica para depois.</li>\n</ul>\n<p>O <strong>MVP</strong> (produto mínimo viável) é composto só dos essenciais. Não é um produto ruim: é o menor produto que já ajuda uma pessoa real a resolver o problema real.</p>\n<div class=\"callout\">\n<p><strong>Teste do MVP:</strong> se eu entregasse só isso para uma pessoa amanhã, ela deixaria de usar a gambiarra atual? Se sim, é MVP. Se não, falta algo essencial. Se ela diz \"legal, mas ainda preciso da planilha\", o escopo está errado.</p>\n</div>\n<h2>Passo 4: escreva o escopo e o fora de escopo</h2>\n<p>Duas listas curtas. O fora de escopo é tão importante quanto o escopo, porque é o que você cola na conversa com a IA para impedir que ela invente.</p>\n<div class=\"exemplo\">\n<p><strong>Continuação do exemplo (consulta de estoque).</strong></p>\n<pre>ESCOPO DA VERSÃO 1\n- Vendedor entra com e-mail e senha.\n- Vendedor busca produto por nome ou código.\n- Vê a quantidade disponível e a data da última atualização.\n- Pessoa do escritório atualiza quantidades por tela de cadastro.\n\nFORA DO ESCOPO (por enquanto)\n- Fazer pedido pelo sistema.\n- Integração com o programa de notas fiscais.\n- Aplicativo instalável; basta funcionar no navegador do celular.\n- Relatórios e gráficos.</pre>\n</div>\n<h2>Usando a IA como entrevistador</h2>\n<p>A IA é boa para encontrar buracos no seu raciocínio. Em vez de pedir código, peça perguntas:</p>\n<pre>Vou descrever um sistema que quero construir. NÃO escreva\ncódigo. Faça até 10 perguntas que revelem lacunas na minha\nideia: usuários, regras, casos de erro, dados. Espere minhas\nrespostas antes de sugerir qualquer coisa.\n\nProblema: [sua frase]\nUsuários: [perfis]\nEscopo da versão 1: [lista]</pre>\n<p>Responda às perguntas por escrito. Elas viram o material da especificação. Se a IA sugerir funções novas, leve ao teste do MVP: ajudam o problema original ou são distração?</p>\n<h2>Sinais de que o escopo ainda está grande</h2>\n<ul>\n<li>Você usa a palavra \"também\" mais de cinco vezes na descrição.</li>\n<li>Há mais de uma tela com a mesma função em versões diferentes.</li>\n<li>Você não sabe dizer qual tela é a primeira que alguém usaria.</li>\n<li>Pensa em \"ficar pronto em um mês\" para algo com mais de oito telas.</li>\n</ul>\n<div class=\"exercicio\">\n<p><strong>Exercício (40 minutos).</strong> Escolha o sistema que você quer construir. Escreva: a frase do problema, até três perfis de usuário, a lista de tudo que ele poderia fazer, a classificação em essencial, importante e desejável, e as duas listas de escopo e fora de escopo. Depois, rode o prompt do entrevistador e responda às perguntas. Guarde o resultado: é a primeira parte do seu documento de especificação.</p>\n</div>"
+        },
+        {
+          "slug": "telas-dados-e-regras-de-negocio",
+          "titulo": "Telas, dados e regras de negócio no papel",
+          "duracao": "40 min",
+          "conteudo": "<h2>O problema: a IA não conhece o seu negócio</h2>\n<p>Se você pedir \"cadastro de pedidos\", a IA escolherá campos, regras e fluxos prováveis, mas não necessariamente os do seu negócio. Quem tem fornecedor que dá desconto acima de certo volume, cliente com limite de crédito ou serviço que exige agendamento com 24 horas de antecedência precisa dizer isso. <strong>Regra de negócio não escrita vira chute.</strong></p>\n<h2>Desenhe as telas em lista, não em pixels</h2>\n<p>Você não precisa de ferramenta de design. Faça uma lista numerada das telas e, para cada uma, escreva o objetivo, quem acessa e que ações existem. Um rabisco no papel ajuda a conversar, mas a lista é o que a IA lê.</p>\n<ol>\n<li><strong>Entrar</strong> (todos): e-mail, senha, botão entrar, link \"esqueci a senha\".</li>\n<li><strong>Lista de produtos</strong> (vendedor e escritório): busca, tabela com nome, código, quantidade.</li>\n<li><strong>Cadastro de produto</strong> (escritório): campos, salvar, cancelar.</li>\n</ol>\n<h2>Descubra os dados</h2>\n<p>Quase todo sistema guarda \"coisas\" (entidades) que se relacionam. Pergunte: quais substantivos aparecem na minha descrição? Cada um provavelmente vira uma tabela no banco de dados. Para cada tabela, liste os campos, o tipo (texto, número, data) e se é obrigatório. Depois, defina as relações: um cliente tem vários pedidos; um pedido tem vários itens.</p>\n<div class=\"exemplo\">\n<p><strong>Exemplo: clínica de fisioterapia com agenda.</strong></p>\n<pre>ENTIDADES\nPaciente: nome (obrigatório), telefone (obrigatório),\n          data de nascimento, observações.\nProfissional: nome, especialidade.\nConsulta: paciente, profissional, data e hora, status\n          (agendada, realizada, cancelada).\n\nRELAÇÕES\nUm paciente tem várias consultas.\nUm profissional tem várias consultas.</pre>\n</div>\n<div class=\"callout\">\n<p><strong>Dados pessoais:</strong> ao listar campos, pergunte se cada um é realmente necessário. Guardar só o que precisa é um princípio da LGPD (art. 6º, inciso III, a necessidade) e ainda reduz o risco do sistema. Dados de saúde são dados pessoais sensíveis e exigem cuidado redobrado; é um caso para buscar orientação profissional antes de publicar.</p>\n</div>\n<h2>Escreva as regras de negócio como frases testáveis</h2>\n<p>Boa regra é uma frase que alguém consegue testar com \"sim\" ou \"não\". Compare:</p>\n<ul>\n<li>Fraca: \"O sistema deve controlar bem os horários.\"</li>\n<li>Boa: \"Um profissional não pode ter duas consultas no mesmo horário.\"</li>\n<li>Boa: \"Cancelamento só é permitido até 24 horas antes da consulta.\"</li>\n<li>Boa: \"Telefone aceita só números, com 10 ou 11 dígitos, incluindo DDD.\"</li>\n</ul>\n<p>Cada regra vira, mais tarde, uma validação no código e um teste automatizado. Quanto mais precisa, menos a IA precisa adivinhar.</p>\n<h2>Os casos de erro</h2>\n<p>Para cada tela, pergunte: o que acontece se o campo vier vazio? Se a pessoa clicar duas vezes? Se a conexão cair? Se o registro já existir? Anote as respostas. É aqui que sistemas amadores quebram.</p>\n<h2>Um detalhe que poupa retrabalho: nomes e formatos</h2>\n<p>Defina cedo como o sistema trata datas (dia, mês e ano, no padrão brasileiro), valores em reais (duas casas decimais) e textos como nomes e endereços. Dizer isso na especificação evita que cada tela adote um formato diferente. Defina também os estados possíveis de cada registro, como \"agendada\", \"realizada\" e \"cancelada\", e quem pode mudar de um para outro.</p>\n<h2>Prompt para revisar sua especificação</h2>\n<pre>Abaixo está a especificação do meu sistema. Aja como um\nanalista de requisitos cuidadoso. Aponte: (1) regras\nambíguas ou que não dá para testar; (2) dados que faltam\npara suportar as telas; (3) casos de erro não tratados;\n(4) campos com dados pessoais que talvez não sejam\nnecessários. Não escreva código.\n\n[cole sua especificação]</pre>\n<p>Revise as respostas com cabeça fria. A IA pode apontar problemas que não existem; use o seu conhecimento do negócio para decidir.</p>\n<div class=\"exercicio\">\n<p><strong>Exercício (45 minutos).</strong> Com o escopo da aula anterior, faça três coisas: liste as telas com objetivo e ações, desenhe a lista de entidades com campos e relações, e escreva pelo menos oito regras de negócio em frases testáveis. Marque os campos com dado pessoal e justifique cada um. Use o modelo de especificação do material desta aula para organizar tudo em um só documento.</p>\n</div>",
+          "material": {
+            "titulo": "Modelo de especificação do sistema",
+            "conteudo": "MODELO DE ESPECIFICAÇÃO - copie, preencha e entregue à IA\n\n1. NOME DO SISTEMA\n[nome curto]\n\n2. PROBLEMA (uma frase)\n[Quem] tem dificuldade de [fazer o quê] porque [causa], e hoje resolve com [gambiarra atual].\n\n3. USUÁRIOS\n- Perfil 1: [quem é], usa em [dispositivo], pode [ações], não pode [ações].\n- Perfil 2: ...\n\n4. ESCOPO DA VERSÃO 1 (MVP)\n- [item essencial]\n- [item essencial]\n\n5. FORA DO ESCOPO\n- [o que não será feito agora]\n\n6. TELAS\n1. [Nome]: objetivo, quem acessa, ações.\n2. ...\n\n7. DADOS\nEntidade [nome]: campo (tipo, obrigatório?), campo ...\nRelações: [um X tem vários Y]\nDados pessoais: [quais campos] - justificativa: [por que precisa]\n\n8. REGRAS DE NEGÓCIO (frases testáveis)\nR1. [regra]\nR2. [regra]\n\n9. CASOS DE ERRO\n- [situação] -> [o que o sistema faz]\n\n10. HISTÓRIAS DE USUÁRIO E CRITÉRIOS DE ACEITE\nComo [perfil], quero [ação] para [benefício].\nAceite: dado [situação], quando [ação], então [resultado].\n\n11. PREFERÊNCIAS TÉCNICAS (opcional)\nExemplo: Next.js com TypeScript e banco PostgreSQL. Qualquer outra pilha serve.\n\n12. INSTRUÇÕES PARA A IA\n- Faça mudanças pequenas, uma por vez.\n- Antes de alterar arquivos, liste o que pretende mudar.\n- Não adicione funções fora do escopo.\n- Não coloque senhas ou chaves no código.\n- Ao final de cada mudança, diga como eu posso testar."
+          }
+        },
+        {
+          "slug": "historias-de-usuario-e-criterios-de-aceite",
+          "titulo": "Histórias de usuário e critérios de aceite para guiar a IA",
+          "duracao": "35 min",
+          "conteudo": "<h2>O problema: a especificação está pronta, mas a IA ainda precisa de passos</h2>\n<p>Você escreveu problema, telas, dados e regras. Se entregar tudo de uma vez e pedir \"construa\", volta ao pedido grande que gera código grande. Precisa fatiar o trabalho em partes pequenas, cada uma com um jeito claro de dizer \"está pronta\". A ferramenta clássica para isso são as <strong>histórias de usuário</strong> com <strong>critérios de aceite</strong>.</p>\n<h2>A história de usuário</h2>\n<p>Um molde simples: <em>\"Como [perfil], quero [ação] para [benefício].\"</em> Ela tem uma função importante: manter o foco na pessoa e no motivo, não na tecnologia.</p>\n<ul>\n<li>Como vendedor, quero buscar um produto pelo nome para saber se há estoque sem ligar ao escritório.</li>\n<li>Como pessoa do escritório, quero atualizar a quantidade de um produto para que os vendedores vejam a informação correta.</li>\n</ul>\n<h2>Os critérios de aceite</h2>\n<p>São as condições que provam que a história está cumprida. Um formato muito útil é <em>dado, quando, então</em>:</p>\n<div class=\"exemplo\">\n<pre>História: Como vendedor, quero buscar produto por nome.\n\nAceite 1: Dado que estou logado, quando digito \"cerveja\" no\ncampo de busca, então vejo só produtos cujo nome contém\n\"cerveja\", com quantidade e data da última atualização.\n\nAceite 2: Dado que não existe produto com o texto buscado,\nquando faço a busca, então vejo a mensagem \"Nenhum produto\nencontrado\".\n\nAceite 3: Dado que não estou logado, quando abro a tela de\nbusca, então sou levado para a tela de entrada.</pre>\n</div>\n<p>Cada aceite é um teste que você pode executar à mão e, depois, automatizar. Eles também são a melhor resposta à pergunta \"a IA terminou?\".</p>\n<h2>Fatiando: a regra da fatia fina</h2>\n<p>Cada história deve poder ser construída e testada em uma sessão curta de trabalho. Se não cabe, divida. Uma boa ordem para o primeiro projeto:</p>\n<ol>\n<li>Estrutura inicial do projeto rodando com uma página de teste.</li>\n<li>Banco de dados e uma tabela principal.</li>\n<li>Uma tela de listagem com dados de exemplo.</li>\n<li>Tela de cadastro com validação.</li>\n<li>Entrada com e-mail e senha.</li>\n<li>Regras de permissão (quem pode o quê).</li>\n</ol>\n<p>Cada item é uma ou mais histórias. A IA recebe uma de cada vez, com o contexto da especificação.</p>\n<div class=\"callout\">\n<p><strong>Dica de ouro:</strong> cole sempre a especificação completa no início da conversa (ou deixe em um arquivo do projeto que a ferramenta possa ler) e peça apenas uma história por vez.</p>\n</div>\n<h2>Prompt para transformar sua especificação em backlog</h2>\n<pre>Com base na especificação abaixo, crie uma lista ordenada\nde histórias de usuário, de modo que cada uma possa ser\nconstruída e testada em até 1 hora de trabalho. Para cada\nhistória, escreva os critérios de aceite no formato\ndado/quando/então. Ordene para que o sistema fique\nutilizável o mais cedo possível. Não escreva código.\n\n[cole a especificação]</pre>\n<p>Revise a lista. Reordene se a prioridade do seu negócio for diferente. Corte o que estiver fora do MVP. Esse backlog é o seu plano de trabalho para os módulos 3 e 4.</p>\n<h2>Como entregar uma história à IA</h2>\n<p>Ao pedir uma história, informe três coisas: o texto da história, os critérios de aceite e o limite do pedido (\"altere somente os arquivos da tela de busca\"). Ao final, peça que ela diga como testar cada critério. Assim a conversa fica curta, o resultado é verificável e você sabe exatamente quando passar para a próxima.</p>\n<h2>Erros comuns ao escrever histórias</h2>\n<ul>\n<li><strong>Misturar duas ações:</strong> \"cadastrar e editar e excluir cliente\" são três histórias.</li>\n<li><strong>Critério vago:</strong> \"deve ser rápido\" não se testa. Prefira \"a lista abre sem travar com 500 registros\".</li>\n<li><strong>Esquecer o caminho infeliz:</strong> todo aceite feliz merece um aceite de erro.</li>\n<li><strong>Ignorar permissões:</strong> pergunte sempre quem pode fazer a ação.</li>\n</ul>\n<div class=\"exercicio\">\n<p><strong>Exercício (40 minutos).</strong> Gere o backlog do seu projeto com o prompt acima. Escolha as três primeiras histórias e, para cada uma, confira se os critérios de aceite estão testáveis. Reescreva os fracos. Numere as histórias (H1, H2, H3...) e guarde a lista em um arquivo de texto do projeto; no próximo módulo ele irá para o repositório.</p>\n</div>"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Seu escopo tem 25 funções. Qual critério ajuda a decidir o MVP?",
+          "alternativas": [
+            "Manter as 25, porque a IA constrói rápido.",
+            "Escolher as funções mais fáceis de programar.",
+            "Ficar só com o que, se entregue amanhã, faria a pessoa abandonar a gambiarra atual.",
+            "Pedir à IA que decida sozinha o que entra."
+          ],
+          "correta": 2,
+          "explicacao": "O MVP é o menor conjunto que já resolve o problema real. Facilidade técnica não é critério."
+        },
+        {
+          "pergunta": "Qual destas é uma boa regra de negócio?",
+          "alternativas": [
+            "Cancelamento só é permitido até 24 horas antes da consulta.",
+            "O sistema deve ser intuitivo.",
+            "O cadastro deve funcionar bem.",
+            "A agenda precisa ser organizada."
+          ],
+          "correta": 0,
+          "explicacao": "Uma boa regra é uma frase que se testa com sim ou não. As demais são vagas demais para validar ou programar."
+        },
+        {
+          "pergunta": "Para que serve a lista de 'fora do escopo' ao conversar com a IA?",
+          "alternativas": [
+            "Para enfeitar o documento.",
+            "Para esconder funções do usuário final.",
+            "Para a IA calcular o preço do projeto.",
+            "Para impedir que ela adicione funções que você não pediu."
+          ],
+          "correta": 3,
+          "explicacao": "Sem limites claros, a IA tende a fazer demais. O fora de escopo dá uma cerca ao pedido."
+        },
+        {
+          "pergunta": "Ao listar os campos de um cadastro de pacientes, qual atitude está alinhada à LGPD?",
+          "alternativas": [
+            "Coletar todos os dados possíveis, caso sejam úteis um dia.",
+            "Guardar só os dados necessários para a finalidade e justificar cada campo.",
+            "Pedir CPF, endereço e foto em todo cadastro.",
+            "Deixar a IA escolher os campos."
+          ],
+          "correta": 1,
+          "explicacao": "O princípio da necessidade (art. 6º, III) pede que se colete apenas o indispensável à finalidade."
+        }
+      ]
+    },
+    {
+      "titulo": "Ambiente e fluxo de trabalho",
+      "descricao": "Você monta o ambiente no seu computador, guarda o projeto no Git e adota o ciclo pedir, revisar o diff e testar a cada passo.",
+      "aulas": [
+        {
+          "slug": "git-e-repositorio-sua-rede-de-seguranca",
+          "titulo": "Git e repositório: sua rede de segurança contra a IA",
+          "duracao": "40 min",
+          "conteudo": "<h2>O problema: a IA mexeu em tudo e você não sabe voltar</h2>\n<p>Num agente de código ou editor com IA, a ferramenta altera arquivos de verdade. Se uma mudança estraga o projeto e você não tem como voltar, perde horas. O <strong>Git</strong> resolve isso: é um sistema que guarda o histórico do projeto, permite ver o que mudou e voltar a qualquer ponto. É a rede de segurança de quem desenvolve com IA, e vale para qualquer linguagem.</p>\n<h2>Conceitos em linguagem simples</h2>\n<ul>\n<li><strong>Repositório:</strong> a pasta do projeto com o histórico guardado.</li>\n<li><strong>Commit:</strong> um \"ponto de salvamento\" com mensagem explicando o que mudou.</li>\n<li><strong>Diff:</strong> a lista do que mudou entre dois pontos (linhas removidas e adicionadas).</li>\n<li><strong>Branch:</strong> uma linha paralela de trabalho. Você experimenta nela sem risco para a principal.</li>\n<li><strong>Repositório remoto:</strong> uma cópia do projeto em um serviço online. Funciona como backup e permite publicar.</li>\n</ul>\n<h2>O mínimo de comandos que você precisa</h2>\n<pre>git init                      # começa a guardar histórico na pasta\ngit status                    # mostra o que mudou\ngit diff                      # mostra as linhas alteradas\ngit add .                     # separa as mudanças para o commit\ngit commit -m \"mensagem\"      # salva o ponto\ngit log --oneline             # lista os pontos salvos\ngit switch -c nova-ideia      # cria uma branch para experimentar\ngit restore arquivo           # descarta mudanças não salvas de um arquivo</pre>\n<p>Se algum comando parecer confuso, peça à IA para explicar com o seu caso, mas confirme o efeito antes de rodar comandos que apagam coisas.</p>\n<h2>O arquivo que protege seus segredos: .gitignore</h2>\n<p>Alguns arquivos nunca devem ir para o repositório: senhas, chaves, arquivos de configuração local e pastas pesadas geradas automaticamente. O arquivo <code>.gitignore</code> lista o que o Git deve ignorar. Crie-o antes do primeiro commit.</p>\n<pre>.env\n.env.local\nnode_modules/\n.next/\n*.log</pre>\n<div class=\"callout\">\n<p><strong>Atenção:</strong> um segredo que foi para o histórico do Git continua lá mesmo se você apagar o arquivo depois. Se isso acontecer, considere a chave comprometida e troque-a no serviço de origem. Prevenir é bem mais simples que remediar.</p>\n</div>\n<h2>O fluxo de trabalho para cada história</h2>\n<ol>\n<li>Garanta que está tudo salvo: <code>git status</code> deve estar limpo.</li>\n<li>Crie uma branch com o nome da história (ex.: <code>h2-busca-de-produto</code>).</li>\n<li>Peça a mudança à IA, limitada à história.</li>\n<li>Veja o diff, rode, teste.</li>\n<li>Se estiver bom, faça o commit com mensagem clara. Se não, descarte e peça de novo com mais precisão.</li>\n<li>Quando a história estiver aceita, junte a branch à principal.</li>\n</ol>\n<div class=\"exemplo\">\n<p><strong>Exemplo de mensagens de commit úteis:</strong></p>\n<pre>feat: busca de produto por nome (H2)\nfix: impede quantidade negativa no cadastro (H3)\nchore: adiciona .env ao .gitignore</pre>\n<p>Mensagens assim formam uma linha do tempo legível. Daqui a seis meses, você saberá o que cada mudança fez.</p>\n</div>\n<h2>Repositório remoto e backup</h2>\n<p>Crie uma conta em um serviço de hospedagem de repositórios (existem opções com plano gratuito, inclusive para repositórios privados) e conecte seu projeto a ele. Procure, na documentação do serviço, a opção de criar um repositório e o comando para conectar o projeto local ao remoto. Mantenha o repositório <strong>privado</strong> enquanto o projeto tiver qualquer informação interna.</p>\n<h2>Peça à IA para ajudar com o Git, sem entregar o controle</h2>\n<pre>Estou trabalhando em um projeto com Git. Quero desfazer a\núltima alteração que a IA fez no arquivo cadastro.tsx, que\nainda não foi salva em commit. Explique o comando e o efeito\ndele antes de eu rodar. Não rode nada por mim.</pre>\n<div class=\"exercicio\">\n<p><strong>Exercício (40 minutos).</strong> Instale o Git (procure a página oficial de download). Crie uma pasta de projeto, rode <code>git init</code>, crie o <code>.gitignore</code> e um arquivo <code>ESPECIFICACAO.md</code> com a especificação do módulo anterior e o backlog. Faça seu primeiro commit. Em seguida, altere uma linha do arquivo, veja o <code>git diff</code>, descarte a alteração com <code>git restore</code> e confirme que o arquivo voltou ao normal. Se quiser, conecte ao repositório remoto.</p>\n</div>"
+        },
+        {
+          "slug": "ambiente-local-e-primeiro-projeto-rodando",
+          "titulo": "Ambiente local e o primeiro projeto rodando",
+          "duracao": "40 min",
+          "conteudo": "<h2>O problema: \"na minha máquina funciona\" e em lugar nenhum mais</h2>\n<p>Instalar ferramentas e fazer o projeto rodar é a parte em que muita gente desiste. Com IA, ela fica bem mais fácil, desde que você saiba o que está instalando e por quê. Nesta aula você monta um ambiente de desenvolvimento de exemplo. Usaremos <strong>Node.js, Next.js, TypeScript e PostgreSQL</strong> como exemplo. Se preferir outra pilha, o raciocínio é o mesmo.</p>\n<h2>Os componentes do ambiente</h2>\n<table>\n<thead><tr><th>Peça</th><th>Para que serve</th></tr></thead>\n<tbody>\n<tr><td>Editor de código</td><td>Onde você lê e edita os arquivos</td></tr>\n<tr><td>Node.js</td><td>Roda o projeto no seu computador e fornece o gerenciador de pacotes</td></tr>\n<tr><td>Next.js com TypeScript</td><td>Estrutura de aplicação web, com telas e rotas no servidor; TypeScript ajuda a pegar erros cedo</td></tr>\n<tr><td>PostgreSQL</td><td>Banco de dados relacional onde ficam os registros</td></tr>\n<tr><td>Git</td><td>Histórico e backup (aula anterior)</td></tr>\n</tbody>\n</table>\n<h2>Como pedir ajuda para instalar, do jeito certo</h2>\n<p>Informe seu sistema operacional e peça passos curtos, um de cada vez, com um comando para verificar se cada passo funcionou. Instruções de instalação mudam; por isso, cruze sempre com a página oficial de cada ferramenta.</p>\n<pre>Uso Windows. Quero instalar o necessário para criar um projeto\nNext.js com TypeScript. Liste os passos, um por vez. Depois de\ncada passo, me dê um comando para verificar se deu certo e o\nque devo ver na tela. Se houver uma página oficial para\nconferir, diga qual é.</pre>\n<h2>Criando e rodando o projeto</h2>\n<p>Depois da instalação, a documentação do Next.js indica o comando para criar o projeto. Procure na página oficial a seção de instalação e siga o comando indicado. Depois, entre na pasta e inicie o servidor de desenvolvimento. Abra o endereço local indicado no terminal (normalmente um endereço do próprio computador) e confira se a página inicial aparece. Esse é seu \"estado zero\": o projeto roda sem erros.</p>\n<div class=\"callout\">\n<p><strong>Faça seu primeiro commit agora.</strong> Projeto criado e rodando, tudo funcionando: é o melhor momento para salvar um ponto. Se algo quebrar depois, é para ali que você volta.</p>\n</div>\n<h2>Variáveis de ambiente: onde ficam as configurações</h2>\n<p>Senhas de banco, endereço do servidor e chaves de serviços não podem ficar escritas dentro do código. A prática comum, descrita no método chamado \"Twelve-Factor App\", é guardá-las em <strong>variáveis de ambiente</strong>. No desenvolvimento local, elas ficam em um arquivo <code>.env.local</code> que está no <code>.gitignore</code>. No servidor de produção, você as configura no painel do serviço de hospedagem.</p>\n<div class=\"exemplo\">\n<pre># arquivo .env.local (nunca vai para o Git)\nDATABASE_URL=postgresql://usuario:senha@localhost:5432/meusistema\n\n# arquivo .env.example (vai para o Git, sem valores reais)\nDATABASE_URL=</pre>\n<p>O arquivo de exemplo documenta quais variáveis o projeto precisa sem expor nenhum valor.</p>\n</div>\n<h2>O banco local</h2>\n<p>Instale o PostgreSQL pelo instalador oficial ou use um serviço de banco gerenciado com plano gratuito para desenvolvimento. Crie um banco vazio e uma senha forte e exclusiva para ele. Em seguida, guarde a URL de conexão no <code>.env.local</code>. Peça à IA para ajudar a testar a conexão com um script pequeno, usando uma tabela de teste.</p>\n<h2>Um arquivo de instruções para a IA</h2>\n<p>Muitos assistentes leem um arquivo de instruções do projeto (procure na documentação da sua ferramenta como ele se chama). Use-o para registrar regras fixas, evitando repetir tudo a cada conversa:</p>\n<pre>- Este projeto usa Next.js, TypeScript e PostgreSQL.\n- A especificação está em ESPECIFICACAO.md; siga-a.\n- Faça uma mudança pequena por vez e diga como testar.\n- Nunca escreva senhas ou chaves no código; use variáveis de\n  ambiente.\n- Não instale bibliotecas novas sem me avisar e explicar o motivo.</pre>\n<div class=\"exercicio\">\n<p><strong>Exercício (50 minutos).</strong> Instale as ferramentas, crie o projeto, rode a página inicial e faça um commit. Crie o <code>.env.example</code> e o arquivo de instruções para a IA. Se travar em algum erro, cole a mensagem exata no assistente e peça hipóteses de causa, em ordem de probabilidade, antes de tentar soluções. Anote cada problema e a solução: será o início de seu \"diário de bordo\" do projeto.</p>\n</div>"
+        },
+        {
+          "slug": "mudancas-pequenas-revisar-o-diff-e-testar",
+          "titulo": "O ciclo de trabalho: mudança pequena, diff e teste",
+          "duracao": "40 min",
+          "conteudo": "<h2>O problema: a IA entrega 400 linhas e você só aperta \"aceitar\"</h2>\n<p>É a falha mais perigosa do desenvolvimento com IA: aceitar mudanças sem ler. A velocidade da ferramenta cria a ilusão de que ler é desperdício. Mas é na leitura do que mudou que você pega os erros, a falta de validação, os arquivos tocados sem necessidade e os segredos escritos no código. O ciclo desta aula é o coração do curso.</p>\n<h2>O ciclo em cinco passos</h2>\n<ol>\n<li><strong>Pedir pequeno:</strong> uma história ou parte dela, com o limite explícito de arquivos.</li>\n<li><strong>Pedir o plano:</strong> a IA diz o que vai mudar antes de mudar.</li>\n<li><strong>Ver o diff:</strong> leia tudo que foi alterado.</li>\n<li><strong>Testar:</strong> rode e confira os critérios de aceite à mão.</li>\n<li><strong>Commit ou descarte:</strong> aceitou, salva com mensagem; não aceitou, descarta e refaz.</li>\n</ol>\n<h2>Como ler um diff sem ser programador sênior</h2>\n<p>Você não precisa entender cada linha de sintaxe. Procure sinais:</p>\n<ul>\n<li><strong>Arquivos inesperados:</strong> a mudança tocou algo fora da história? Pergunte por quê.</li>\n<li><strong>Linhas removidas que você não pediu:</strong> a IA apagou uma validação ou um trecho de segurança?</li>\n<li><strong>Textos fixos suspeitos:</strong> endereços, senhas, e-mails ou números \"mágicos\" escritos no código.</li>\n<li><strong>Bibliotecas novas:</strong> uma dependência foi adicionada? Você pediu isso?</li>\n<li><strong>Comentários como \"TODO\" ou \"simulação\":</strong> a IA deixou algo de mentira no lugar de algo real.</li>\n<li><strong>Tamanho:</strong> o diff é maior do que o necessário? Peça uma versão menor.</li>\n</ul>\n<div class=\"callout\">\n<p>Para entender um trecho que você não domina, peça: \"explique linha a linha, em português simples, o que esta mudança faz e qual risco ela traz\". Mas a conclusão é sua: a explicação da IA é uma pista, não uma prova.</p>\n</div>\n<h2>Prompts do ciclo</h2>\n<div class=\"exemplo\">\n<p><strong>Passo 1 e 2: pedir pequeno e pedir o plano.</strong></p>\n<pre>Vamos implementar a história H2 (busca de produto por nome),\nconforme ESPECIFICACAO.md. Altere somente a página de lista\nde produtos e a função de busca. Antes de editar qualquer\narquivo, liste os arquivos que pretende tocar e o que vai\nmudar em cada um. Espere minha confirmação.</pre>\n<p><strong>Passo 3: revisão assistida do diff.</strong></p>\n<pre>Aqui está o diff da última mudança. Aponte: (1) o que foi\nalterado fora do que pedi; (2) linhas removidas e por quê;\n(3) riscos de segurança; (4) casos de erro não tratados.\nSeja específico, citando o arquivo e o trecho.\n\n[cole o diff]</pre>\n</div>\n<h2>Testar a cada passo</h2>\n<p>Teste manual primeiro, na ordem dos critérios de aceite: o caminho feliz, o campo vazio, o dado inválido, o usuário sem permissão. Se algo falhar, não peça \"conserta\"; descreva: \"ao digitar X, esperava Y, mas aconteceu Z, e o terminal mostra esta mensagem\". Quanto mais exato o relato, melhor a correção. No módulo 5 você vai automatizar parte desses testes.</p>\n<h2>Um exemplo de relato de erro bem feito</h2>\n<div class=\"exemplo\">\n<pre>Na tela de cadastro de produto, digitei quantidade -5 e\ncliquei em Salvar. Esperava a mensagem \"A quantidade não pode\nser negativa\" (regra R3). O que aconteceu: o produto foi\nsalvo com -5. Nenhum erro apareceu no terminal. Mostre onde a\nvalidação deveria estar e proponha a menor correção possível.</pre>\n<p>Esse relato traz a ação, o esperado, o obtido e a regra violada. Com isso a IA tem tudo para localizar o problema sem reescrever o resto.</p>\n</div>\n<h2>Quando a IA se perde</h2>\n<ul>\n<li><strong>Três tentativas sem sucesso no mesmo erro:</strong> volte ao último commit com <code>git restore</code> ou <code>git switch</code>, e reformule o pedido em menor escala.</li>\n<li><strong>Conversa longa e contraditória:</strong> abra uma conversa nova, cole a especificação e a descrição do estado atual.</li>\n<li><strong>Soluções cada vez mais complicadas:</strong> pare e pergunte se existe um jeito mais simples.</li>\n</ul>\n<div class=\"exercicio\">\n<p><strong>Exercício (50 minutos).</strong> Implemente a primeira história do seu backlog seguindo os cinco passos. Registre no diário de bordo: o pedido, o plano da IA, o que você mudou ao ler o diff, os testes que fez e o commit. Use o checklist de revisão de código gerado por IA do material desta aula. Se o diff tiver mais de 150 linhas, tente dividir a história.</p>\n</div>",
+          "material": {
+            "titulo": "Checklist de revisão de código gerado por IA",
+            "conteudo": "CHECKLIST DE REVISÃO DE CÓDIGO GERADO POR IA\n\nUse a cada mudança, antes do commit.\n\nESCOPO\n[ ] A mudança está limitada à história pedida.\n[ ] Nenhum arquivo foi tocado sem motivo claro.\n[ ] Nenhuma função extra foi adicionada fora do escopo.\n[ ] O tamanho do diff é razoável (se passa de 150 linhas, considerei dividir).\n\nCORREÇÃO\n[ ] Rodei o projeto e testei todos os critérios de aceite.\n[ ] Testei o caminho feliz e pelo menos dois caminhos de erro.\n[ ] Os cálculos conferem com conta manual.\n[ ] Não há trechos de simulação (\"TODO\", dados de mentira, \"mock\") no lugar de lógica real.\n[ ] A IA não removeu validações ou verificações existentes.\n\nSEGURANÇA\n[ ] Nenhuma senha, chave, token ou URL com credencial no código.\n[ ] Toda entrada do usuário é validada no servidor, não só na tela.\n[ ] Telas e ações protegidas checam se a pessoa está logada e tem permissão.\n[ ] Consultas ao banco não montam texto a partir de dados digitados (uso de parâmetros).\n[ ] Mensagens de erro não expõem detalhes internos ao usuário.\n\nDEPENDÊNCIAS\n[ ] Nenhuma biblioteca nova foi adicionada sem eu aprovar.\n[ ] Conferi o nome do pacote novo na fonte oficial.\n\nDADOS PESSOAIS\n[ ] Só são coletados e guardados os campos necessários.\n[ ] Dados pessoais não aparecem em logs nem em mensagens de erro.\n\nENTENDIMENTO E REGISTRO\n[ ] Entendi o que a mudança faz (ou pedi explicação).\n[ ] Escrevi uma mensagem de commit clara.\n[ ] Anotei o que aprendi no diário de bordo."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "A IA alterou um arquivo e o projeto parou de funcionar. Você ainda não fez commit. O que o Git permite fazer?",
+          "alternativas": [
+            "Nada, é preciso reinstalar tudo.",
+            "Pedir à IA que esqueça o histórico.",
+            "Ver o diff e descartar as mudanças do arquivo, voltando ao último ponto salvo.",
+            "Apagar a pasta do projeto."
+          ],
+          "correta": 2,
+          "explicacao": "Com o estado salvo em commits, você descarta as alterações indesejadas e volta ao último ponto bom."
+        },
+        {
+          "pergunta": "Onde devem ficar a senha do banco e as chaves de serviços?",
+          "alternativas": [
+            "Em variáveis de ambiente, fora do repositório, com arquivo de exemplo sem valores reais.",
+            "Escritas diretamente no código, para facilitar.",
+            "No título do commit.",
+            "Na conversa com a IA, para ela lembrar."
+          ],
+          "correta": 0,
+          "explicacao": "Segredos ficam em variáveis de ambiente (.env.local no desenvolvimento, painel do serviço em produção), e o .gitignore evita que subam ao repositório."
+        },
+        {
+          "pergunta": "Ao ler o diff, qual sinal exige investigar antes de aceitar?",
+          "alternativas": [
+            "O código usa a mesma linguagem do projeto.",
+            "A mensagem de commit está em português.",
+            "O diff tem 20 linhas.",
+            "A IA tocou um arquivo que não tem relação com a história e removeu uma validação."
+          ],
+          "correta": 3,
+          "explicacao": "Arquivos fora do escopo e remoção de validações são sinais clássicos de mudança arriscada."
+        },
+        {
+          "pergunta": "Você pediu a mesma correção três vezes e o erro continua. O que fazer?",
+          "alternativas": [
+            "Pedir uma quarta vez, com mais insistência.",
+            "Voltar ao último ponto bom, descrever o erro exato e reformular o pedido em escala menor.",
+            "Aceitar o código mesmo assim.",
+            "Desligar o computador e desistir do projeto."
+          ],
+          "correta": 1,
+          "explicacao": "Insistir gera código cada vez mais confuso. Voltar a um estado bom e reduzir o escopo costuma resolver."
+        }
+      ]
+    },
+    {
+      "titulo": "Construindo o app",
+      "descricao": "Você constrói banco de dados, login, telas e validação, uma história por vez, e aprende os erros mais comuns que a IA comete.",
+      "aulas": [
+        {
+          "slug": "banco-de-dados-modelagem-e-migracoes",
+          "titulo": "Banco de dados: modelar, criar tabelas e consultar com segurança",
+          "duracao": "45 min",
+          "conteudo": "<h2>O problema: dados guardados do jeito errado são difíceis de consertar depois</h2>\n<p>As telas mudam com facilidade. O banco de dados, não. Depois que existem centenas de registros reais, mudar a estrutura exige cuidado. Por isso vale dedicar atenção à modelagem, usando a IA como parceira, mas com a sua revisão. Os exemplos usam PostgreSQL; a lógica se aplica a outros bancos relacionais.</p>\n<h2>Do desenho à tabela</h2>\n<p>Na especificação você listou entidades, campos e relações. Agora elas viram tabelas. Cada tabela tem:</p>\n<ul>\n<li><strong>Chave primária:</strong> um identificador único para cada linha.</li>\n<li><strong>Colunas com tipo:</strong> texto, número inteiro, valor monetário, data e hora.</li>\n<li><strong>Restrições:</strong> campo obrigatório, valor único, valores permitidos.</li>\n<li><strong>Chaves estrangeiras:</strong> ligam uma tabela à outra (a consulta pertence a um paciente).</li>\n</ul>\n<div class=\"exemplo\">\n<pre>CREATE TABLE produtos (\n  id SERIAL PRIMARY KEY,\n  codigo TEXT NOT NULL UNIQUE,\n  nome TEXT NOT NULL,\n  quantidade INTEGER NOT NULL CHECK (quantidade >= 0),\n  atualizado_em TIMESTAMPTZ NOT NULL DEFAULT now()\n);</pre>\n<p>Repare que a regra \"quantidade não pode ser negativa\" está no próprio banco, com <code>CHECK</code>. Isso é uma segunda linha de defesa: mesmo que uma tela ou rota falhe, o banco recusa o dado inválido.</p>\n</div>\n<h2>Prompt para gerar o esquema, com revisão</h2>\n<pre>Com base nas entidades e regras da ESPECIFICACAO.md,\nescreva o script SQL para PostgreSQL que cria as tabelas.\nUse restrições (NOT NULL, UNIQUE, CHECK, chaves estrangeiras)\npara impor as regras de negócio que podem ser garantidas no\nbanco. Explique cada tabela em uma linha. Não insira dados\nreais; crie um segundo script com 5 registros fictícios.</pre>\n<h3>O que conferir no resultado</h3>\n<ol>\n<li>Todos os campos obrigatórios têm <code>NOT NULL</code>?</li>\n<li>Valores em dinheiro estão em tipo adequado (numérico com casas decimais fixas ou inteiro em centavos), e não em número de ponto flutuante?</li>\n<li>Há campos que guardam dado pessoal sem necessidade?</li>\n<li>Faltam índices nas colunas muito buscadas (como o código do produto)?</li>\n<li>Exclusões em cascata podem apagar dados importantes sem querer?</li>\n</ol>\n<h2>Migrações: mudar o banco com histórico</h2>\n<p>Em vez de editar o banco manualmente, o recomendado é guardar cada alteração em um arquivo numerado (uma <strong>migração</strong>), versionado no Git. Assim, qualquer pessoa, ou você mesmo em outro computador, recria o banco igual. Muitos frameworks e ferramentas de acesso a dados têm um sistema pronto de migrações; procure na documentação da sua pilha. Peça à IA para usar a ferramenta de migração da pilha escolhida.</p>\n<div class=\"callout\">\n<p><strong>Regra de ouro:</strong> nunca rode, em um banco com dados reais, um script gerado por IA sem lê-lo e sem ter backup. Comandos como <code>DROP</code> e <code>DELETE</code> sem condição apagam tudo.</p>\n</div>\n<h2>Consultas seguras: nunca monte SQL com texto digitado</h2>\n<p>Uma das falhas de segurança mais clássicas é a <strong>injeção de SQL</strong>: o sistema monta a consulta juntando o texto digitado pelo usuário, e alguém escreve um comando no campo de busca. A defesa é usar consultas <strong>parametrizadas</strong>, em que o banco recebe a consulta e os valores separados.</p>\n<pre>-- ERRADO: concatena o que o usuário digitou\nconst sql = \"SELECT * FROM produtos WHERE nome = '\" + nome + \"'\";\n\n-- CERTO: parâmetro separado do texto da consulta\nconst sql = \"SELECT * FROM produtos WHERE nome = $1\";\nconst resultado = await db.query(sql, [nome]);</pre>\n<p>Quando revisar o código da IA, procure por consultas montadas com soma de textos ou interpolação de variáveis e peça a troca por parâmetros. A OWASP, organização de segurança de aplicações, descreve esse risco em sua lista de principais riscos.</p>\n<h2>Dados de teste separados dos reais</h2>\n<p>Mantenha um banco de desenvolvimento com dados fictícios e outro de produção. Nunca copie dados reais de clientes para testar com a IA.</p>\n<div class=\"exercicio\">\n<p><strong>Exercício (50 minutos).</strong> Gere o esquema do seu projeto com o prompt acima. Revise com a lista de cinco pontos. Crie o banco local, aplique o script e insira os dados fictícios. Escreva uma consulta que respeite uma regra de negócio (por exemplo, listar produtos com quantidade zero) usando parâmetros. Faça o commit do script de criação e do <code>.env.example</code>.</p>\n</div>"
+        },
+        {
+          "slug": "login-senhas-e-permissoes",
+          "titulo": "Login, senhas e permissões sem inventar moda",
+          "duracao": "40 min",
+          "conteudo": "<h2>O problema: autenticação feita à mão costuma ter furos</h2>\n<p>Quase todo sistema precisa saber quem está usando e o que essa pessoa pode fazer. É também uma das partes mais delicadas: erros aqui expõem dados de todos. A IA escreve login com facilidade, mas pode produzir versões inseguras que parecem funcionar. A regra de ouro: <strong>não invente a sua própria criptografia nem o seu próprio esquema de sessão</strong>. Use soluções consolidadas.</p>\n<h2>Os conceitos</h2>\n<ul>\n<li><strong>Autenticação:</strong> provar quem você é (e-mail e senha, link por e-mail, conta de outro serviço).</li>\n<li><strong>Sessão:</strong> o estado \"logado\" que dura enquanto a pessoa usa o sistema.</li>\n<li><strong>Autorização:</strong> decidir o que cada pessoa pode fazer (o vendedor consulta, o escritório edita).</li>\n</ul>\n<h2>Regras que não se negociam para senhas</h2>\n<ol>\n<li><strong>Nunca guarde a senha em texto aberto.</strong> Guarde apenas o <em>hash</em> produzido por um algoritmo próprio para senhas, com a biblioteca recomendada pela pilha. Se o banco vazar, as senhas originais não estão lá.</li>\n<li><strong>Nunca escreva o seu próprio algoritmo de hash ou de criptografia.</strong> Use a biblioteca padrão da pilha.</li>\n<li><strong>Nunca envie a senha de volta</strong> em respostas do sistema ou em logs.</li>\n<li><strong>Use sempre conexão segura (HTTPS)</strong> em produção. Provedores de hospedagem gerenciada oferecem isso.</li>\n<li><strong>Exija tamanho mínimo e limite tentativas</strong> de login para dificultar tentativas em massa.</li>\n</ol>\n<div class=\"callout\">\n<p>Se o seu projeto não precisa guardar senhas, não guarde. Use um serviço de autenticação gerenciado ou entrada por link enviado ao e-mail. Menos coisa para você proteger.</p>\n</div>\n<h2>Peça a solução madura, não a artesanal</h2>\n<div class=\"exemplo\">\n<pre>Preciso de login por e-mail e senha para meu projeto\nNext.js com PostgreSQL. NÃO escreva criptografia nem sessão\ndo zero. Sugira duas abordagens consolidadas (uma biblioteca\nde autenticação ou um serviço gerenciado), compare em tabela\nos prós e contras para um sistema pequeno e diga onde conferir\na documentação oficial de cada uma. Só depois eu escolho.</pre>\n<p>Escolhida a abordagem, peça a implementação em etapas pequenas: primeiro a tela de entrada, depois a sessão, depois a proteção das rotas.</p>\n</div>\n<h2>Autorização: verifique no servidor, sempre</h2>\n<p>Um erro frequente: a tela esconde o botão \"excluir\" para quem não é administrador, mas a rota do servidor aceita o pedido de qualquer pessoa logada. Esconder botão não é proteção. <strong>Toda ação sensível precisa ser verificada no servidor</strong>: a pessoa está logada? Tem o perfil necessário? O registro pertence a ela?</p>\n<table>\n<thead><tr><th>Ação</th><th>Vendedor</th><th>Escritório</th><th>Administrador</th></tr></thead>\n<tbody>\n<tr><td>Consultar produtos</td><td>Sim</td><td>Sim</td><td>Sim</td></tr>\n<tr><td>Editar quantidade</td><td>Não</td><td>Sim</td><td>Sim</td></tr>\n<tr><td>Cadastrar usuários</td><td>Não</td><td>Não</td><td>Sim</td></tr>\n</tbody>\n</table>\n<p>Faça uma tabela assim para o seu projeto e entregue à IA como regra. Depois, teste cada célula da tabela: entre com cada perfil e tente fazer o que não pode.</p>\n<h2>Recuperação de senha e contas de funcionários</h2>\n<p>Dois pontos que a IA costuma tratar de forma superficial. O primeiro é a recuperação de senha: o link enviado por e-mail deve expirar em pouco tempo, valer uma única vez e nunca revelar se um e-mail existe ou não no sistema (\"se o e-mail estiver cadastrado, enviaremos instruções\"). O segundo é o desligamento de pessoas: quando um funcionário sai da empresa, o acesso dele precisa ser desativado no mesmo dia. Inclua uma tela ou procedimento para isso já na primeira versão.</p>\n<h2>Teste de intrusão caseiro</h2>\n<ol>\n<li>Tente abrir uma tela protegida sem estar logado, digitando o endereço direto.</li>\n<li>Entre como vendedor e tente acessar o endereço da tela do administrador.</li>\n<li>Se há IDs na URL, troque o número e veja se aparece dado de outra pessoa.</li>\n<li>Erre a senha várias vezes e veja se existe algum limite ou aviso.</li>\n</ol>\n<div class=\"exercicio\">\n<p><strong>Exercício (45 minutos).</strong> Escreva a tabela de permissões do seu sistema. Peça à IA as duas abordagens de autenticação e escolha uma. Implemente a história de entrada com e-mail e senha em passos pequenos, usando o ciclo do módulo 3. Rode o teste de intrusão caseiro e registre cada resultado. Corrija o que falhar antes de fazer o commit.</p>\n</div>"
+        },
+        {
+          "slug": "telas-validacao-e-erros-comuns-da-ia",
+          "titulo": "Telas, validação e os erros que a IA mais comete",
+          "duracao": "45 min",
+          "conteudo": "<h2>O problema: o sistema funciona na demonstração e quebra com o uso real</h2>\n<p>Telas bonitas e cheias de dados de exemplo enganam. O uso real traz campos vazios, textos enormes, cliques duplos, conexão que cai e pessoas que fazem o que ninguém imaginou. Esta aula junta telas, validação e uma lista dos erros mais frequentes que assistentes de código cometem, para você aprender a identificá-los.</p>\n<h2>Validação em duas camadas</h2>\n<ul>\n<li><strong>Na tela:</strong> melhora a experiência. Avisa na hora que o telefone está incompleto.</li>\n<li><strong>No servidor:</strong> garante a segurança. Quem quiser pode ignorar a tela e enviar dados direto ao servidor.</li>\n</ul>\n<p>As duas são necessárias. Muitas vezes a IA valida só na tela. Sempre pergunte: \"a mesma validação existe no servidor?\". Uma boa prática é usar uma biblioteca de validação de esquemas, que descreve as regras uma única vez, e usá-la nos dois lados.</p>\n<div class=\"exemplo\">\n<pre>Implemente a história H3 (cadastro de produto). Valide no\nservidor, não apenas na tela:\n- codigo: obrigatório, até 20 caracteres, único\n- nome: obrigatório, até 120 caracteres\n- quantidade: inteiro, maior ou igual a zero\nSe a validação falhar, devolva mensagens em português por\ncampo e não grave nada. Se o código já existir, avise sem\nrevelar detalhes do banco. Mostre como testar cada caso.</pre>\n</div>\n<h2>Estados que toda tela precisa tratar</h2>\n<ol>\n<li><strong>Carregando:</strong> o que a pessoa vê enquanto os dados chegam.</li>\n<li><strong>Vazio:</strong> uma lista sem registros mostra uma orientação, não uma tela em branco.</li>\n<li><strong>Erro:</strong> mensagem clara e uma saída (\"tente novamente\").</li>\n<li><strong>Sucesso:</strong> confirmação visível de que a ação aconteceu.</li>\n<li><strong>Envio em andamento:</strong> o botão fica desativado para evitar duplo clique e registro duplicado.</li>\n</ol>\n<h2>Os erros típicos da IA e como pegá-los</h2>\n<table>\n<thead><tr><th>Erro</th><th>Como aparece</th><th>Como pegar</th></tr></thead>\n<tbody>\n<tr><td>Dados falsos no lugar de lógica real</td><td>Lista com itens fixos no código, \"mock\", \"TODO\"</td><td>Procure no diff por listas fixas; altere dados e veja se a tela muda</td></tr>\n<tr><td>Validação só na tela</td><td>Dado inválido entra se enviado direto</td><td>Teste o envio sem a tela, ou revise a rota</td></tr>\n<tr><td>Erro engolido</td><td>Falha silenciosa; tela diz \"sucesso\" mesmo sem gravar</td><td>Force um erro (banco desligado) e veja a reação</td></tr>\n<tr><td>Função ou pacote inexistente</td><td>Erro ao rodar, \"módulo não encontrado\"</td><td>Confira na documentação oficial</td></tr>\n<tr><td>Regra de negócio errada</td><td>Cálculo certo para o caso comum e errado para o limite</td><td>Teste os limites: zero, máximo, vazio</td></tr>\n<tr><td>Mudança demais</td><td>Arquivos não relacionados alterados</td><td>Leia o diff</td></tr>\n<tr><td>Segredo no código</td><td>Chave ou senha escritas em arquivo</td><td>Busque por \"password\", \"key\", \"secret\" e endereços</td></tr>\n<tr><td>Acesso sem checar permissão</td><td>Qualquer pessoa logada executa ações de administrador</td><td>Teste cada perfil</td></tr>\n</tbody>\n</table>\n<div class=\"callout\">\n<p><strong>Teste do erro forçado:</strong> desligue o banco de dados local e use a tela. Um sistema bem feito mostra uma mensagem amigável e não despeja trechos de código, nomes de tabelas ou caminhos de arquivos na cara do usuário.</p>\n</div>\n<h2>Acessibilidade e celular</h2>\n<p>Peça telas que funcionem no celular (layout que se adapta à largura) e com rótulos claros nos campos, contraste adequado e uso por teclado. Teste abrindo o sistema em um celular real ou no modo de simulação do navegador. Não é luxo: seus usuários podem estar em campo, com tela pequena.</p>\n<h2>Dados pessoais nas mensagens</h2>\n<p>Revise também o que é registrado em logs e mensagens de erro. Evite que nome, CPF, telefone ou senha apareçam ali. Esse cuidado volta no módulo 5.</p>\n<div class=\"exercicio\">\n<p><strong>Exercício (55 minutos).</strong> Implemente a tela de cadastro do seu sistema com validação no servidor e na tela. Depois, aplique a tabela de erros típicos como roteiro: busque dados fixos no código, envie um dado inválido sem passar pela tela, desligue o banco e use o sistema, e teste os valores limite. Corrija o que encontrar e registre, no diário de bordo, quantos desses oito erros apareceram.</p>\n</div>",
+          "material": {
+            "titulo": "Roteiro de prompts para construir o app, uma história por vez",
+            "conteudo": "ROTEIRO DE PROMPTS - CONSTRUINDO O APP\n\nCole a especificação no início da conversa (ou deixe em ESPECIFICACAO.md no projeto).\n\n1) PEDIR O PLANO\n\"Vamos implementar a história [H#]: [texto]. Critérios de aceite: [lista]. Altere somente [arquivos/áreas]. Antes de editar, liste o que vai mudar. Espere minha confirmação.\"\n\n2) PEDIR A IMPLEMENTAÇÃO\n\"Confirmo o plano. Implemente. Não adicione nada fora do escopo. Não instale bibliotecas novas sem me avisar. Ao final, diga como testar cada critério de aceite.\"\n\n3) REVISAR O DIFF\n\"Aqui está o diff. Aponte o que foi alterado fora do que pedi, linhas removidas, riscos de segurança e casos de erro não tratados. Cite arquivo e trecho.\"\n\n4) RELATAR UM ERRO\n\"Ao fazer [ação], esperava [resultado], mas aconteceu [resultado]. Mensagem do terminal: [colar]. Regra violada: [R#]. Proponha a menor correção possível e explique a causa.\"\n\n5) CAÇAR ERROS TÍPICOS\n\"Revise o código desta história procurando: dados fixos no lugar de lógica real, validação só na tela, erros engolidos, segredos no código, consultas ao banco montadas por concatenação e ações sem checagem de permissão.\"\n\n6) SIMPLIFICAR\n\"Esta solução ficou complicada. Existe um jeito mais simples de cumprir os mesmos critérios de aceite? Compare as duas opções.\"\n\n7) ENCERRAR A HISTÓRIA\n\"Resuma em 5 linhas o que foi feito, o que foi testado e o que ficou pendente. Sugira a mensagem de commit.\""
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual é a forma segura de buscar um produto pelo nome digitado pelo usuário?",
+          "alternativas": [
+            "Juntar o texto digitado dentro da frase da consulta.",
+            "Remover aspas do texto e concatenar.",
+            "Usar consulta parametrizada, com o valor separado do texto SQL.",
+            "Confiar que a tela já validou."
+          ],
+          "correta": 2,
+          "explicacao": "Consultas parametrizadas evitam a injeção de SQL, porque o banco trata o valor como dado e não como comando."
+        },
+        {
+          "pergunta": "A tela esconde o botão 'excluir' de quem não é administrador. Isso basta?",
+          "alternativas": [
+            "Não, a permissão também precisa ser verificada no servidor.",
+            "Sim, quem não vê o botão não consegue excluir.",
+            "Sim, desde que o botão seja cinza.",
+            "Não, mas só para sistemas grandes."
+          ],
+          "correta": 0,
+          "explicacao": "Quem conhece o endereço da ação pode enviar o pedido direto. A autorização só é confiável no servidor."
+        },
+        {
+          "pergunta": "Como guardar as senhas dos usuários?",
+          "alternativas": [
+            "Em texto aberto, para recuperar quando esquecerem.",
+            "Criptografadas com um algoritmo que a IA criou para o projeto.",
+            "Em uma planilha protegida.",
+            "Como hash gerado por biblioteca própria para senhas, ou usar um serviço de autenticação gerenciado."
+          ],
+          "correta": 3,
+          "explicacao": "Nunca em texto aberto e nunca com criptografia caseira. Use hash adequado de uma biblioteca consolidada ou um serviço pronto."
+        },
+        {
+          "pergunta": "A tela mostra 'sucesso' mesmo com o banco desligado. Que erro típico é esse?",
+          "alternativas": [
+            "Segredo no código.",
+            "Erro engolido: a falha foi ignorada e o sistema afirma algo falso.",
+            "Dependência desatualizada.",
+            "Excesso de comentários."
+          ],
+          "correta": 1,
+          "explicacao": "Erros capturados e ignorados geram falsa sensação de sucesso. O teste do erro forçado revela isso."
+        }
+      ]
+    },
+    {
+      "titulo": "Qualidade e segurança",
+      "descricao": "Você cria testes automatizados, tira segredos do código, revisa dependências e adequa o cadastro à LGPD.",
+      "aulas": [
+        {
+          "slug": "testes-automatizados-com-ia",
+          "titulo": "Testes automatizados: como a IA ajuda e como não se enganar",
+          "duracao": "40 min",
+          "conteudo": "<h2>O problema: cada mudança pode quebrar o que já funcionava</h2>\n<p>Até aqui você testou à mão. Funciona no começo, mas a cada nova história cresce o risco de uma mudança estragar algo antigo, e ninguém lembra de reconferir tudo. O <strong>teste automatizado</strong> é um pequeno programa que verifica se o sistema continua fazendo o que deve. Você roda um comando e, em segundos, sabe se algo quebrou. Com IA mexendo no código, essa rede de proteção importa ainda mais.</p>\n<h2>Tipos de teste, do mais simples ao mais completo</h2>\n<ul>\n<li><strong>Teste de unidade:</strong> verifica uma função isolada. \"Dado total 100 e desconto 10%, o resultado é 90.\"</li>\n<li><strong>Teste de integração:</strong> verifica que partes trabalham juntas, como a rota que grava no banco de testes.</li>\n<li><strong>Teste de ponta a ponta:</strong> simula uma pessoa usando o sistema no navegador, clicando e digitando.</li>\n</ul>\n<p>Para um sistema pequeno, comece com testes de unidade para as regras de negócio e alguns de integração para as rotas principais. Deixe os de ponta a ponta para os fluxos críticos, como entrar e cadastrar.</p>\n<h2>Seus critérios de aceite viram testes</h2>\n<p>É aqui que o trabalho do módulo 2 rende. Cada critério \"dado, quando, então\" vira um teste. Cada regra de negócio testável vira um ou mais casos.</p>\n<div class=\"exemplo\">\n<pre>Regra R3: quantidade não pode ser negativa.\n\nEscreva testes automatizados para a função que valida o\ncadastro de produto, usando o executor de testes do projeto.\nCasos obrigatórios: quantidade 0 (aceita), quantidade 10\n(aceita), quantidade -1 (recusa com mensagem), quantidade\nvazia (recusa), texto no lugar de número (recusa).\nOs testes devem usar dados fictícios e não tocar no banco\nde produção.</pre>\n<p>Peça à IA para usar o executor de testes que a pilha já utiliza (procure na documentação do projeto; é comum existir um padrão). Evite instalar três ferramentas diferentes.</p>\n</div>\n<h2>O perigo do teste que só confirma o erro</h2>\n<p>Há uma armadilha clássica: pedir à IA que escreva o código e depois os testes <em>a partir do código</em>. O teste descreve o que o código faz, não o que ele <strong>deveria</strong> fazer. Se o código está errado, o teste passa mesmo assim. A defesa: os testes nascem da <strong>especificação</strong>, e você confere se cada um expressa uma regra do negócio.</p>\n<div class=\"callout\">\n<p><strong>Teste do teste:</strong> estrague o código de propósito (troque um \"maior ou igual\" por \"maior\") e rode os testes. Se nenhum falhar, eles não protegem nada. Depois desfaça a estragada com o Git.</p>\n</div>\n<h2>Outros vícios dos testes gerados por IA</h2>\n<ul>\n<li><strong>Testes que sempre passam:</strong> sem nenhuma verificação real (\"espera que verdadeiro seja verdadeiro\").</li>\n<li><strong>Testes dependentes da ordem ou do banco real:</strong> passam hoje, falham amanhã.</li>\n<li><strong>Muitos mocks:</strong> tudo é simulado e nada de real é testado.</li>\n<li><strong>Casos felizes demais:</strong> só entradas perfeitas, sem vazio, limites ou texto inesperado.</li>\n</ul>\n<h2>Rotina de uso</h2>\n<ol>\n<li>Antes de cada commit, rode todos os testes.</li>\n<li>Se um teste falhar, entenda o motivo antes de pedir correção. Às vezes o teste está errado, às vezes o código.</li>\n<li>Nunca peça à IA \"faça os testes passarem\" sem mais contexto: ela pode simplesmente alterar o teste ou enfraquecer a regra.</li>\n<li>Para erros achados no uso real, escreva primeiro um teste que reproduz o erro, depois corrija. O erro não volta.</li>\n</ol>\n<h2>Um prompt para descobrir lacunas</h2>\n<pre>Aqui estão a lista de regras de negócio (R1 a R8) e os\ntestes que existem hoje. Diga quais regras não têm nenhum\nteste, quais testes são fracos (sem verificação real ou\nsó com casos felizes) e proponha os casos que faltam.\nNão altere o código do sistema.</pre>\n<div class=\"exercicio\">\n<p><strong>Exercício (50 minutos).</strong> Configure o executor de testes do seu projeto (peça à IA para indicar o padrão da pilha e confira na documentação oficial). Escreva os testes para pelo menos três regras de negócio, a partir da especificação. Faça o teste do teste, estragando o código de propósito. Registre quantos testes falharam e se algum deveria ter falhado e não falhou.</p>\n</div>"
+        },
+        {
+          "slug": "segredos-acessos-e-dependencias",
+          "titulo": "Segredos fora do código, acessos mínimos e dependências sob controle",
+          "duracao": "40 min",
+          "conteudo": "<h2>O problema: o sistema funciona, mas está aberto</h2>\n<p>Segurança não é tela nem funcionalidade: é o que impede que o sistema vire problema. Pequenos negócios costumam achar que \"ninguém vai atacar a gente\". Na prática, a maioria das invasões é automatizada: robôs varrem a internet atrás de chaves expostas e sistemas desprotegidos. Aqui você vê três frentes que dá para tratar com disciplina e sem ser especialista: segredos, acessos e dependências.</p>\n<h2>1. Segredos fora do código</h2>\n<p>Segredo é tudo que dá acesso: senha de banco, chave de serviço, token de API, chave de assinatura. As regras:</p>\n<ul>\n<li>Segredos ficam em <strong>variáveis de ambiente</strong>, nunca no código nem no repositório.</li>\n<li>O <code>.gitignore</code> protege <code>.env</code>. Confira antes de cada commit com <code>git status</code>.</li>\n<li>Crie <strong>chaves diferentes</strong> para desenvolvimento e produção.</li>\n<li>Se um segredo vazar (foi parar no Git, em conversa pública, em print), <strong>troque-o imediatamente</strong> no serviço de origem. Apagar o arquivo não basta.</li>\n<li>Nunca cole segredos reais em uma IA. Use valores falsos nos exemplos.</li>\n</ul>\n<div class=\"exemplo\">\n<pre>Revise o repositório inteiro à procura de segredos\nescritos no código: senhas, chaves, tokens, URLs de conexão\ncom usuário e senha, e arquivos .env versionados. Liste cada\nocorrência com arquivo e linha. Em seguida, mostre como\ntrocar cada uma por variável de ambiente e atualizar o\n.env.example.</pre>\n<p>Procure também no histórico do Git: <code>git log -p</code> com uma busca por palavras como \"password\" e \"secret\" ajuda. Alguns serviços de repositório oferecem varredura automática de segredos; procure essa opção nas configurações de segurança.</p>\n</div>\n<h2>2. Acessos mínimos</h2>\n<p>O princípio do <strong>menor privilégio</strong>: cada pessoa ou componente recebe só o acesso de que precisa. Exemplos práticos:</p>\n<ul>\n<li>O usuário do banco de dados usado pelo sistema não precisa ser o administrador do servidor.</li>\n<li>Pessoas diferentes usam contas diferentes: nada de login compartilhado.</li>\n<li>Ative a verificação em duas etapas nas contas importantes: repositório, hospedagem, domínio, e-mail.</li>\n<li>Quando alguém sai da equipe, revogue o acesso a tudo no mesmo dia.</li>\n</ul>\n<h2>3. Dependências sob controle</h2>\n<p>Seu projeto usa dezenas de bibliotecas de terceiros, e cada uma usa outras. Cada dependência é código que você não escreveu e provavelmente não leu. Os riscos são: bibliotecas com falhas conhecidas, abandonadas ou até maliciosas (existem pacotes com nomes parecidos com os populares, criados para enganar).</p>\n<ol>\n<li><strong>Quanto menos, melhor.</strong> Se uma função simples resolve, não instale pacote.</li>\n<li><strong>Confira antes de instalar:</strong> o nome exato no site oficial do gerenciador, quem mantém, se há atualizações recentes e se é amplamente usado. A IA pode inventar nomes parecidos.</li>\n<li><strong>Use o arquivo de travamento de versões</strong> que o gerenciador gera, e o versione no Git.</li>\n<li><strong>Rode a verificação de vulnerabilidades</strong> que o gerenciador oferece (procure o comando de \"audit\" ou equivalente da sua pilha) e leia o relatório. Atualize o que for crítico, testando depois.</li>\n<li><strong>Ative alertas automáticos</strong> no serviço de repositório, se houver.</li>\n</ol>\n<div class=\"callout\">\n<p><strong>Regra para a IA:</strong> \"Não instale bibliotecas novas sem me avisar e justificar.\" Quando ela justificar, faça a verificação acima antes de aprovar.</p>\n</div>\n<h2>Um checklist de segurança de bolso</h2>\n<p>Revise a cada nova versão: nenhum segredo no repositório; permissões verificadas no servidor; entradas validadas no servidor; consultas parametrizadas; HTTPS em produção; dependências verificadas; mensagens de erro sem detalhes internos; e contas com verificação em duas etapas. A lista de riscos mais comuns de aplicações web da OWASP é uma excelente leitura de apoio.</p>\n<div class=\"exercicio\">\n<p><strong>Exercício (45 minutos).</strong> Faça uma auditoria do seu projeto. Rode o prompt de busca de segredos e corrija o que achar. Ative a verificação em duas etapas nas contas de repositório e e-mail. Rode a verificação de vulnerabilidades das dependências, anote o que apareceu e atualize o que for possível. Liste cada dependência do projeto e escreva, em uma linha, para que serve; remova as que não servem para nada.</p>\n</div>"
+        },
+        {
+          "slug": "lgpd-no-cadastro-do-seu-sistema",
+          "titulo": "LGPD no cadastro: o que o seu sistema precisa respeitar",
+          "duracao": "40 min",
+          "conteudo": "<h2>O problema: o sistema coleta dados pessoais antes de você pensar nisso</h2>\n<p>Cadastro de cliente, paciente, aluno, funcionário: quase todo sistema guarda dado pessoal. No Brasil, isso é regulado pela Lei Geral de Proteção de Dados, a <strong>Lei 13.709/2018 (LGPD)</strong>. Esta aula não substitui um advogado, mas mostra como transformar os princípios da lei em decisões concretas de projeto. Para casos delicados (dados de saúde, de crianças, grande volume), busque orientação jurídica especializada antes de publicar.</p>\n<h2>Conceitos essenciais</h2>\n<ul>\n<li><strong>Dado pessoal:</strong> informação relacionada a pessoa natural identificada ou identificável (art. 5º, I). Nome, CPF, telefone, e-mail, endereço.</li>\n<li><strong>Dado pessoal sensível:</strong> por exemplo, dado de saúde ou origem racial ou étnica (art. 5º, II), com regras mais rígidas.</li>\n<li><strong>Titular:</strong> a pessoa a quem os dados se referem.</li>\n<li><strong>Tratamento:</strong> qualquer operação com o dado: coletar, guardar, consultar, compartilhar, apagar (art. 5º, X).</li>\n</ul>\n<h2>Os princípios que viram decisões de projeto</h2>\n<p>O art. 6º lista os princípios. Os mais úteis para quem constrói um sistema:</p>\n<table>\n<thead><tr><th>Princípio</th><th>Na prática</th></tr></thead>\n<tbody>\n<tr><td>Finalidade (I)</td><td>Colete para um propósito claro e informado</td></tr>\n<tr><td>Necessidade (III)</td><td>Colete só o mínimo; cada campo precisa de justificativa</td></tr>\n<tr><td>Transparência (VI)</td><td>Diga ao titular o que faz com os dados</td></tr>\n<tr><td>Segurança (VII)</td><td>Proteja contra acesso indevido e vazamento</td></tr>\n</tbody>\n</table>\n<h2>Base legal: nem tudo precisa de consentimento</h2>\n<p>O art. 7º lista as hipóteses que autorizam o tratamento. O consentimento é uma delas, mas existem outras, como o cumprimento de obrigação legal ou a execução de contrato. Qual se aplica ao seu caso é uma decisão a tomar com apoio profissional. O que você pode fazer no sistema é registrar <strong>para que</strong> cada dado é coletado, para que a decisão fique documentada.</p>\n<h2>Direitos do titular e o que o sistema precisa permitir</h2>\n<p>O art. 18 garante ao titular direitos como confirmar que há tratamento, acessar os dados, corrigir dados incompletos ou desatualizados, e pedir a eliminação em certos casos. Para atender, seu sistema deve conseguir, no mínimo:</p>\n<ol>\n<li>Localizar todos os dados de uma pessoa (por isso importa o desenho do banco).</li>\n<li>Exportar esses dados em formato legível.</li>\n<li>Corrigir um dado.</li>\n<li>Excluir ou anonimizar os dados quando cabível, respeitando obrigações de guarda que a lei exigir.</li>\n</ol>\n<div class=\"exemplo\">\n<pre>Com base nesta lista de campos do cadastro, monte uma tabela\ncom: campo, finalidade, se é realmente necessário (sim/não e\npor quê), prazo sugerido de guarda a ser confirmado com um\nprofissional. Aponte campos que parecem excessivos ou\nsensíveis. Não dê parecer jurídico; indique o que devo levar\na um advogado.\n\n[cole a lista de campos; sem dados reais]</pre>\n</div>\n<h2>Medidas técnicas que você pode adotar</h2>\n<ul>\n<li>Coletar o mínimo, com texto claro explicando a finalidade ao lado do formulário.</li>\n<li>Ter uma página de política de privacidade em linguagem simples, com contato para pedidos dos titulares (art. 9º trata do acesso facilitado às informações).</li>\n<li>Controlar quem enxerga o quê, com permissões e registro de acessos importantes.</li>\n<li>Manter HTTPS, backup e senhas protegidas por hash. O art. 46 exige medidas de segurança adequadas.</li>\n<li>Não colocar dados pessoais em logs, em mensagens de erro ou em ambientes de teste.</li>\n<li>Ter um plano para incidentes: se ocorrer um vazamento que possa causar risco ou dano relevante, a lei prevê comunicação (art. 48).</li>\n</ul>\n<div class=\"callout\">\n<p><strong>Com a IA:</strong> não cole dados reais de clientes em prompts. Para desenvolver e depurar, use dados fictícios. Se algum dia for preciso enviar dados pessoais a um serviço de IA, avalie antes a política da ferramenta e a necessidade real.</p>\n</div>\n<div class=\"exercicio\">\n<p><strong>Exercício (40 minutos).</strong> Monte a tabela de campos do seu cadastro, com finalidade e justificativa de cada campo, e remova o que não for necessário. Escreva um rascunho curto de política de privacidade (o que coleta, para quê, por quanto tempo, como pedir correção ou exclusão). Anote três pontos para levar a um profissional jurídico antes da publicação. Confira o texto da lei no endereço indicado nas fontes do curso.</p>\n</div>",
+          "material": {
+            "titulo": "Modelo de tabela de dados pessoais e rascunho de política de privacidade",
+            "conteudo": "TABELA DE DADOS PESSOAIS DO CADASTRO (preencha; revise com profissional jurídico)\n\nCampo | Finalidade | Necessário? (sim/não e por quê) | Sensível? | Quem acessa | Prazo de guarda (confirmar)\nNome | Identificar o cliente nos atendimentos | Sim, identifica o titular | Não | Atendimento | ...\nTelefone | Confirmar agendamentos | Sim, comunicação do serviço | Não | Atendimento | ...\n[campo] | [finalidade] | [justificativa] | [sim/não] | [perfis] | [prazo]\n\nPERGUNTAS PARA CADA CAMPO\n- Sem este dado, o serviço deixa de funcionar? Se não, não colete.\n- Posso guardar de forma menos identificável?\n- Quem realmente precisa ver este dado?\n\nRASCUNHO DE POLÍTICA DE PRIVACIDADE (adaptar)\n1. Quem somos: [nome da empresa e contato].\n2. Que dados coletamos: [lista].\n3. Para que usamos: [finalidades].\n4. Com quem compartilhamos: [serviços de hospedagem, pagamento etc., ou \"com ninguém\"].\n5. Por quanto tempo guardamos: [prazos].\n6. Como protegemos: [medidas, em linguagem simples].\n7. Seus direitos: você pode pedir confirmação do tratamento, acesso, correção e, nos casos previstos em lei, eliminação dos seus dados. Escreva para [e-mail de contato].\n8. Atualizações desta política: [data da última revisão].\n\nANTES DE PUBLICAR, LEVAR A UM PROFISSIONAL\n[ ] Qual base legal se aplica a cada finalidade\n[ ] Há dado sensível ou de criança/adolescente?\n[ ] Prazos de guarda exigidos por lei\n[ ] Contratos com os serviços que armazenam os dados\n[ ] Plano de resposta a incidentes"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "A IA escreveu os testes depois do código e todos passam. Por que isso não prova que o sistema está certo?",
+          "alternativas": [
+            "Porque testes escritos por IA nunca funcionam.",
+            "Porque teste só vale se for escrito à mão.",
+            "Porque os testes podem apenas descrever o que o código faz, mesmo que esteja errado em relação às regras.",
+            "Porque testes passam sempre."
+          ],
+          "correta": 2,
+          "explicacao": "Testes devem nascer da especificação. Para checar sua força, estrague o código de propósito e veja se algum falha."
+        },
+        {
+          "pergunta": "Uma chave de acesso foi parar no repositório e depois o arquivo foi apagado. O que fazer?",
+          "alternativas": [
+            "Considerar a chave comprometida e trocá-la no serviço de origem.",
+            "Nada, pois o arquivo já foi apagado.",
+            "Esperar para ver se alguém usa.",
+            "Renomear o repositório."
+          ],
+          "correta": 0,
+          "explicacao": "O histórico do Git preserva o segredo. A única proteção segura é revogar e gerar outro."
+        },
+        {
+          "pergunta": "A IA sugere instalar um pacote que você nunca ouviu falar. Qual é o procedimento?",
+          "alternativas": [
+            "Instalar, porque a IA sugeriu.",
+            "Copiar o código do pacote para dentro do projeto sem ler.",
+            "Instalar três pacotes parecidos para garantir.",
+            "Conferir o nome exato no site oficial do gerenciador, ver quem mantém e se é usado, e só então aprovar, se for mesmo necessário."
+          ],
+          "correta": 3,
+          "explicacao": "Pacotes inventados ou com nome parecido aos populares são um risco real. Verificar a origem e a necessidade reduz o problema."
+        },
+        {
+          "pergunta": "No cadastro, o formulário pede CPF, endereço completo e data de nascimento, mas o serviço só precisa de nome e telefone. Que princípio da LGPD está sendo ferido?",
+          "alternativas": [
+            "Nenhum, porque mais dados sempre é melhor.",
+            "Necessidade: coletar só o mínimo indispensável à finalidade.",
+            "Apenas o da publicidade.",
+            "Somente se a IA coletou, não se o programador pediu."
+          ],
+          "correta": 1,
+          "explicacao": "O art. 6º, III, da LGPD exige limitar o tratamento ao mínimo necessário para a finalidade."
+        }
+      ]
+    },
+    {
+      "titulo": "Publicar e manter",
+      "descricao": "Você coloca o app no ar em hospedagem gerenciada, configura domínio, backup e monitoramento e sabe quando chamar um profissional.",
+      "aulas": [
+        {
+          "slug": "publicando-em-hospedagem-gerenciada",
+          "titulo": "Publicando em hospedagem gerenciada, sem servidor para cuidar",
+          "duracao": "45 min",
+          "conteudo": "<h2>O problema: \"funciona no meu computador\" não é um sistema no ar</h2>\n<p>Seu app roda localmente, com banco de teste e dados fictícios. Para outras pessoas usarem, ele precisa ficar em um computador sempre ligado e acessível pela internet. Para quem não é especialista em servidores, o caminho mais seguro é a <strong>hospedagem gerenciada</strong>: um serviço que cuida de máquinas, atualizações do sistema e conexão segura, enquanto você cuida do seu código. Há várias opções, muitas com plano gratuito para começar; compare as condições na página oficial de cada uma.</p>\n<h2>Como funciona a publicação moderna</h2>\n<ol>\n<li>Seu código está no repositório (Git).</li>\n<li>Você conecta o repositório ao serviço de hospedagem.</li>\n<li>A cada atualização da branch principal, o serviço <strong>constrói</strong> o projeto (build) e o <strong>publica</strong> (deploy).</li>\n<li>Você configura as variáveis de ambiente no painel do serviço, e não no código.</li>\n<li>O serviço fornece um endereço público e conexão segura (HTTPS).</li>\n</ol>\n<h2>Ambientes: desenvolvimento, testes e produção</h2>\n<p>Produção é o ambiente que os usuários usam. Nunca teste coisas novas direto nele. Muitos serviços criam um <strong>endereço de pré-visualização</strong> para cada branch, em que você testa a mudança antes de aprovar. Use isso. Mantenha segredos, bancos e chaves <strong>separados</strong> por ambiente.</p>\n<h2>O banco de dados em produção</h2>\n<p>O banco local não vai para a internet. Use um serviço de banco de dados gerenciado, que oferece conexão protegida e, em geral, backups automáticos (confirme na documentação do serviço se o backup está incluído no seu plano e qual a frequência). Crie o banco de produção, pegue a URL de conexão e a configure como variável de ambiente no serviço de hospedagem. Aplique as migrações do projeto no banco novo, no comando indicado na documentação.</p>\n<div class=\"callout\">\n<p><strong>Nunca</strong> copie dados reais para o seu computador nem para a IA para \"reproduzir um erro\". Reproduza com dados fictícios.</p>\n</div>\n<h2>Prompt para preparar o projeto para publicação</h2>\n<div class=\"exemplo\">\n<pre>Meu projeto Next.js com TypeScript e PostgreSQL será\npublicado em um serviço de hospedagem gerenciada. Revise o\nprojeto e liste: (1) variáveis de ambiente necessárias, sem\nvalores reais; (2) comandos de build e de start; (3) o que\nprecisa mudar para produção (modo de depuração, mensagens de\nerro, endereços fixos de localhost); (4) como aplicar as\nmigrações no banco de produção. Indique onde conferir cada\nponto na documentação oficial. Não invente opções: se não\ntiver certeza, diga.</pre>\n<p>Cruze as respostas com a documentação do serviço escolhido. As telas de cada serviço mudam com frequência; procure \"a opção de variáveis de ambiente\" ou \"a opção de conectar repositório\", em vez de seguir passos decorados.</p>\n</div>\n<h2>Primeira publicação: o roteiro</h2>\n<ol>\n<li>Rode os testes e confira que tudo passa.</li>\n<li>Confirme que não há segredos no repositório.</li>\n<li>Crie a conta no serviço de hospedagem, com verificação em duas etapas.</li>\n<li>Conecte o repositório e configure as variáveis de ambiente.</li>\n<li>Crie o banco de produção e aplique as migrações.</li>\n<li>Publique e acesse o endereço fornecido.</li>\n<li>Faça o roteiro de testes de aceite completo em produção, com contas de teste.</li>\n<li>Crie o primeiro usuário administrador de forma segura e troque qualquer senha provisória.</li>\n</ol>\n<h2>Se der erro na publicação</h2>\n<p>Quase sempre é variável de ambiente faltando, versão diferente do runtime ou comando de build errado. Leia o registro (log) do build, copie a mensagem exata e peça à IA hipóteses em ordem de probabilidade. Cuidado ao colar logs: eles podem conter endereços, nomes de usuário e segredos. Apague esses trechos antes de colar.</p>\n<div class=\"exercicio\">\n<p><strong>Exercício (60 minutos).</strong> Publique seu projeto em uma hospedagem gerenciada. Use o checklist de publicação do material como guia. Ao final, anote o endereço, as variáveis de ambiente configuradas (só os nomes), e o resultado do teste de aceite em produção. Se não quiser publicar o projeto real, publique uma versão com dados fictícios, só para ensaiar.</p>\n</div>",
+          "material": {
+            "titulo": "Checklist de publicação",
+            "conteudo": "CHECKLIST DE PUBLICAÇÃO\n\nANTES DE PUBLICAR\n[ ] Os testes automatizados passam.\n[ ] Todos os critérios de aceite do MVP foram testados à mão.\n[ ] Nenhum segredo no código ou no histórico do repositório.\n[ ] .env está no .gitignore; existe .env.example sem valores reais.\n[ ] Dependências verificadas (vulnerabilidades conhecidas revisadas).\n[ ] Permissões verificadas no servidor para cada perfil.\n[ ] Validação no servidor em todos os formulários.\n[ ] Mensagens de erro não revelam detalhes internos.\n[ ] Cadastro coleta só os dados necessários; política de privacidade escrita.\n[ ] Pontos jurídicos sensíveis foram levados a um profissional (dados de saúde, de crianças etc.).\n\nCONTAS E ACESSOS\n[ ] Verificação em duas etapas ligada: repositório, hospedagem, domínio, e-mail.\n[ ] Cada pessoa tem sua própria conta; nada de login compartilhado.\n[ ] Existe um segundo responsável com acesso de recuperação às contas críticas.\n\nAMBIENTE DE PRODUÇÃO\n[ ] Variáveis de ambiente configuradas no painel do serviço.\n[ ] Chaves e senhas de produção diferentes das de desenvolvimento.\n[ ] Banco de produção criado e migrações aplicadas.\n[ ] Backup automático do banco confirmado (frequência e retenção anotadas).\n[ ] Modo de depuração desligado.\n[ ] HTTPS ativo e funcionando.\n\nDOMÍNIO\n[ ] Domínio registrado em nome da empresa e com renovação acompanhada.\n[ ] Apontamento (DNS) configurado e testado.\n\nAPÓS PUBLICAR\n[ ] Roteiro de aceite repetido em produção com contas de teste.\n[ ] Primeiro administrador criado; senhas provisórias trocadas.\n[ ] Monitoramento e alerta de indisponibilidade ativos.\n[ ] Teste de restauração do backup realizado.\n[ ] Plano de resposta a incidentes escrito (quem faz o quê).\n[ ] Data de revisão mensal de dependências e backups marcada."
+          }
+        },
+        {
+          "slug": "dominio-https-backup-e-monitoramento",
+          "titulo": "Domínio, HTTPS, backup e monitoramento",
+          "duracao": "40 min",
+          "conteudo": "<h2>O problema: o sistema está no ar, mas e quando algo der errado?</h2>\n<p>Publicar é o começo, não o fim. Sistemas reais enfrentam queda, erro de uso, dado apagado por engano e certificado vencido. Esta aula trata das quatro proteções que separam um projeto sério de um experimento: domínio próprio, conexão segura, backup e monitoramento.</p>\n<h2>Domínio próprio</h2>\n<p>Um endereço como <code>sistema.suaempresa.com.br</code> passa confiança e permite trocar de hospedagem sem mudar o endereço que os usuários conhecem. Para domínios terminados em <code>.br</code>, o registro é feito pelo Registro.br, diretamente ou por meio de parceiros. Pontos importantes:</p>\n<ul>\n<li>Registre o domínio <strong>em nome da empresa</strong> (CNPJ) ou do dono, não de um terceiro que fez o favor.</li>\n<li>Guarde os dados de acesso em local seguro e ative a verificação em duas etapas.</li>\n<li>Acompanhe a data de renovação: domínio vencido derruba o sistema e o e-mail.</li>\n</ul>\n<h2>Apontamento (DNS)</h2>\n<p>O DNS é a \"lista telefônica\" que liga o nome do domínio ao serviço de hospedagem. Seu serviço mostrará quais registros criar (procure a opção de \"adicionar domínio personalizado\" na hospedagem). Você os cadastra no painel onde o domínio foi registrado. A propagação pode levar de minutos a horas. Peça à IA para explicar o que é cada tipo de registro, mas siga as instruções do serviço de hospedagem.</p>\n<h2>HTTPS</h2>\n<p>HTTPS cifra a comunicação entre o navegador e o sistema, protegendo senhas e dados em trânsito. Serviços de hospedagem gerenciada geralmente emitem e renovam o certificado automaticamente quando o domínio é configurado. Confirme que o cadeado aparece e que o endereço sem HTTPS redireciona para a versão segura.</p>\n<h2>Backup: a única defesa contra o \"apaguei sem querer\"</h2>\n<p>Regras simples:</p>\n<ol>\n<li><strong>Automático:</strong> backup que depende de lembrar não acontece.</li>\n<li><strong>Em outro lugar:</strong> uma cópia que mora no mesmo sistema some junto com ele. Considere exportar periodicamente uma cópia para outro serviço.</li>\n<li><strong>Com histórico:</strong> várias versões, não só a última. Um erro descoberto uma semana depois exige uma cópia antiga.</li>\n<li><strong>Testado:</strong> backup nunca restaurado é aposta. Faça uma restauração em um banco de teste pelo menos uma vez, e anote o passo a passo.</li>\n</ol>\n<div class=\"callout\">\n<p><strong>Backups também contêm dados pessoais.</strong> Controle quem acessa e guarde com proteção. Pense no prazo de guarda: uma pessoa que pediu exclusão ainda estará nos backups antigos até eles expirarem.</p>\n</div>\n<h2>Monitoramento</h2>\n<p>Saber que o sistema caiu antes de o cliente reclamar. O básico:</p>\n<ul>\n<li><strong>Monitor de disponibilidade:</strong> um serviço que acessa seu sistema de tempos em tempos e avisa por e-mail ou mensagem quando ele não responde. Há opções com plano gratuito.</li>\n<li><strong>Registro de erros:</strong> uma ferramenta que captura erros do sistema em produção e avisa você. Sem ela, só ficará sabendo quando alguém contar.</li>\n<li><strong>Alertas do banco e da hospedagem:</strong> espaço em disco, uso de recursos, falha de backup.</li>\n</ul>\n<p>Cuide para que nenhum dado pessoal vá para as ferramentas de monitoramento. Configure para registrar o erro, não o conteúdo do formulário.</p>\n<div class=\"exemplo\">\n<pre>Meu sistema Next.js está em produção. Sugira um plano mínimo\nde monitoramento para um negócio pequeno, em 3 camadas:\ndisponibilidade, erros de aplicação e banco de dados. Para\ncada camada, diga o que medir, quando alertar e quem deve\nreceber o alerta. Não indique produtos específicos nem\npreços; descreva o tipo de ferramenta que devo procurar.</pre>\n</div>\n<h2>O plano para quando algo sair do ar</h2>\n<p>Escreva em uma página: quem é avisado, quem decide, onde ficam as senhas de emergência, como restaurar o último backup, que mensagem avisar aos clientes. Imprima ou guarde fora do sistema que pode estar fora do ar.</p>\n<div class=\"exercicio\">\n<p><strong>Exercício (50 minutos).</strong> Configure o monitor de disponibilidade do seu sistema, com alerta para o seu e-mail. Confirme como o backup do banco funciona e restaure uma cópia em um banco de teste, anotando o passo a passo. Escreva o plano de uma página para o caso de queda. Marque no calendário a revisão mensal de backup e renovações.</p>\n</div>"
+        },
+        {
+          "slug": "manter-evoluir-e-quando-chamar-um-profissional",
+          "titulo": "Manter, evoluir e saber quando chamar um profissional",
+          "duracao": "35 min",
+          "conteudo": "<h2>O problema: o sistema vai ser usado por meses, e a IA não lembra do que fez</h2>\n<p>Depois do lançamento, vêm pedidos de ajuste, erros inesperados, atualizações de dependências e novas ideias. O maior risco de sistemas feitos com IA é virarem uma caixa-preta: ninguém entende bem o código e cada mudança assusta. Esta aula dá um jeito de manter o projeto saudável e um critério honesto para decidir quando é hora de chamar um profissional.</p>\n<h2>Rotina de manutenção</h2>\n<table>\n<thead><tr><th>Frequência</th><th>Tarefa</th></tr></thead>\n<tbody>\n<tr><td>Toda mudança</td><td>Ciclo completo: pequeno, diff, teste, commit</td></tr>\n<tr><td>Semanal</td><td>Olhar os erros registrados e o relatório do monitor</td></tr>\n<tr><td>Mensal</td><td>Verificar dependências com falhas; testar restauração de backup</td></tr>\n<tr><td>Trimestral</td><td>Rever quem tem acesso; revisar dados guardados e prazos</td></tr>\n<tr><td>Anual</td><td>Conferir renovação de domínio e contratos; reler a política de privacidade</td></tr>\n</tbody>\n</table>\n<h2>Documentação mínima: o antídoto da caixa-preta</h2>\n<p>Mantenha no repositório três arquivos curtos, atualizados a cada mudança relevante:</p>\n<ul>\n<li><strong>ESPECIFICACAO.md:</strong> o que o sistema faz, regras e escopo atual.</li>\n<li><strong>COMO-RODAR.md:</strong> como instalar, rodar, testar e publicar, passo a passo.</li>\n<li><strong>DIARIO.md:</strong> decisões importantes, problemas e soluções, com datas.</li>\n</ul>\n<pre>Leia o repositório e gere um rascunho de COMO-RODAR.md com:\nrequisitos, instalação, variáveis de ambiente (apenas nomes),\ncomo rodar, como testar e como publicar. Se algum passo não\npuder ser deduzido do código, escreva \"CONFIRMAR\" nele em\nvez de inventar.</pre>\n<h2>Evoluindo sem bagunçar</h2>\n<p>Novas ideias passam pelo mesmo ciclo: escreve-se a história e o critério de aceite, constrói-se em fatias pequenas, testa-se, publica-se. Antes de adicionar, pergunte se resolve o problema original e se não pode ser feito de forma mais simples. A cada tantas mudanças, peça à IA uma <strong>revisão de dívida técnica</strong>: trechos repetidos, arquivos grandes demais, regras espalhadas.</p>\n<h2>Quando chamar um profissional</h2>\n<p>Usar IA não elimina a necessidade de experiência humana em certas situações. Considere buscar um desenvolvedor, um especialista em segurança ou um advogado quando:</p>\n<ul>\n<li><strong>Há dados sensíveis ou em grande volume:</strong> saúde, financeiros, de crianças, de muita gente.</li>\n<li><strong>O sistema recebe pagamentos</strong> ou guarda dados de cartão: exige cuidados e regras específicas do meio de pagamento.</li>\n<li><strong>Uma falha pode causar dano sério:</strong> segurança de pessoas, decisões clínicas, obrigações fiscais.</li>\n<li><strong>Há incidente de segurança</strong> ou suspeita de invasão.</li>\n<li><strong>Você não consegue mais explicar</strong> o que o código faz, e cada mudança quebra outra coisa.</li>\n<li><strong>O desempenho cai</strong> com mais usuários e as correções da IA não resolvem.</li>\n<li><strong>Precisa integrar sistemas críticos:</strong> notas fiscais, bancos, ERP.</li>\n<li><strong>O projeto virou o coração do negócio.</strong> O custo de uma falha agora é alto.</li>\n</ul>\n<div class=\"callout\">\n<p>Chamar um profissional não é fracasso. Um projeto bem especificado, com repositório organizado, testes e documentação, torna o trabalho dele mais rápido e mais barato. O que você construiu neste curso é a melhor base possível para essa conversa.</p>\n</div>\n<h2>Sinais de saúde do projeto</h2>\n<p>Um projeto saudável tem, em qualquer momento: testes passando, o último commit com mensagem clara, a documentação coerente com o que está no ar, backup restaurável e acessos revisados. Um projeto doente tem erros que se repetem, mudanças que ninguém ousa fazer, segredos espalhados e a frase \"melhor não mexer nisso\". Faça essa checagem em dez minutos todo mês. Quanto mais cedo você perceber o desgaste, mais barato é o conserto.</p>\n<h2>Como chamar com preparo</h2>\n<p>Leve ao profissional: a especificação, o backlog, o histórico do Git, o diário, o checklist de publicação e a lista de dependências. Peça uma revisão focada em segurança, em desempenho ou na arquitetura, conforme a dúvida. Isso transforma uma conversa vaga em um escopo claro.</p>\n<div class=\"exercicio\">\n<p><strong>Exercício (40 minutos).</strong> Crie ou atualize os três arquivos de documentação do seu projeto. Escreva uma lista de gatilhos pessoais para chamar um profissional, com base nos itens acima e no seu negócio. Defina quem seria a pessoa a ser acionada e como você a encontraria. Por fim, monte o calendário de manutenção com as tarefas semanais, mensais, trimestrais e anuais, e coloque no seu calendário real.</p>\n</div>"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Antes de publicar, qual conjunto de conferências é indispensável?",
+          "alternativas": [
+            "Cor do botão e tamanho da fonte.",
+            "Número de linhas de código.",
+            "Testes passando, nenhum segredo no repositório, permissões no servidor e backup configurado.",
+            "Quantidade de bibliotecas instaladas."
+          ],
+          "correta": 2,
+          "explicacao": "Qualidade, segredos, permissões e backup são o núcleo do checklist de publicação."
+        },
+        {
+          "pergunta": "O backup do banco existe há meses, mas nunca foi restaurado. O que isso significa?",
+          "alternativas": [
+            "Que ainda é uma aposta: só a restauração em um banco de teste comprova que ele funciona.",
+            "Que está seguro, pois existe.",
+            "Que não precisa de mais nada.",
+            "Que a restauração só deve ser feita em produção."
+          ],
+          "correta": 0,
+          "explicacao": "Backup não testado pode estar incompleto ou corrompido. Restaure em ambiente de teste e documente o passo a passo."
+        },
+        {
+          "pergunta": "O app começou a receber pagamentos e dados de saúde, e você já não consegue explicar partes do código. O que fazer?",
+          "alternativas": [
+            "Continuar só com a IA, mas pedir mais testes.",
+            "Remover a política de privacidade.",
+            "Desligar o monitoramento.",
+            "Chamar um profissional, levando especificação, histórico, testes e documentação para focar a revisão."
+          ],
+          "correta": 3,
+          "explicacao": "Dados sensíveis, pagamentos e perda de controle do código são gatilhos claros para apoio especializado, inclusive jurídico."
+        },
+        {
+          "pergunta": "Um erro de produção só pode ser reproduzido com dados de clientes. Qual é a atitude correta?",
+          "alternativas": [
+            "Colar os dados reais no assistente de IA.",
+            "Reproduzir com dados fictícios equivalentes e apagar dados pessoais de logs antes de colar qualquer trecho.",
+            "Copiar o banco de produção para o computador pessoal.",
+            "Ignorar o erro."
+          ],
+          "correta": 1,
+          "explicacao": "Dados pessoais não devem circular em ferramentas ou máquinas sem necessidade. Dados fictícios e logs limpos resolvem a depuração."
+        }
+      ]
+    }
+  ],
+  "quizFinal": [
+    {
+      "pergunta": "Você tem uma ideia de sistema com 20 funções. Qual é o melhor primeiro passo?",
+      "alternativas": [
+        "Pedir à IA que construa tudo de uma vez.",
+        "Escolher o banco de dados.",
+        "Escrever o problema em uma frase, definir usuários e separar o MVP do que fica para depois.",
+        "Contratar hospedagem."
+      ],
+      "correta": 2,
+      "explicacao": "Sem problema e escopo claros, a IA produz muito código que ninguém precisa. O MVP é o menor conjunto que resolve a dor real."
+    },
+    {
+      "pergunta": "O que torna uma regra de negócio boa para guiar a IA?",
+      "alternativas": [
+        "Ser uma frase testável com sim ou não, como 'cancelamento só até 24 horas antes'.",
+        "Ser curta e genérica.",
+        "Estar só na cabeça do dono.",
+        "Ser escrita em inglês."
+      ],
+      "correta": 0,
+      "explicacao": "Regras testáveis viram validações e testes. Regras vagas viram chute."
+    },
+    {
+      "pergunta": "A IA devolveu um diff grande, com arquivos que você não mencionou. O que fazer?",
+      "alternativas": [
+        "Aceitar, para ganhar tempo.",
+        "Pedir para a IA se avaliar.",
+        "Apagar o repositório.",
+        "Ler o diff, questionar o que está fora do escopo e pedir uma versão menor, ou descartar com o Git."
+      ],
+      "correta": 3,
+      "explicacao": "A revisão do diff é o ponto onde se pegam excessos, remoções indevidas e riscos. Mudanças pequenas são mais fáceis de revisar."
+    },
+    {
+      "pergunta": "Onde devem ficar as chaves e senhas do projeto?",
+      "alternativas": [
+        "No código, para facilitar a publicação.",
+        "Em variáveis de ambiente, fora do Git, com .env.example sem valores reais.",
+        "Em um comentário no topo do arquivo principal.",
+        "Na descrição do repositório."
+      ],
+      "correta": 1,
+      "explicacao": "Segredos no código vazam com o repositório. O histórico do Git guarda tudo, por isso a prevenção é essencial."
+    },
+    {
+      "pergunta": "Qual é a forma correta de proteger uma ação restrita ao administrador?",
+      "alternativas": [
+        "Esconder o botão na tela.",
+        "Usar um endereço difícil de adivinhar.",
+        "Verificar login e perfil no servidor em cada requisição.",
+        "Avisar a equipe para não clicar."
+      ],
+      "correta": 2,
+      "explicacao": "Quem conhece o endereço da ação pode chamá-la direto. A autorização só vale se for conferida no servidor."
+    },
+    {
+      "pergunta": "Como guardar a senha dos usuários?",
+      "alternativas": [
+        "Como hash gerado por biblioteca adequada para senhas, ou delegar a um serviço de autenticação gerenciado.",
+        "Com criptografia criada pela IA especificamente para o projeto.",
+        "Em texto aberto.",
+        "Em arquivo de texto no servidor."
+      ],
+      "correta": 0,
+      "explicacao": "Hash com biblioteca consolidada ou serviço gerenciado evita os furos típicos de soluções artesanais."
+    },
+    {
+      "pergunta": "Para impedir injeção de SQL, o que a revisão do código deve procurar?",
+      "alternativas": [
+        "Arquivos de imagem.",
+        "Nomes de variáveis longos.",
+        "Comentários em português.",
+        "Consultas montadas juntando texto digitado, que devem virar consultas parametrizadas."
+      ],
+      "correta": 3,
+      "explicacao": "Concatenar dados do usuário na consulta permite que ele injete comandos. Parâmetros separam dado de comando."
+    },
+    {
+      "pergunta": "Os testes gerados pela IA a partir do código passam todos. Como verificar se são confiáveis?",
+      "alternativas": [
+        "Assumir que sim.",
+        "Estragar o código de propósito e ver se algum teste falha; conferir se os testes refletem as regras da especificação.",
+        "Apagar os testes.",
+        "Rodar uma segunda vez."
+      ],
+      "correta": 1,
+      "explicacao": "Teste que só descreve o código confirma até o erro. A especificação é a fonte da verdade."
+    },
+    {
+      "pergunta": "Um formulário de cadastro pede CPF, endereço, data de nascimento e foto, mas o serviço só precisa de nome e telefone. O que fazer?",
+      "alternativas": [
+        "Manter, pois dados extras podem ser úteis um dia.",
+        "Remover o que não for necessário e justificar cada campo mantido, conforme o princípio da necessidade da LGPD.",
+        "Pedir tudo, mas deixar opcional, sem explicar o motivo.",
+        "Deixar a IA decidir."
+      ],
+      "correta": 1,
+      "explicacao": "A LGPD (Lei 13.709/2018, art. 6º, III) exige limitar o tratamento ao mínimo necessário à finalidade."
+    },
+    {
+      "pergunta": "Qual é a prática segura ao instalar uma biblioteca sugerida pela IA?",
+      "alternativas": [
+        "Instalar de imediato.",
+        "Instalar também as parecidas.",
+        "Copiar o código de um fórum.",
+        "Conferir o nome exato na fonte oficial, quem mantém e se é realmente necessária, antes de aprovar."
+      ],
+      "correta": 3,
+      "explicacao": "A IA pode sugerir pacotes inexistentes ou de nome enganoso. Toda dependência é código de terceiros no seu sistema."
+    },
+    {
+      "pergunta": "Antes de publicar na hospedagem gerenciada, o que você deve confirmar quanto ao banco de dados de produção?",
+      "alternativas": [
+        "Que é separado do de desenvolvimento, tem senha própria, backup configurado e restauração testada.",
+        "Que usa os mesmos dados do seu computador.",
+        "Que não precisa de senha.",
+        "Que fica na mesma pasta do código."
+      ],
+      "correta": 0,
+      "explicacao": "Ambientes separados e backup testado evitam acidentes e perda de dados."
+    },
+    {
+      "pergunta": "O sistema passou a guardar dados de saúde e a receber pagamentos, e cada mudança quebra outra coisa. Qual é a decisão mais responsável?",
+      "alternativas": [
+        "Continuar sozinho com mais prompts.",
+        "Apagar o histórico para recomeçar.",
+        "Buscar profissionais (desenvolvimento, segurança e jurídico), levando especificação, histórico, testes e documentação.",
+        "Desativar os backups."
+      ],
+      "correta": 2,
+      "explicacao": "Dados sensíveis, pagamentos e perda de controle são gatilhos claros para apoio especializado. O material produzido no curso facilita esse trabalho."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei 13.709/2018 (LGPD), texto oficial",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    },
+    {
+      "titulo": "Autoridade Nacional de Proteção de Dados (ANPD)",
+      "url": "https://www.gov.br/anpd/pt-br"
+    },
+    {
+      "titulo": "OWASP Top 10: principais riscos de segurança em aplicações web",
+      "url": "https://owasp.org/www-project-top-ten/"
+    },
+    {
+      "titulo": "The Twelve-Factor App: configuração em variáveis de ambiente",
+      "url": "https://12factor.net/config"
+    },
+    {
+      "titulo": "Documentação oficial do Git",
+      "url": "https://git-scm.com/doc"
+    },
+    {
+      "titulo": "Documentação oficial do Next.js",
+      "url": "https://nextjs.org/docs"
+    },
+    {
+      "titulo": "Documentação oficial do PostgreSQL",
+      "url": "https://www.postgresql.org/docs/"
+    },
+    {
+      "titulo": "Registro.br: registro de domínios .br",
+      "url": "https://registro.br/"
+    }
+  ]
+}

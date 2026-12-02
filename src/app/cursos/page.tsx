@@ -1,157 +1,62 @@
-import { Metadata } from "next";
-import { CourseCard } from "@/components/ead/CourseCard";
-import { EadNavbar } from "@/components/ead/EadNavbar";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { PageNavbar } from "@/components/layout/PageNavbar";
 import { PageFooter } from "@/components/layout/PageFooter";
+import { listarCursos, totalAulas } from "@/lib/cursos";
+import { brl, parcela } from "@/lib/loja/catalogo";
+import { SITE_URL } from "@/data/autor";
 
 export const metadata: Metadata = {
-  // Fora do índice enquanto a listagem mostrar "Em breve". Página com
-  // placeholder no ar gasta orçamento de rastreio e não responde a busca
-  // nenhuma. Volta ao sitemap quando houver curso publicado.
-  robots: { index: false, follow: true },
-  title: "Cursos Gratuitos de Desenvolvimento",
+  title: { absolute: "Cursos de IA para empresas | AndersDev" },
   description:
-    "Cursos gratuitos de desenvolvimento web, apps e sistemas. Aprenda React, Next.js, TypeScript, Python e mais com quem constroi software de verdade.",
-  openGraph: {
-    title: "Cursos Gratuitos | AndersDev",
-    description:
-      "Aprenda desenvolvimento web com cursos gratuitos e certificado. React, Next.js, TypeScript, Python e mais.",
-    url: "https://www.andersdev.com.br/cursos",
-  },
-  alternates: {
-    canonical: "https://www.andersdev.com.br/cursos",
-  },
+    "Cursos práticos de inteligência artificial para donos e equipes de pequenas empresas: atendimento, automação, documentos e sistemas. 1ª aula grátis.",
+  alternates: { canonical: `${SITE_URL}/cursos` },
 };
 
-interface CourseFromAPI {
-  id: number;
-  slug: string;
-  titulo: string;
-  subtitulo: string | null;
-  cargaHoraria: string | null;
-  preco: string | null;
-  moduleCount: number;
-  lessonCount: number;
-}
-
-async function getCourses(): Promise<CourseFromAPI[]> {
-  try {
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000";
-    const res = await fetch(`${baseUrl}/api/ead/courses`, {
-      next: { revalidate: 300 },
-    });
-    if (!res.ok) return [];
-    const data = await res.json();
-    return data.courses || [];
-  } catch {
-    return [];
-  }
-}
-
-export default async function CursosPage() {
-  const courses = await getCourses();
-
+export default function Page() {
+  const cursos = listarCursos();
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: cursos.map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE_URL}/cursos/${c.slug}`, name: c.titulo })),
+  };
   return (
     <>
-      <EadNavbar />
-
-      <main className="min-h-screen">
-        {/* HERO */}
-        <section className="py-16 md:py-24 bg-gradient-to-b from-brand/[0.04] to-transparent">
-          <div className="container-main text-center">
-            <span className="section-label">PLATAFORMA EAD</span>
-            <h1 className="font-heading text-4xl md:text-6xl font-bold leading-tight mb-6">
-              Cursos{" "}
-              <span className="text-brand">Gratuitos</span>
-            </h1>
-            <p className="text-xl text-gray max-w-2xl mx-auto leading-relaxed">
-              Aprenda com quem constroi software de verdade. Cursos praticos,
-              direto ao ponto, com certificado de conclusao.
-            </p>
-          </div>
-        </section>
-
-        {/* COURSE GRID */}
-        <section className="py-16 md:py-24">
-          <div className="container-main">
-            {courses.length > 0 ? (
-              <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3 md:gap-6">
-                {courses.map((course) => (
-                  <CourseCard
-                    key={course.id}
-                    slug={course.slug}
-                    titulo={course.titulo}
-                    subtitulo={course.subtitulo}
-                    cargaHoraria={course.cargaHoraria}
-                    moduleCount={course.moduleCount}
-                    lessonCount={course.lessonCount}
-                    preco={course.preco}
-                  />
-                ))}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <PageNavbar links={[{ href: "/cursos/meus-cursos", label: "Meus cursos" }, { href: "/contratar", label: "Contratar projeto" }]} />
+      <main id="main-content" className="max-w-[1100px] mx-auto px-4 sm:px-6 md:px-8 py-10 md:py-16" data-page-type="loja" data-cluster="cursos">
+        <span className="text-xs font-bold tracking-[4px] text-brand uppercase">Cursos de IA</span>
+        <h1 className="font-heading text-3xl md:text-5xl font-bold leading-tight mt-3 mb-4">Cursos de IA para usar na empresa amanhã cedo</h1>
+        <p className="text-lg text-gray max-w-[760px] mb-10">
+          Método, exercício e material pronto, sem jargão. Cada curso tem a primeira aula liberada para você experimentar,
+          garantia de 7 dias, quiz e certificado. Acesso por 12 meses.
+        </p>
+        <ul className="grid md:grid-cols-2 gap-5">
+          {cursos.map((c) => (
+            <li key={c.slug} className="glass-card flex flex-col">
+              <p className="text-[11px] font-bold tracking-[2px] uppercase text-gray mb-2">
+                {c.nivel} · {c.cargaHoraria} · {totalAulas(c)} aulas
+              </p>
+              <h2 className="font-heading text-xl font-bold text-foreground mb-2">
+                <Link href={`/cursos/${c.slug}`} className="no-underline text-foreground hover:text-brand">
+                  {c.titulo}
+                </Link>
+              </h2>
+              <p className="text-sm text-gray mb-4 flex-1">{c.subtitulo}</p>
+              <p className="font-heading text-2xl font-bold text-foreground">{brl(c.preco)}</p>
+              <p className="text-xs text-gray mb-4">Pix ou {parcela(c.preco)} no cartão</p>
+              <div className="flex flex-wrap gap-3">
+                <Link href={`/cursos/${c.slug}`} className="text-sm font-bold text-white bg-brand px-5 py-2.5 rounded-lg no-underline">
+                  Ver o curso
+                </Link>
+                <Link href={`/cursos/${c.slug}/aula-gratis`} className="text-sm font-bold text-foreground border border-white/20 px-5 py-2.5 rounded-lg no-underline">
+                  Assistir à aula grátis
+                </Link>
               </div>
-            ) : (
-              <div className="glass-card text-center py-16 max-w-xl mx-auto">
-                <div className="text-4xl font-mono text-brand/30 mb-4">
-                  {"</>"}
-                </div>
-                <h2 className="font-heading text-2xl font-bold text-foreground mb-3">
-                  Em breve
-                </h2>
-                <p className="text-gray leading-relaxed mb-6">
-                  Estamos preparando os cursos. Cadastre-se para ser avisado
-                  quando o primeiro curso estiver disponivel.
-                </p>
-                <a
-                  href="/cursos/registro"
-                  className="text-sm font-bold text-brand hover:text-brand-bright transition-colors"
-                >
-                  Criar conta gratuita
-                </a>
-              </div>
-            )}
-          </div>
-        </section>
-
-        {/* VALUE PROPS */}
-        <section className="py-16 md:py-24 border-t border-white/[0.04]">
-          <div className="container-main">
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-6">
-              {[
-                {
-                  icon: "R$0",
-                  title: "100% Gratuito",
-                  description:
-                    "Todos os cursos sao gratuitos. Sem pegadinha, sem paywall escondido.",
-                },
-                {
-                  icon: "//",
-                  title: "Pratico e direto",
-                  description:
-                    "Conteudo criado por quem desenvolve software todos os dias. Sem enrolacao.",
-                },
-                {
-                  icon: "[ ]",
-                  title: "Certificado incluso",
-                  description:
-                    "Conclua o curso e a prova final para receber seu certificado verificavel.",
-                },
-              ].map((prop) => (
-                <div key={prop.title} className="glass-card h-full">
-                  <div className="text-2xl font-mono text-brand/40 mb-4">
-                    {prop.icon}
-                  </div>
-                  <h3 className="font-heading text-lg font-bold text-foreground mb-2">
-                    {prop.title}
-                  </h3>
-                  <p className="text-sm text-gray-500 leading-relaxed">
-                    {prop.description}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+            </li>
+          ))}
+        </ul>
       </main>
-
       <PageFooter />
     </>
   );

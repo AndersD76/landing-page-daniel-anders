@@ -1,0 +1,613 @@
+{
+  "slug": "ia-no-dia-a-dia-da-empresa",
+  "titulo": "IA no dia a dia da empresa: ChatGPT, Claude e Gemini na prática",
+  "subtitulo": "Aprenda um método simples para usar IA em propostas, e-mails, planilhas, reuniões e rotinas da sua empresa, com segurança e revisão.",
+  "descricao": "Um curso prático para donos e equipes de pequenas e médias empresas que nunca usaram IA direito ou só a usam para perguntar coisas. Você aprende o método de pedido em 5 partes e aplica em escrita, documentos, planilhas, reuniões e treinamento, com exercícios feitos na sua própria empresa. Termina com política de uso e biblioteca de prompts para a equipe.",
+  "cargaHoraria": "8h",
+  "nivel": "iniciante",
+  "preco": 197,
+  "publico": "Donos, gestores e equipes de pequenas e médias empresas brasileiras que querem usar IA generativa no trabalho sem conhecimento técnico.",
+  "prerequisito": "Nenhum. Basta saber usar um navegador e ter acesso a pelo menos uma ferramenta de IA com plano gratuito.",
+  "objetivo": "Usar ChatGPT, Claude, Gemini ou similares no trabalho diário com um método de pedido, revisão humana e cuidado com dados, e deixar uma política e uma biblioteca de prompts prontas para a equipe.",
+  "paraQuem": [
+    "Dono de loja, oficina, clínica ou escritório que quer ganhar tempo em textos e rotinas",
+    "Gestor que já testou a IA, achou as respostas genéricas e desistiu",
+    "Assistente administrativo ou financeiro que escreve muitos e-mails, propostas e cobranças",
+    "Profissional de atendimento que responde as mesmas dúvidas todos os dias",
+    "Responsável por equipe que quer organizar o uso de IA com regras simples",
+    "Autônomo ou prestador de serviço que faz tudo sozinho e precisa de mais tempo"
+  ],
+  "naoEParaQuem": [
+    "Quem busca curso de programação ou de construção de sistemas com IA: aqui o foco é uso no trabalho, sem código",
+    "Quem espera uma lista de truques mágicos ou ganhos garantidos: o curso ensina método, revisão e cuidado",
+    "Quem já usa IA todos os dias com método, política e biblioteca de prompts na equipe"
+  ],
+  "resultados": [
+    "Ao final, você consegue escrever pedidos em 5 partes e comparar a resposta com um pedido solto, no mesmo assunto",
+    "Ao final, você consegue identificar o que a IA costuma errar e aplicar técnicas para conferir uma resposta antes de usá-la",
+    "Ao final, você consegue montar uma proposta comercial, uma cobrança e uma resposta a cliente usando marcadores no lugar de dados pessoais",
+    "Ao final, você consegue resumir um contrato ou PDF em camadas e conferir os trechos citados no documento original",
+    "Ao final, você consegue pedir fórmulas e análises de planilha e refazer o cálculo para provar que o número está certo",
+    "Ao final, você consegue transformar anotações de reunião em ata, e uma explicação falada em procedimento com checklist",
+    "Ao final, você consegue entregar à sua equipe uma política de uso de uma página e uma biblioteca de prompts da empresa"
+  ],
+  "ferramentas": [
+    "Uma ferramenta de IA generativa de sua escolha (ChatGPT, Claude, Gemini ou Copilot, com plano gratuito para começar)",
+    "Planilha (Excel ou Google Planilhas)",
+    "Editor de texto ou documento compartilhado para a biblioteca de prompts"
+  ],
+  "faq": [
+    {
+      "pergunta": "Preciso saber programar ou ter conhecimento técnico?",
+      "resposta": "Não. O curso foi feito para quem não é da área de tecnologia. Você vai escrever pedidos em português comum, usar planilhas e documentos que já conhece e aplicar o método em tarefas do seu trabalho. Se sabe usar e-mail e navegador, consegue acompanhar todas as aulas e exercícios."
+    },
+    {
+      "pergunta": "As ferramentas de IA são pagas?",
+      "resposta": "Existem opções com plano gratuito que atendem aos exercícios do curso. Condições, limites e planos das ferramentas mudam com frequência, por isso o curso ensina um método que funciona em qualquer uma e não depende de uma versão específica. Antes de pagar por qualquer plano, consulte a página oficial da ferramenta."
+    },
+    {
+      "pergunta": "Funciona no celular?",
+      "resposta": "Sim. As aulas são textos, tabelas e exemplos de pedidos que você lê em qualquer tela, inclusive no celular. Para os exercícios, o computador costuma ser mais confortável em tarefas com planilhas e documentos longos, mas os pedidos podem ser testados também em aplicativos de IA no telefone."
+    },
+    {
+      "pergunta": "Quanto tempo tenho de acesso e tem certificado?",
+      "resposta": "O acesso é de 12 meses a partir da compra, para estudar no seu ritmo. Ao concluir as aulas e passar na prova final, com pelo menos 70% de acertos, você recebe um certificado digital com código de verificação, que qualquer pessoa pode conferir no site."
+    },
+    {
+      "pergunta": "E se eu não gostar do curso?",
+      "resposta": "Você tem a primeira aula grátis para experimentar antes de comprar, e a garantia de 7 dias após a compra. Se decidir que o curso não serve para você, peça o reembolso na área \"Meus cursos\" dentro desse prazo, sem precisar justificar longamente."
+    },
+    {
+      "pergunta": "Vou aprender a colocar dados de clientes na IA com segurança?",
+      "resposta": "O curso ensina o caminho contrário: como aproveitar a IA sem expor dados pessoais, usando marcadores, anonimização e avaliação da ferramenta. O último módulo traz a lista do que nunca colar e uma referência à LGPD. Não é aconselhamento jurídico, e casos específicos devem ser vistos com um profissional."
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "Como a IA funciona, onde ela erra e como pedir direito",
+      "descricao": "Entenda o que a IA generativa faz de verdade, onde ela costuma errar e aprenda o método de pedido em 5 partes que muda a qualidade de qualquer resposta.",
+      "aulas": [
+        {
+          "slug": "como-a-ia-funciona-e-o-pedido-em-5-partes",
+          "titulo": "Como a IA funciona e o pedido em 5 partes",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: você pergunta e a resposta vem genérica</h2>\n<p>Muita gente abre o ChatGPT, o Claude ou o Gemini, digita uma pergunta solta, recebe um texto morno e conclui que \"a IA não serve para o meu negócio\". Na maioria das vezes o problema não está na ferramenta. Está no pedido. Nesta aula você entende o que a IA faz por dentro, onde ela erra, e aprende um método de pedido que melhora a resposta já hoje.</p>\n<h2>O que a IA generativa faz de verdade</h2>\n<p>Uma IA generativa de texto foi treinada com enorme quantidade de textos para prever, palavra após palavra, qual continuação faz mais sentido para o que você escreveu. Ela não consulta um banco de fatos conferidos. Ela produz texto plausível. Isso explica as duas faces dela:</p>\n<ul>\n<li><strong>Muito boa em forma:</strong> redigir, reorganizar, resumir, traduzir, mudar o tom, listar opções, explicar com outras palavras.</li>\n<li><strong>Arriscada em fatos:</strong> pode afirmar com segurança algo errado, inventar uma lei, um número ou uma fonte que não existe. Isso se chama alucinação.</li>\n</ul>\n<p>Pense nela como um assistente muito rápido, que leu muito, escreve bem e nunca admite que não sabe. Você dá a direção e você confere o resultado.</p>\n<h2>Onde ela mais erra</h2>\n<ul>\n<li><strong>Números e contas:</strong> pode errar cálculo, principalmente com muitos passos.</li>\n<li><strong>Informação recente ou local:</strong> prazos, tabelas de imposto, regras de um município, preços de mercado.</li>\n<li><strong>Fontes e citações:</strong> pode inventar um artigo ou um número de lei que parece real.</li>\n<li><strong>O que ela não sabe sobre você:</strong> sem contexto, ela chuta o que é a sua empresa, o seu cliente e o seu jeito de falar.</li>\n</ul>\n<h2>O método do pedido em 5 partes</h2>\n<p>Quase todo pedido bom tem cinco partes. Guarde a sigla <strong>P-C-T-F-R</strong>:</p>\n<ol>\n<li><strong>Papel:</strong> quem a IA deve ser (\"atue como atendente de uma oficina mecânica\").</li>\n<li><strong>Contexto:</strong> a situação, o público e o que ela precisa saber.</li>\n<li><strong>Tarefa:</strong> o que você quer, em um verbo claro (redija, resuma, compare, liste).</li>\n<li><strong>Formato:</strong> como a resposta deve vir (tabela, 3 parágrafos, lista numerada, até 120 palavras).</li>\n<li><strong>Regras:</strong> o que evitar e como se comportar (\"não invente dados; se faltar informação, pergunte\").</li>\n</ol>\n<h2>Antes e depois</h2>\n<div class=\"exemplo\">\n<p><strong>Antes (pedido solto):</strong></p>\n<pre>Escreva uma mensagem sobre atraso na entrega.</pre>\n<p>A resposta vem longa, genérica, cheia de frases de manual, sem nada que você possa mandar de verdade.</p>\n<p><strong>Depois (pedido em 5 partes):</strong></p>\n<pre>Papel: você é o atendimento de uma distribuidora de materiais elétricos.\nContexto: o pedido de um cliente, dono de uma pequena obra, atrasou 2 dias porque o fornecedor demorou a enviar. O cliente já mandou mensagem irritado. Quero manter o cliente.\nTarefa: escreva uma resposta por WhatsApp pedindo desculpas e informando a nova previsão (quinta-feira).\nFormato: no máximo 5 linhas, tom cordial e direto, sem emojis.\nRegras: não prometa desconto, não invente motivos além do atraso do fornecedor e deixe o nome do cliente como [NOME].</pre>\n<p>Agora a resposta vem curta, no tom certo, com o espaço marcado para o nome. Você ajusta uma palavra e envia.</p>\n</div>\n<p>Repare: você não precisou de um pedido \"mágico\". Precisou de informação que só você tem. Quanto mais dessa informação você entrega, menos a IA precisa chutar.</p>\n<div class=\"callout\">\n<p><strong>Atenção:</strong> no exemplo, o nome do cliente ficou como [NOME]. É um hábito que você vai usar o curso inteiro: não cole dados pessoais de clientes na IA. Troque por marcadores e preencha depois, na hora de enviar. Isso é tratado em detalhe no último módulo.</p>\n</div>\n<h2>O que vem depois nesta formação</h2>\n<p>Nos próximos módulos você aplica esse método em tarefas reais: escrever propostas, e-mails e posts mais rápido, resumir contratos e PDFs, analisar planilhas, registrar reuniões, montar procedimentos e treinamentos, e criar uma política simples para a equipe usar IA com segurança. Cada aula termina com um exercício que você faz com material da sua própria empresa.</p>\n<div class=\"exercicio\">\n<h3>Exercício: seu primeiro pedido em 5 partes</h3>\n<ol>\n<li>Escolha uma mensagem ou texto que você escreveu esta semana no trabalho (aviso, resposta a cliente, cobrança educada).</li>\n<li>Peça à IA primeiro do jeito antigo, em uma frase solta. Guarde a resposta.</li>\n<li>Peça de novo usando as 5 partes (Papel, Contexto, Tarefa, Formato, Regras), sem dados pessoais reais.</li>\n<li>Compare as duas respostas e anote: o que melhorou? Que informação sua fez mais diferença?</li>\n</ol>\n</div>",
+          "material": {
+            "titulo": "Molde do pedido em 5 partes",
+            "conteudo": "MOLDE DO PEDIDO EM 5 PARTES (copie, preencha e cole na IA)\n\nPAPEL\nVocê é [função: ex.: atendente de uma clínica, assistente administrativo de um escritório de contabilidade].\n\nCONTEXTO\n[Quem é o público, qual é a situação, o que já aconteceu, o que é importante saber. Use marcadores como [NOME] no lugar de dados pessoais.]\n\nTAREFA\n[Um verbo claro: redija / resuma / compare / liste / reescreva / organize] [o quê].\n\nFORMATO\n[Como deve vir: tabela, lista numerada, 3 parágrafos, até X palavras, tom cordial/formal.]\n\nREGRAS\n- Não invente dados, números, leis ou fontes.\n- Se faltar informação, pergunte antes de responder.\n- Use apenas o que está neste pedido.\n- [Outra regra sua: ex.: não prometer desconto, não usar gírias.]\n\nDEPOIS DA RESPOSTA, PERGUNTE:\n\"O que você assumiu que eu não informei?\" (mostra os chutes da IA)"
+          }
+        },
+        {
+          "slug": "conversar-e-refinar-em-vez-de-pedir-uma-vez",
+          "titulo": "Conversar e refinar: a primeira resposta é só o rascunho",
+          "duracao": "25 min",
+          "conteudo": "<h2>O problema: você aceita ou joga fora a primeira resposta</h2>\n<p>Quem está começando costuma tratar a IA como um caixa eletrônico: digita, recebe, aceita ou desiste. Mas a IA funciona melhor como um colega a quem você devolve o trabalho com correções. A primeira resposta é um rascunho. A qualidade aparece nas rodadas seguintes, e elas custam segundos.</p>\n<h2>Os quatro tipos de ajuste</h2>\n<p>Em vez de reescrever o pedido inteiro, devolva um ajuste curto e específico. Quase todo ajuste cabe em um destes tipos:</p>\n<ul>\n<li><strong>Tamanho:</strong> \"Reduza para metade\", \"Resuma em 3 linhas\", \"Expanda o segundo parágrafo\".</li>\n<li><strong>Tom:</strong> \"Mais direto\", \"Menos formal\", \"Mais acolhedor, sem exagero\".</li>\n<li><strong>Conteúdo:</strong> \"Tire a parte sobre garantia\", \"Inclua prazo de pagamento\", \"Dê um exemplo de oficina\".</li>\n<li><strong>Estrutura:</strong> \"Transforme em lista numerada\", \"Coloque em tabela com 3 colunas\".</li>\n</ul>\n<p>Ajuste vago gera resposta vaga. \"Melhore\" não diz nada. \"Corte as frases de abertura e comece pelo prazo\" diz tudo.</p>\n<h2>Peça opções, não uma resposta só</h2>\n<p>Quando você não sabe o que quer, peça variações e escolha. É mais rápido do que tentar descrever o ideal.</p>\n<div class=\"exemplo\">\n<pre>Escreva 3 versões do título de um aviso para os clientes de uma loja de material de construção sobre o novo horário de funcionamento. Uma neutra, uma mais amigável e uma bem curta (até 6 palavras). Numere as versões.</pre>\n<p>Você recebe três caminhos, escolhe um e pede: \"Use a versão 2 e escreva o aviso completo em 4 linhas.\"</p>\n</div>\n<h2>Faça a IA perguntar antes</h2>\n<p>Um dos truques mais úteis para quem não sabe por onde começar é inverter: em vez de você tentar prever o contexto, peça que a IA pergunte o que falta.</p>\n<pre>Quero escrever um procedimento para o atendimento de reclamações na minha clínica. Antes de escrever, faça até 5 perguntas, uma de cada vez, para entender o que preciso. Só depois escreva o texto.</pre>\n<p>A conversa vira uma entrevista curta. Ao final você tem um texto baseado em informação real da sua empresa, não em suposição.</p>\n<h2>Quando recomeçar do zero</h2>\n<p>Conversas muito longas podem degradar: a IA passa a ignorar instruções antigas ou repetir erros. Sinais de que vale abrir uma conversa nova:</p>\n<ul>\n<li>A IA volta a errar algo que você já corrigiu duas vezes.</li>\n<li>O texto ficou cheio de remendos e perdeu a coerência.</li>\n<li>Você mudou de assunto por completo.</li>\n</ul>\n<p>Ao recomeçar, cole o melhor texto até agora e peça: \"Use este texto como base e faça apenas estas mudanças:\". Você não perde o que ganhou.</p>\n<h2>Dê exemplos do que você gosta</h2>\n<p>Uma das formas mais fortes de guiar o resultado é mostrar um modelo. Se você tem uma mensagem de que gostou, cole (sem dados pessoais) e peça: \"Escreva uma nova no mesmo estilo e com o mesmo tamanho, sobre [assunto].\" A IA copia o jeito, o ritmo e a estrutura.</p>\n<div class=\"callout\">\n<p><strong>Regra de bolso:</strong> se a resposta está 70% boa, não reescreva o pedido. Ajuste. Se está 30% boa, o contexto estava incompleto: volte ao pedido em 5 partes e complete o que faltou.</p>\n</div>\n<h2>Um fluxo que você pode repetir</h2>\n<p>Resumindo a aula em um fluxo: faça o pedido em 5 partes, leia a primeira resposta como rascunho, devolva um ou dois ajustes específicos, peça variações quando estiver em dúvida e, no fim, peça que a IA liste o que assumiu sem você ter dito. Em geral, três rodadas bastam. Se passar de cinco e o texto ainda não serve, o problema costuma ser o contexto inicial, não a ferramenta.</p>\n<div class=\"exercicio\">\n<h3>Exercício: três rodadas</h3>\n<ol>\n<li>Peça à IA um texto curto que você precisa de verdade (um aviso interno, uma descrição de serviço).</li>\n<li>Faça três ajustes seguidos, um de cada tipo: tamanho, tom e conteúdo.</li>\n<li>Depois peça: \"Faça até 5 perguntas sobre o que ainda falta para este texto ficar pronto\" e responda.</li>\n<li>Anote quantas rodadas levou e qual ajuste foi mais útil. Esse será o seu padrão de uso.</li>\n</ol>\n</div>"
+        },
+        {
+          "slug": "escolher-a-ferramenta-e-configurar-o-basico",
+          "titulo": "Escolher a ferramenta e configurar o básico",
+          "duracao": "25 min",
+          "conteudo": "<h2>O problema: qual IA usar?</h2>\n<p>ChatGPT, Claude, Gemini, Copilot. Todos prometem ajudar, e as diferenças mudam o tempo todo. Em vez de decorar comparação que envelhece em semanas, você vai aprender como escolher e testar. O método vale hoje e vale no ano que vem.</p>\n<h2>O que quase todas fazem bem</h2>\n<p>Para as tarefas deste curso (escrever, resumir, organizar, analisar texto e planilha), as principais ferramentas atendem. Normalmente há uma versão com plano gratuito para começar. As diferenças aparecem em detalhes: estilo de escrita, tamanho de arquivo que aceitam, integração com ferramentas que você já usa e regras de privacidade.</p>\n<h2>Como escolher em 4 perguntas</h2>\n<ol>\n<li><strong>Já uso um pacote?</strong> Se sua empresa usa e-mail e documentos de um fornecedor, veja se ele oferece uma IA integrada. Pode ser o caminho mais curto.</li>\n<li><strong>Aceita os arquivos que eu uso?</strong> Procure se ela lê PDF, planilha e imagem. Teste com um arquivo seu sem dados sensíveis.</li>\n<li><strong>Qual a política de dados?</strong> Leia o que a ferramenta diz sobre uso das suas conversas. Procure a opção de configurações relacionada a dados e a treinamento do modelo, e veja se existe versão para empresas com regras mais rígidas.</li>\n<li><strong>A resposta soa como a minha empresa?</strong> Isso você descobre testando.</li>\n</ol>\n<h2>O teste lado a lado</h2>\n<p>A melhor forma de escolher é comparar com a sua tarefa real. Faça assim:</p>\n<ol>\n<li>Escreva um pedido em 5 partes para uma tarefa do seu dia a dia, sem dados pessoais.</li>\n<li>Cole o mesmo pedido, palavra por palavra, em duas ferramentas.</li>\n<li>Compare usando uma nota de 1 a 5 em quatro critérios: correção, tom, utilidade e necessidade de ajuste.</li>\n</ol>\n<div class=\"exemplo\">\n<table>\n<thead><tr><th>Critério</th><th>Ferramenta A</th><th>Ferramenta B</th></tr></thead>\n<tbody>\n<tr><td>Correção (sem inventar)</td><td>4</td><td>3</td></tr>\n<tr><td>Tom adequado ao cliente</td><td>3</td><td>5</td></tr>\n<tr><td>Utilidade imediata</td><td>4</td><td>4</td></tr>\n<tr><td>Quanto precisei ajustar</td><td>3</td><td>4</td></tr>\n</tbody>\n</table>\n<p>Os números acima são apenas um modelo de planilha de comparação. Os seus virão do seu teste.</p>\n</div>\n<h2>Configurações básicas que valem cinco minutos</h2>\n<ul>\n<li><strong>Privacidade:</strong> procure a opção de configurações sobre histórico e uso das conversas para melhorar o modelo e entenda o que ela faz. Decida de forma consciente.</li>\n<li><strong>Instruções personalizadas:</strong> muitas ferramentas têm um campo para você descrever quem você é e como quer as respostas. Escreva uma vez e economize em todo pedido.</li>\n<li><strong>Projetos ou pastas:</strong> algumas permitem agrupar conversas e arquivos por assunto. Procure essa opção se você repete tarefas.</li>\n<li><strong>Conta separada:</strong> use conta de trabalho para trabalho. Evite misturar com a pessoal.</li>\n</ul>\n<p>Um modelo simples de instrução personalizada:</p>\n<pre>Sou gestor de uma distribuidora de pequeno porte em Passo Fundo. Escreva em português do Brasil, frases curtas, tom cordial e direto, sem exageros. Nunca invente números, leis ou fontes: se não souber, diga. Quando faltar informação, pergunte antes de responder.</pre>\n<div class=\"callout\">\n<p><strong>Gratuito ou pago?</strong> Comece com o que for gratuito e avalie se o limite atrapalha o seu uso. As condições de cada plano mudam com frequência, então consulte sempre a página oficial da ferramenta antes de decidir qualquer coisa.</p>\n</div>\n<h2>Reavalie de tempos em tempos</h2>\n<p>As ferramentas evoluem rápido, e a que ficou atrás hoje pode estar à frente em alguns meses. Por isso, não se apegue. Guarde o seu pedido de teste e a tabela de notas e refaça a comparação a cada semestre, ou quando algum colega indicar uma novidade. O método de pedido que você aprendeu vale em qualquer uma, e trocar de ferramenta leva minutos, porque o seu conhecimento está no modo de pedir, não no botão.</p>\n<div class=\"exercicio\">\n<h3>Exercício: o seu teste lado a lado</h3>\n<ol>\n<li>Escolha duas ferramentas com plano gratuito.</li>\n<li>Rode o mesmo pedido em 5 partes nas duas e preencha a tabela de comparação com notas de 1 a 5.</li>\n<li>Abra as configurações de cada uma, localize a opção sobre uso das conversas e anote o que está ativado.</li>\n<li>Escreva a sua instrução personalizada com o modelo acima e salve para usar em todo o curso.</li>\n</ol>\n</div>"
+        },
+        {
+          "slug": "alucinacao-como-conferir-o-que-a-ia-diz",
+          "titulo": "Alucinação: como conferir o que a IA diz",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: a resposta parece certa e está errada</h2>\n<p>O risco maior da IA não é ela errar de forma óbvia. É errar de forma convincente. Um texto bem escrito, com tom seguro e detalhes plausíveis passa a impressão de verdade. Se você repassa isso a um cliente ou usa numa decisão sem conferir, o erro vira seu. Esta aula dá um método simples para decidir o que conferir e como.</p>\n<h2>O que merece conferência sempre</h2>\n<ul>\n<li><strong>Números:</strong> valores, porcentagens, prazos, quantidades, datas.</li>\n<li><strong>Nomes e referências:</strong> leis, normas, artigos, estudos, empresas, pessoas.</li>\n<li><strong>Afirmações legais, fiscais ou de saúde:</strong> qualquer coisa que gere obrigação ou risco.</li>\n<li><strong>Informação que muda com o tempo:</strong> regras, tabelas, requisitos de órgãos.</li>\n</ul>\n<p>O que costuma ser seguro com revisão leve: reescrever o seu próprio texto, mudar tom, resumir um documento que você enviou, organizar uma lista que você forneceu.</p>\n<h2>Cinco técnicas de redução de risco</h2>\n<ol>\n<li><strong>Dê o material.</strong> Em vez de perguntar \"o que diz a lei sobre X\", cole o trecho oficial e peça para trabalhar só com ele. A IA inventa menos quando tem o texto à frente.</li>\n<li><strong>Autorize a dúvida.</strong> Inclua nas regras: \"Se não tiver certeza ou não tiver a informação, diga 'não sei' em vez de supor.\"</li>\n<li><strong>Peça a base.</strong> \"Indique de qual parte do texto fornecido saiu cada afirmação.\" Se ela não consegue apontar, desconfie.</li>\n<li><strong>Peça para listar suposições.</strong> \"Liste o que você assumiu que eu não disse.\"</li>\n<li><strong>Confira na fonte.</strong> Para tudo o que importa, abra o site oficial, o documento original ou pergunte a um profissional (contador, advogado, engenheiro).</li>\n</ol>\n<h2>Um exemplo de pedido que reduz o risco</h2>\n<div class=\"exemplo\">\n<pre>Vou colar abaixo o texto do regulamento interno da minha loja. Responda à pergunta usando SOMENTE esse texto. Para cada afirmação, cite o trecho em que se baseou. Se o texto não responder, escreva \"o texto não informa\".\n\nPergunta: um cliente pode trocar um produto sem etiqueta?\n\n[texto do regulamento]</pre>\n<p>O que esperar: uma resposta curta com a citação do trecho. Se o regulamento não fala disso, ela deve dizer \"o texto não informa\", e não inventar uma regra.</p>\n</div>\n<h2>Teste a IA com uma pergunta que você sabe responder</h2>\n<p>Uma forma de calibrar a sua confiança é perguntar algo que você domina por completo: uma regra do seu setor, o processo de uma tarefa sua. Veja onde ela acerta, onde exagera e onde inventa. Isso mostra o padrão de erro da ferramenta no seu assunto.</p>\n<h2>O gesto de segunda opinião</h2>\n<p>Peça à própria IA que critique a resposta: \"Revise a resposta anterior procurando erros, afirmações sem base e pontos que eu deveria conferir fora daqui.\" Ela costuma achar problemas que deixou passar. Não substitui a conferência na fonte, mas é um filtro rápido.</p>\n<div class=\"callout\">\n<p><strong>Regra de ouro:</strong> a IA rascunha, você responde pelo resultado. Nada que envolva cliente, dinheiro, lei ou saúde sai sem revisão humana.</p>\n</div>\n<h2>Fechando o módulo</h2>\n<p>Você agora sabe o que a IA é, como pedir bem, como conversar com ela e como reduzir erro. Nos próximos módulos o método sai da teoria e vira ferramenta de trabalho.</p>\n<h2>Quando a conferência vale o tempo</h2>\n<p>Conferir tudo é impossível, e não é a proposta. A pergunta útil é: se isto estiver errado, quanto custa? Um erro de vírgula num rascunho interno custa quase nada. Um valor errado numa proposta, um artigo de lei inventado num comunicado ou uma orientação de saúde equivocada custam caro. Dedique a conferência ao que tem custo alto e use leitura rápida no restante.</p>\n<div class=\"exercicio\">\n<h3>Exercício: caça ao erro</h3>\n<ol>\n<li>Peça à IA uma explicação sobre um assunto do seu setor que você domina bem.</li>\n<li>Marque com caneta tudo que está certo, impreciso ou errado.</li>\n<li>Repita o pedido com o texto-base colado e as regras \"use somente este texto\" e \"diga 'não sei'\".</li>\n<li>Compare: o que mudou? Anote qual técnica vai virar hábito para você.</li>\n</ol>\n</div>"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Um cliente reclama de uma cobrança e você pede à IA: \"Responda ao cliente\". A resposta vem genérica. Qual é o melhor próximo passo?",
+          "alternativas": [
+            "Trocar de ferramenta imediatamente",
+            "Aceitar o texto e só trocar o nome",
+            "Refazer o pedido com papel, contexto, tarefa, formato e regras",
+            "Pedir que a IA responda mais longo"
+          ],
+          "correta": 2,
+          "explicacao": "A resposta genérica quase sempre vem de pedido sem contexto. Entregar as 5 partes reduz o que a IA precisa adivinhar."
+        },
+        {
+          "pergunta": "A IA afirma que existe uma lei específica sobre o seu assunto e cita um número de artigo. O que fazer antes de usar?",
+          "alternativas": [
+            "Conferir no texto oficial ou com um profissional",
+            "Pedir que repita com mais confiança",
+            "Usar, porque ela citou o número",
+            "Apagar a conversa e esquecer"
+          ],
+          "correta": 0,
+          "explicacao": "A IA pode inventar referências com aparência real. Leis, números e prazos devem ser conferidos na fonte."
+        },
+        {
+          "pergunta": "A resposta ficou boa, mas longa demais e formal demais. O que fazer?",
+          "alternativas": [
+            "Começar uma nova conversa do zero",
+            "Pedir apenas \"melhore\"",
+            "Escrever tudo manualmente",
+            "Devolver ajustes curtos: reduzir pela metade e tom mais direto"
+          ],
+          "correta": 3,
+          "explicacao": "Ajustes específicos de tamanho e tom aproveitam o que já está bom. \"Melhore\" é vago demais."
+        },
+        {
+          "pergunta": "Você precisa saber o que diz o regulamento da sua empresa sobre trocas. Qual pedido reduz mais o risco de erro?",
+          "alternativas": [
+            "\"O que normalmente dizem os regulamentos de loja?\"",
+            "Colar o regulamento e pedir resposta somente com base nele, citando o trecho",
+            "Perguntar sem contexto e pedir para ter certeza",
+            "Pedir que a IA invente um regulamento padrão e usar"
+          ],
+          "correta": 1,
+          "explicacao": "Dar o material e exigir citação do trecho limita a invenção e permite a você conferir a resposta."
+        }
+      ]
+    },
+    {
+      "titulo": "Escrever melhor e mais rápido",
+      "descricao": "Use a IA para montar propostas, e-mails, respostas a clientes e posts em minutos, mantendo o tom da sua empresa e sem abrir mão da revisão.",
+      "aulas": [
+        {
+          "slug": "propostas-comerciais-em-minutos",
+          "titulo": "Propostas comerciais em minutos",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: proposta que demora e sai diferente a cada vez</h2>\n<p>Montar uma proposta do zero toma tempo, e cada uma sai com um jeito. O cliente que pediu orçamento hoje vai comparar com outros amanhã. A IA ajuda a ter uma estrutura padrão, um texto claro e uma versão pronta em poucos minutos, desde que você forneça os dados corretos. Quem define preço, prazo e condições é você. A IA organiza e escreve.</p>\n<h2>A estrutura de uma boa proposta</h2>\n<ol>\n<li><strong>Entendimento do problema:</strong> mostra que você ouviu o cliente.</li>\n<li><strong>O que será entregue:</strong> escopo claro, item por item.</li>\n<li><strong>O que não está incluído:</strong> evita mal-entendido depois.</li>\n<li><strong>Prazo e condições:</strong> datas, forma de pagamento, validade da proposta.</li>\n<li><strong>Investimento:</strong> o valor que você definiu.</li>\n<li><strong>Próximo passo:</strong> o que o cliente faz para aceitar.</li>\n</ol>\n<h2>Do rascunho de anotações à proposta</h2>\n<p>O caminho mais rápido é você despejar as anotações da conversa com o cliente e pedir à IA que organize. Veja um exemplo para uma empresa de manutenção de ar-condicionado.</p>\n<div class=\"exemplo\">\n<pre>Papel: você é assistente comercial de uma empresa de manutenção de ar-condicionado.\nContexto: conversei com o responsável por um escritório com 6 aparelhos. Ele reclamou que a última empresa atrasou e não deu garantia. Anotações: limpeza e verificação de 6 aparelhos, visita única, valor definido por mim: [VALOR], prazo para realizar: até 5 dias úteis após aprovação, garantia do serviço: 90 dias, pagamento: 50% na aprovação e 50% na conclusão. Não inclui troca de peças.\nTarefa: escreva uma proposta comercial seguindo esta estrutura: entendimento do problema, o que será entregue, o que não está incluído, prazo e condições, investimento, próximo passo.\nFormato: linguagem simples, até 350 palavras, títulos curtos em cada parte.\nRegras: use somente as informações acima, não invente valores, prazos ou garantias; onde faltar informação, escreva [PREENCHER].</pre>\n<p>O que esperar: uma proposta organizada, com o problema do atraso reconhecido, o escopo e a exclusão de peças bem destacados, e os campos [VALOR] e [PREENCHER] sinalizados para você completar.</p>\n</div>\n<h2>O que você sempre confere</h2>\n<ul>\n<li>Valores e prazos escritos corretamente (a IA pode trocar números ao reescrever).</li>\n<li>Se algum compromisso foi inventado (garantia, desconto, prazo mais curto).</li>\n<li>Nome do cliente, da empresa e das condições combinadas.</li>\n<li>O que está fora do escopo, bem claro.</li>\n</ul>\n<h2>Crie o seu modelo-base</h2>\n<p>Depois que uma proposta ficar boa, peça: \"Transforme esta proposta em um modelo reutilizável, trocando os dados específicos por marcadores entre colchetes.\" Salve esse modelo. Na próxima vez, você só preenche e pede ajustes de tom. Assim a IA vira um acelerador de um padrão seu, não um gerador aleatório.</p>\n<h2>Adapte para o tipo de cliente</h2>\n<p>Com a mesma base você pode pedir versões: \"Reescreva para um cliente mais técnico, com mais detalhe do escopo\" ou \"Versão curta de 120 palavras para enviar por WhatsApp, com link para o PDF completo\". O conteúdo é o mesmo, a embalagem muda conforme quem vai ler.</p>\n<div class=\"callout\">\n<p><strong>Cuidado:</strong> proposta é compromisso. Leia inteira antes de enviar, e use cláusulas de contrato apenas se um profissional da área jurídica as tiver validado. A IA pode escrever bem algo que juridicamente não protege você.</p>\n</div>\n<h2>Quando a proposta é grande</h2>\n<p>Para propostas mais longas, divida o trabalho em etapas: primeiro peça só o entendimento do problema e valide com você; depois o escopo; depois as condições. Assim você corrige cedo, em vez de descobrir no final que a IA entendeu mal o pedido do cliente. Se o cliente enviou um briefing, resuma-o antes, sem dados pessoais, e use o resumo como contexto da proposta.</p>\n<div class=\"exercicio\">\n<h3>Exercício: a sua proposta-modelo</h3>\n<ol>\n<li>Pegue as anotações de um orçamento recente e retire nomes e dados pessoais.</li>\n<li>Peça a proposta usando o pedido em 5 partes e a estrutura de seis blocos.</li>\n<li>Confira valores, prazos e exclusões e corrija.</li>\n<li>Peça o modelo reutilizável com marcadores e salve em um documento da empresa.</li>\n</ol>\n</div>",
+          "material": {
+            "titulo": "Estrutura de proposta e prompts de apoio",
+            "conteudo": "ESTRUTURA DA PROPOSTA (use como lista de conferência)\n1. Entendimento do problema do cliente\n2. O que será entregue (item por item)\n3. O que NÃO está incluído\n4. Prazo e condições (pagamento, validade da proposta)\n5. Investimento (valor definido por você)\n6. Próximo passo para aceitar\n\nPROMPT 1 - Montar a proposta\nPapel: você é assistente comercial de [tipo de empresa].\nContexto: [anotações da conversa, sem dados pessoais; valor: [VALOR]; prazo; condições; o que não inclui].\nTarefa: escreva uma proposta com as 6 partes acima.\nFormato: linguagem simples, até [N] palavras, títulos curtos.\nRegras: use somente as informações acima; não invente valores, prazos ou garantias; onde faltar informação, escreva [PREENCHER].\n\nPROMPT 2 - Versão curta para WhatsApp\nResuma a proposta acima em até 120 palavras, cordial e direto, terminando com o próximo passo.\n\nPROMPT 3 - Transformar em modelo\nTransforme esta proposta em um modelo reutilizável, trocando os dados específicos por marcadores entre colchetes.\n\nPROMPT 4 - Revisão final\nRevise a proposta procurando: números que não batem com os dados que informei, promessas que eu não fiz e trechos ambíguos. Liste os problemas."
+          }
+        },
+        {
+          "slug": "emails-e-respostas-a-clientes",
+          "titulo": "E-mails e respostas a clientes",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: a caixa de entrada come o seu dia</h2>\n<p>Responder dúvidas, cobrar pagamento, dar notícia ruim, pedir informação a fornecedor. São textos pequenos, repetitivos e que exigem cuidado com o tom. Cada um leva poucos minutos, mas somados consomem horas. A IA reduz o tempo de cada um, desde que você mantenha duas regras: ela escreve, você revisa; e nenhum dado pessoal de cliente vai para o pedido.</p>\n<h2>Trabalhe com marcadores, não com dados reais</h2>\n<p>Em vez de colar o e-mail do cliente com nome, CPF e endereço, descreva a situação e use marcadores: [NOME], [PEDIDO], [DATA]. A IA escreve o texto completo e você preenche os campos na hora de enviar. Se precisar da resposta ao e-mail recebido, copie apenas o conteúdo que importa e apague nomes, números de documento, endereços e telefones antes de colar.</p>\n<h2>Os cinco tipos de mensagem que mais se repetem</h2>\n<ul>\n<li><strong>Resposta a dúvida:</strong> informação clara, sem enrolar.</li>\n<li><strong>Cobrança educada:</strong> firme sem ser agressiva.</li>\n<li><strong>Notícia ruim:</strong> atraso, falta de estoque, erro seu.</li>\n<li><strong>Reclamação:</strong> reconhecer, resolver, manter o cliente.</li>\n<li><strong>Pedido a fornecedor:</strong> objetivo, com prazo.</li>\n</ul>\n<h2>Exemplo: cobrança educada</h2>\n<div class=\"exemplo\">\n<pre>Papel: você é o financeiro de um escritório de contabilidade.\nContexto: um cliente está com o pagamento de honorários atrasado há 10 dias. Ele sempre pagou em dia antes. Quero cobrar sem constranger e abrir espaço para ele explicar se houve problema.\nTarefa: escreva um e-mail curto de cobrança.\nFormato: assunto + corpo de até 90 palavras, tom cordial e profissional.\nRegras: não ameace, não cite multa nem juros, use [NOME], [VALOR] e [VENCIMENTO] como marcadores, e informe que o boleto segue em anexo.</pre>\n<p>O que esperar: assunto claro, uma abertura que reconhece o histórico do cliente, a informação do atraso, um convite a falar se houve algum problema, e os marcadores no lugar dos dados.</p>\n</div>\n<h2>Exemplo: notícia ruim</h2>\n<p>Para erros ou atrasos, peça que a mensagem siga uma ordem: reconhecer o problema, explicar em uma frase sem desculpas excessivas, dizer o que será feito e quando, e deixar um canal de contato. Mensagens assim reduzem a ansiedade do cliente porque trazem ação e prazo, não só desculpa.</p>\n<pre>Escreva uma mensagem informando que o produto [PRODUTO] está em falta por mais 7 dias. Estrutura: reconhecer o problema, explicar em uma frase, oferecer duas alternativas (aguardar ou trocar por modelo similar) e dizer como responder. Até 6 linhas, tom cordial.</pre>\n<h2>Crie respostas-padrão para o que se repete</h2>\n<p>Liste as dez perguntas que mais chegam ao seu atendimento: horário, prazo, forma de pagamento, política de troca. Peça à IA uma resposta-padrão para cada uma, com o seu tom, e salve em um documento compartilhado com a equipe. Só entre nelas informações que você confirmou. Revise a cada vez que algo mudar, porque resposta desatualizada é pior que resposta nenhuma.</p>\n<h2>Resposta a uma mensagem recebida</h2>\n<p>Quando precisar responder a uma mensagem específica, resuma-a em uma frase sem dados pessoais e diga o que quer responder:</p>\n<pre>O cliente [NOME] reclama que a peça chegou com defeito e quer a troca. Nossa política: troca em até 7 dias com a peça devolvida. Escreva uma resposta acolhedora que explique como fazer a troca, sem acusar o cliente nem prometer reembolso.</pre>\n<div class=\"callout\">\n<p><strong>Antes de enviar, sempre:</strong> leia inteiro, confira nomes e valores, tire frases que você nunca diria e veja se a mensagem não promete nada que a empresa não cumpre. A IA não conhece a sua política, só o que você escreveu.</p>\n</div>\n<div class=\"exercicio\">\n<h3>Exercício: três respostas-padrão</h3>\n<ol>\n<li>Escolha as três mensagens que você mais repete na semana.</li>\n<li>Para cada uma, escreva o pedido em 5 partes com marcadores no lugar de dados pessoais.</li>\n<li>Ajuste o tom até soar como você e salve as três versões em um arquivo.</li>\n<li>Na próxima vez que chegar uma dessas mensagens, use o texto salvo e meça quanto tempo economizou.</li>\n</ol>\n</div>"
+        },
+        {
+          "slug": "posts-e-textos-de-divulgacao",
+          "titulo": "Posts e textos de divulgação",
+          "duracao": "25 min",
+          "conteudo": "<h2>O problema: falta ideia, falta tempo, falta constância</h2>\n<p>Muita empresa pequena sabe que precisa aparecer nas redes e no Google, mas trava na hora de escrever. Falta ideia do que postar, falta tempo para redigir e a rotina engole a constância. A IA ajuda nos três pontos: sugere temas, escreve rascunhos e adapta o mesmo conteúdo para formatos diferentes. A autenticidade, os fatos e a foto de verdade continuam sendo seus.</p>\n<h2>Comece por temas, não por posts</h2>\n<p>Em vez de pedir \"escreva um post\", peça ideias com base no que o seu cliente pergunta. Esse material você tem: as dúvidas que chegam no balcão e no WhatsApp.</p>\n<div class=\"exemplo\">\n<pre>Papel: você é responsável pelo conteúdo de uma clínica de fisioterapia de bairro.\nContexto: nossos pacientes perguntam com frequência: quanto tempo dura o tratamento, se precisa de pedido médico, o que fazer entre as sessões, e se atendemos convênio.\nTarefa: sugira 12 temas de post, cada um com um título e uma frase explicando o ângulo.\nFormato: tabela com 3 colunas: tema, formato sugerido (texto, carrossel, vídeo curto) e dúvida do cliente que responde.\nRegras: não prometa cura nem resultado, não use termos que garantam melhora, e lembre que informações de saúde precisam de cuidado.</pre>\n<p>O que esperar: uma tabela com doze ideias úteis, ligadas às dúvidas reais. Você escolhe as melhores e descarta as demais.</p>\n</div>\n<h2>Do tema ao rascunho</h2>\n<p>Com o tema escolhido, dê à IA o conteúdo que só você tem: o seu jeito de explicar, dois ou três pontos fixos e o que você quer que o leitor faça no final. Quando você fornece a substância, ela fornece a forma.</p>\n<pre>Escreva um post para Instagram com o tema \"Precisa de pedido médico para fazer fisioterapia?\". Pontos que devem aparecer: [explique aqui a regra da sua clínica e o que você confirmou]. Até 120 palavras, tom acolhedor e claro, uma pergunta no início e um convite para chamar no WhatsApp no final. Não use hashtags exageradas: no máximo 3.</pre>\n<h2>Um conteúdo, vários formatos</h2>\n<p>Depois que um texto está bom, reaproveite. Peça: \"Transforme este texto em: (1) roteiro de vídeo de 30 segundos, (2) 5 slides de carrossel com uma frase cada, (3) uma mensagem para lista de transmissão no WhatsApp.\" Você produz um conteúdo e ganha quatro peças.</p>\n<h2>Descrição de produtos e serviços</h2>\n<p>Para lojas e prestadores, a IA acelera a descrição de catálogo. Informe as características reais (medidas, material, uso) e peça uma descrição em 3 versões de tamanho. Confira se todas as especificações estão corretas: é comum a IA acrescentar uma característica que o produto não tem.</p>\n<h2>Cuidados importantes</h2>\n<ul>\n<li><strong>Não invente depoimento, cliente ou resultado.</strong> Nunca peça à IA para criar avaliações ou casos de sucesso. Isso engana o público e pode gerar problema.</li>\n<li><strong>Evite promessa.</strong> Em saúde, estética, finanças e direito há regras próprias de publicidade dos conselhos profissionais. Na dúvida, consulte a entidade da sua área.</li>\n<li><strong>Textos iguais aos de todo mundo.</strong> Se você aceita tudo sem mexer, o post fica com cara de modelo. Acrescente um detalhe real da sua empresa: um exemplo do dia a dia, uma pergunta que um cliente fez.</li>\n<li><strong>Imagem de pessoa real.</strong> Não use foto de cliente ou funcionário sem autorização.</li>\n</ul>\n<div class=\"callout\">\n<p><strong>Dica de constância:</strong> reserve uma hora por semana. Em 20 minutos peça os temas, em 30 escreva três rascunhos, em 10 revise e agende. Ritmo pequeno, mantido, vale mais que um mês de empolgação seguido de silêncio.</p>\n</div>\n<div class=\"exercicio\">\n<h3>Exercício: o calendário do mês</h3>\n<ol>\n<li>Liste cinco dúvidas reais que seus clientes fazem.</li>\n<li>Peça 12 temas de post em tabela, com o formato sugerido.</li>\n<li>Escolha 4 e peça rascunhos, fornecendo você os fatos de cada um.</li>\n<li>Revise, acrescente um detalhe real da sua empresa em cada texto e agende.</li>\n</ol>\n</div>"
+        },
+        {
+          "slug": "revisao-de-texto-e-tom-da-empresa",
+          "titulo": "Revisão de texto e o tom da sua empresa",
+          "duracao": "25 min",
+          "conteudo": "<h2>O problema: cada pessoa escreve de um jeito</h2>\n<p>Numa empresa com mais de duas pessoas escrevendo para clientes, o tom varia: um é seco, outro é caloroso demais, outro comete erro de português. Para o cliente, tudo isso é a mesma empresa. A IA é uma ótima revisora: corrige, ajusta o tom e aponta o que está confuso. E funciona como guardiã do estilo, se você ensinar qual é.</p>\n<h2>Revisão em três níveis</h2>\n<ol>\n<li><strong>Correção:</strong> ortografia, pontuação, concordância. Peça: \"Corrija apenas erros, sem mudar o meu estilo, e mostre o que alterou.\"</li>\n<li><strong>Clareza:</strong> frases longas, parágrafos confusos. Peça: \"Aponte os trechos difíceis de entender e sugira versões mais claras.\"</li>\n<li><strong>Tom:</strong> formal, cordial, firme, acolhedor. Peça: \"Reescreva com tom mais cordial, mantendo todas as informações.\"</li>\n</ol>\n<p>Separe os níveis. Se você pede tudo junto, a IA reescreve o texto inteiro e você perde o controle do que mudou.</p>\n<h2>Peça sempre para mostrar as mudanças</h2>\n<p>Em textos importantes, peça duas saídas: o texto novo e uma lista curta do que foi alterado e por quê. Assim você aprende com as correções e detecta se a IA mudou o sentido, por exemplo trocando um prazo ou suavizando demais uma condição.</p>\n<div class=\"exemplo\">\n<pre>Revise o texto abaixo em dois passos.\n1) Corrija erros de português sem mudar o sentido nem o estilo.\n2) Liste, em tópicos, cada mudança feita e o motivo.\nSe alguma informação do texto parecer inconsistente (datas, valores), aponte sem corrigir.\n\nTexto: \"Prezado cliente, informamos que o prazo de entrega foi alterado para 15 dias uteis e o frete não sera cobrado nas compras acima de [VALOR]. Qualquer duvida estamos a disposição.\"</pre>\n<p>O que esperar: o texto corrigido (dias úteis, será, dúvida, à disposição) e uma lista objetiva das alterações. Observe que a IA não deve mudar o prazo nem o valor.</p>\n</div>\n<h2>Crie o guia de tom da sua empresa</h2>\n<p>Em vez de repetir \"tom cordial\" em todo pedido, escreva um guia de voz em um parágrafo e use sempre. Se você já tem textos de que gosta, peça à IA para descrever o estilo:</p>\n<pre>Leia os três textos abaixo, que representam a forma como a minha empresa fala com clientes. Descreva o estilo em 6 tópicos: tom, tamanho das frases, vocabulário que usamos, vocabulário que evitamos, como começamos e como terminamos as mensagens. Depois escreva um guia de voz de um parágrafo que eu possa colar em futuros pedidos.</pre>\n<p>Guarde o parágrafo resultante. Ele vira o campo \"Regras de tom\" em todos os pedidos de texto, e todos na equipe escrevem com a mesma voz.</p>\n<h2>Teste de leitura do cliente</h2>\n<p>Peça: \"Leia este texto como se fosse um cliente que não conhece nosso setor. Aponte palavras técnicas, siglas e trechos que ele não entenderia.\" É um jeito rápido de tirar jargão.</p>\n<h2>Limites</h2>\n<ul>\n<li>Revisão de português é boa, mas não infalível. Em documento formal, releia.</li>\n<li>Tom suave demais pode mudar o sentido de uma cobrança ou de uma regra. Confira.</li>\n<li>Não cole textos com dados pessoais de terceiros.</li>\n</ul>\n<div class=\"callout\">\n<p><strong>Resumo do módulo:</strong> o ganho em escrita vem de quatro hábitos: dar contexto, usar marcadores no lugar de dados pessoais, refinar em rodadas e revisar antes de enviar.</p>\n</div>\n<h2>Quando não usar a IA para revisar</h2>\n<p>Alguns textos pedem sua voz acima de tudo: uma mensagem de condolências a um cliente, um pedido de desculpas por um erro grave, um comunicado delicado à equipe. Use a IA, no máximo, para checar a clareza. A empatia que o leitor percebe vem de quem escreve, e texto polido demais pode soar frio justamente quando o momento pede humanidade.</p>\n<div class=\"exercicio\">\n<h3>Exercício: o guia de voz</h3>\n<ol>\n<li>Separe três textos seus de que você gosta (sem dados pessoais).</li>\n<li>Peça à IA a descrição do estilo e o parágrafo de guia de voz.</li>\n<li>Teste o guia: peça um texto novo usando-o e compare com os seus.</li>\n<li>Ajuste o guia até soar como a empresa e compartilhe com a equipe.</li>\n</ol>\n</div>",
+          "material": {
+            "titulo": "Biblioteca de prompts de escrita",
+            "conteudo": "BIBLIOTECA DE PROMPTS - ESCRITA E ATENDIMENTO\n(Troque o que estiver entre colchetes. Nunca cole dados pessoais de clientes: use [NOME], [PEDIDO], [DATA].)\n\n1. RESPOSTA A DÚVIDA\nPapel: atendimento de [tipo de empresa]. Contexto: o cliente pergunta [dúvida]. Nossa regra é [regra confirmada]. Tarefa: escreva uma resposta clara. Formato: até 5 linhas, tom [cordial/direto]. Regras: não invente informação; use [NOME] no lugar do nome.\n\n2. COBRANÇA EDUCADA\nEscreva um e-mail curto de cobrança para um cliente com pagamento atrasado há [N] dias, que costuma pagar em dia. Tom cordial e firme, sem ameaça, abrindo espaço para ele explicar. Até 90 palavras. Use [NOME], [VALOR], [VENCIMENTO].\n\n3. NOTÍCIA RUIM\nEscreva uma mensagem informando [problema]. Ordem: reconhecer, explicar em uma frase, dizer o que faremos e quando, indicar como falar conosco. Até 6 linhas.\n\n4. TEMAS DE POST\nSugira 12 temas de post para [tipo de empresa], baseados nas dúvidas: [lista de dúvidas]. Tabela com tema, formato e dúvida que responde. Não prometa resultado.\n\n5. REVISÃO EM DOIS PASSOS\nCorrija erros de português sem mudar sentido nem estilo e liste cada mudança com o motivo. Se algum dado parecer inconsistente, aponte sem corrigir.\n\n6. TOM DA EMPRESA\nDescreva o estilo destes três textos em 6 tópicos e escreva um parágrafo de guia de voz que eu possa colar em futuros pedidos.\n\n7. TESTE DE LEITURA\nLeia como um cliente que não conhece o nosso setor e aponte palavras técnicas, siglas e trechos difíceis, com sugestão de troca.\n\n8. VERSÕES\nEscreva 3 versões deste texto: curta (até 40 palavras), média (até 90) e completa (até 150)."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Você vai pedir à IA uma resposta a um cliente que reclamou do produto. O que colocar no pedido?",
+          "alternativas": [
+            "Marcadores como [NOME] e a descrição da situação, sem dados pessoais",
+            "Nome completo, CPF e endereço do cliente",
+            "O cliente inteiro copiado do cadastro",
+            "Nada, só \"responda\""
+          ],
+          "correta": 0,
+          "explicacao": "Marcadores permitem um texto completo sem expor dados pessoais; você preenche na hora de enviar."
+        },
+        {
+          "pergunta": "A IA escreveu uma proposta e incluiu \"garantia de 12 meses\", que você não informou. O que fazer?",
+          "alternativas": [
+            "Manter, porque parece bom para vender",
+            "Enviar assim e ajustar se o cliente reclamar",
+            "Pedir que a IA reforce a garantia",
+            "Remover ou corrigir, pois a IA inventou um compromisso"
+          ],
+          "correta": 3,
+          "explicacao": "Compromissos inventados geram obrigação para a empresa. A revisão humana deve eliminar o que não foi combinado."
+        },
+        {
+          "pergunta": "Você quer ideias de post para sua empresa. Qual caminho dá resultados mais úteis?",
+          "alternativas": [
+            "Pedir \"escreva um post\" sem contexto",
+            "Pedir temas a partir das dúvidas reais que seus clientes fazem",
+            "Pedir que a IA invente depoimentos de clientes",
+            "Copiar posts de concorrentes e pedir variações"
+          ],
+          "correta": 1,
+          "explicacao": "Temas ligados a dúvidas reais são relevantes e verdadeiros. Depoimentos inventados enganam o público."
+        },
+        {
+          "pergunta": "Um texto revisado pela IA ficou mais suave, mas o prazo de pagamento sumiu. Qual hábito teria evitado o problema?",
+          "alternativas": [
+            "Usar sempre a primeira versão",
+            "Pedir mais uma revisão, sem conferir",
+            "Pedir a lista das mudanças feitas e conferir antes de enviar",
+            "Revisar só a ortografia"
+          ],
+          "correta": 2,
+          "explicacao": "Pedir as mudanças listadas e ler o resultado permite detectar alterações de sentido."
+        }
+      ]
+    },
+    {
+      "titulo": "Planilhas, números e documentos",
+      "descricao": "Resuma contratos e PDFs, peça análises de planilhas e aprenda a conferir cálculos, sabendo exatamente onde a IA ajuda e onde ela erra.",
+      "aulas": [
+        {
+          "slug": "resumir-contratos-e-pdfs",
+          "titulo": "Resumir contratos, relatórios e PDFs",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: documento longo, pouco tempo</h2>\n<p>Contrato de fornecedor, proposta de seguro, relatório do contador, edital, manual de equipamento. Textos longos, escritos para quem tem tempo e formação para lê-los. A IA lê rápido e organiza em minutos o que você levaria uma tarde. Mas há uma diferença grande entre <em>entender melhor</em> um documento e <em>decidir com base</em> no resumo da IA. Esta aula ensina a primeira coisa e mostra o limite da segunda.</p>\n<h2>Antes de enviar o documento</h2>\n<p>Pergunte-se: este arquivo tem dado pessoal de cliente, de funcionário ou informação confidencial? Se sim, remova ou oculte esses trechos, ou use uma ferramenta que a sua empresa aprovou para esse tipo de conteúdo. Contratos costumam trazer CPF, endereço e dados bancários. Sem avaliar a política da ferramenta, não envie.</p>\n<h2>O resumo em camadas</h2>\n<p>Em vez de pedir \"resuma\", peça camadas, do geral ao específico:</p>\n<ol>\n<li><strong>Visão geral:</strong> do que trata o documento, em 5 linhas.</li>\n<li><strong>Pontos de atenção:</strong> prazos, valores, multas, renovação automática, condições de cancelamento.</li>\n<li><strong>Dúvidas:</strong> o que está ambíguo ou ausente.</li>\n<li><strong>Perguntas para o profissional:</strong> o que levar ao advogado ou contador.</li>\n</ol>\n<div class=\"exemplo\">\n<pre>Papel: você é um assistente que ajuda um gestor de pequena empresa a entender contratos. Você não é advogado e não dá parecer jurídico.\nContexto: vou colar o texto de um contrato de prestação de serviços com um fornecedor, com dados pessoais já removidos.\nTarefa: faça (1) um resumo de 5 linhas; (2) uma tabela com prazo de vigência, valores, forma de reajuste, multa de rescisão, renovação e foro, citando o trecho de onde tirou cada item; (3) uma lista de cláusulas ambíguas ou que merecem atenção; (4) 5 perguntas que devo fazer ao meu advogado.\nRegras: use somente o texto colado; se um item não existir no contrato, escreva \"não consta\"; não invente cláusulas.\n\n[texto do contrato]</pre>\n<p>O que esperar: uma tabela com cada item e o trecho citado, a lista de pontos de atenção e as perguntas. O campo \"não consta\" é um bom sinal: mostra que a IA não preencheu lacuna com suposição.</p>\n</div>\n<h2>Confira os trechos citados</h2>\n<p>A regra de ouro é abrir o contrato original e conferir os trechos que a IA citou, principalmente valores, prazos e multas. Se a IA citar algo que você não encontra no documento, descarte aquela informação. Resumo é mapa. O território continua sendo o texto.</p>\n<h2>Outros documentos que se beneficiam</h2>\n<ul>\n<li><strong>Relatórios longos:</strong> peça o resumo executivo e as três decisões que o relatório sugere.</li>\n<li><strong>Manuais de equipamento:</strong> peça um passo a passo da rotina de manutenção, e confira com o manual.</li>\n<li><strong>Editais e regulamentos:</strong> peça uma lista de requisitos e prazos, em tabela, citando a página.</li>\n<li><strong>E-mails longos e cadeias de conversa:</strong> peça o que foi decidido e o que está pendente, sem dados pessoais.</li>\n</ul>\n<h2>Documento grande demais</h2>\n<p>Se o arquivo passa do limite da ferramenta, divida em partes e peça um resumo de cada uma. No fim, cole os resumos e peça o resumo geral. Para perguntas pontuais, é melhor enviar só o trecho relevante do que o documento inteiro.</p>\n<div class=\"callout\">\n<p><strong>Limite claro:</strong> a IA não substitui advogado, contador ou engenheiro. Use o resumo para entender o documento e preparar boas perguntas. A decisão sobre assinar, cancelar ou contestar passa por um profissional quando houver risco real.</p>\n</div>\n<h2>Compare versões de um documento</h2>\n<p>Outro uso prático é comparar duas versões de um mesmo documento, como um contrato renovado e o anterior. Cole os trechos relevantes, sem dados pessoais, e peça uma tabela com o que mudou: prazo, valor, multa, reajuste. A IA localiza diferenças que passam despercebidas numa leitura corrida. Mesmo assim, abra os dois documentos e confirme cada alteração antes de decidir qualquer coisa.</p>\n<div class=\"exercicio\">\n<h3>Exercício: o contrato que você nunca leu direito</h3>\n<ol>\n<li>Escolha um contrato ou documento longo da empresa e remova dados pessoais.</li>\n<li>Peça o resumo em camadas com a tabela e a coluna de trecho citado.</li>\n<li>Abra o original e confira três itens: prazo, valor e multa.</li>\n<li>Anote as perguntas sugeridas e leve as relevantes ao profissional da área.</li>\n</ol>\n</div>",
+          "material": {
+            "titulo": "Roteiro de resumo de documentos",
+            "conteudo": "ROTEIRO PARA RESUMIR DOCUMENTOS LONGOS\n\nANTES DE ENVIAR\n[ ] O documento tem dado pessoal (CPF, endereço, telefone, dados bancários)? Remova ou oculte.\n[ ] Tem informação confidencial da empresa? Avalie a política da ferramenta antes.\n[ ] A ferramenta é uma que a empresa aprovou para esse tipo de conteúdo?\n\nPROMPT - RESUMO EM CAMADAS\nVocê ajuda um gestor de pequena empresa a entender documentos. Não é advogado e não dá parecer.\nVou colar o texto de [tipo de documento], com dados pessoais removidos.\nFaça:\n1) resumo de 5 linhas;\n2) tabela com [itens: vigência, valores, reajuste, multa, renovação, foro] e o trecho de onde tirou cada item;\n3) lista de pontos ambíguos ou que merecem atenção;\n4) 5 perguntas para eu levar ao [advogado/contador].\nRegras: use somente o texto colado; se não constar, escreva \"não consta\"; não invente cláusulas.\n\nDEPOIS DA RESPOSTA\n[ ] Abri o original e conferi valores, prazos e multas.\n[ ] Descartei qualquer item cujo trecho não encontrei.\n[ ] Levei as dúvidas relevantes ao profissional."
+          }
+        },
+        {
+          "slug": "analisar-planilhas-com-ia",
+          "titulo": "Analisar planilhas com IA",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: dados na planilha, respostas fora dela</h2>\n<p>Você tem uma planilha de vendas, estoque ou contas a receber e uma pergunta: qual produto dá mais lucro, quais clientes atrasam, onde estão as perdas. Dominar fórmulas e tabelas dinâmicas leva tempo. A IA pode explicar o que fazer, sugerir fórmulas e, em algumas ferramentas, analisar o arquivo. Há dois cuidados: os dados que você envia e a conferência dos números.</p>\n<h2>Dois jeitos de usar</h2>\n<ol>\n<li><strong>A IA como professora de planilha.</strong> Você descreve a estrutura e a pergunta; ela diz qual fórmula ou tabela dinâmica usar e como. Você executa na sua planilha, e os dados nunca saem dela. É o jeito mais seguro e muito eficaz.</li>\n<li><strong>A IA analisando os dados.</strong> Você envia o arquivo ou cola a tabela e pede a análise. É útil, mas exige remover dados pessoais e conferir o resultado, porque contas feitas \"de cabeça\" pela IA podem errar.</li>\n</ol>\n<h2>Primeiro jeito: a IA ensina, você executa</h2>\n<div class=\"exemplo\">\n<pre>Tenho uma planilha de vendas de uma loja de autopeças. Colunas: A = data, B = produto, C = categoria, D = quantidade, E = valor unitário, F = vendedor. Quero saber o faturamento por categoria em cada mês e o produto mais vendido de cada categoria. Explique passo a passo, para quem usa Excel (ou Google Planilhas) no nível básico, como fazer com tabela dinâmica e com fórmulas. Se faltar alguma coluna, me diga.</pre>\n<p>O que esperar: a indicação de criar uma coluna de faturamento (quantidade vezes valor), a montagem da tabela dinâmica com linhas, colunas e valores, e fórmulas alternativas. Você aplica e vê o resultado na sua tela.</p>\n</div>\n<h2>Segundo jeito: análise dos dados</h2>\n<p>Ao colar um recorte da planilha, use dados agregados ou anonimizados. Troque nomes de clientes por códigos (C001, C002), retire CPF, telefone e endereço. Para análise de vendas, muitas vezes basta data, produto, quantidade e valor.</p>\n<pre>Abaixo está uma tabela de vendas dos últimos 3 meses, sem dados de clientes. Responda: (1) quais 5 produtos tiveram maior faturamento; (2) em que mês houve queda e de quanto, em percentual; (3) 3 hipóteses para a queda. Mostre os cálculos que fez para eu conferir. Se os dados não forem suficientes para concluir, diga.\n\n[tabela]</pre>\n<p>Duas regras no pedido valem ouro: \"mostre os cálculos\" e \"se os dados não forem suficientes, diga\". Sem elas, a IA pode apresentar hipótese como se fosse fato.</p>\n<h2>Fórmulas e limpeza de dados</h2>\n<p>Uma das melhores utilidades é pedir fórmulas: \"Escreva uma fórmula que some a coluna D quando a coluna C for igual a 'Freios'\" ou \"Como separar nome e sobrenome que estão na mesma célula?\". Também vale para limpar dados: padronizar datas, remover duplicados, corrigir maiúsculas. A IA explica o caminho e você testa em uma cópia da planilha.</p>\n<h2>Interpretação, não só contas</h2>\n<p>Depois que os números estão certos, peça para organizar o que eles dizem: \"Escreva um parágrafo para a diretoria resumindo estes resultados, sem opinar além dos dados\". A IA é boa em transformar tabela em texto claro. Mas hipóteses sobre causas são sugestões: você conhece o negócio e decide o que faz sentido.</p>\n<div class=\"callout\">\n<p><strong>Faça sempre uma cópia:</strong> antes de aplicar qualquer fórmula ou limpeza sugerida, trabalhe numa cópia da planilha. Se algo der errado, o original está intacto.</p>\n</div>\n<div class=\"exercicio\">\n<h3>Exercício: uma pergunta, uma planilha</h3>\n<ol>\n<li>Escolha uma pergunta de negócio que você responde \"no olho\" hoje (vendas por categoria, atrasos por mês).</li>\n<li>Descreva as colunas da planilha para a IA, sem enviar dados, e peça o passo a passo.</li>\n<li>Execute na cópia da planilha e compare com o que você imaginava.</li>\n<li>Anote o que a IA acertou e se algum passo exigiu correção.</li>\n</ol>\n</div>"
+        },
+        {
+          "slug": "conferir-calculos-e-numeros",
+          "titulo": "Conferir cálculos e números da IA",
+          "duracao": "25 min",
+          "conteudo": "<h2>O problema: conta bem explicada e errada</h2>\n<p>A IA escreve com a mesma segurança quando acerta e quando erra. Em cálculos isso é perigoso: um desconto mal aplicado, uma margem calculada de forma errada, um total que não fecha. O resultado vem com explicação elegante, e é fácil acreditar. Esta aula ensina a usar a IA com números sem cair nessa armadilha.</p>\n<h2>Por que ela erra em conta</h2>\n<p>A IA de texto não calcula como uma calculadora: ela produz a continuação mais provável do texto. Em contas simples costuma acertar. Em contas com muitos passos, números grandes ou várias casas decimais, aumenta o risco. Ferramentas que executam código ou usam calculadora internamente erram menos, mas você não deve assumir isso sem testar.</p>\n<h2>Estratégias para usar números com segurança</h2>\n<ol>\n<li><strong>Peça a fórmula, não só o resultado.</strong> \"Qual é a fórmula para calcular margem sobre o preço de venda?\" Você aplica na planilha ou calculadora, onde o cálculo é exato.</li>\n<li><strong>Peça os passos.</strong> \"Mostre cada passo do cálculo.\" Fica fácil achar onde errou.</li>\n<li><strong>Refaça por outro caminho.</strong> Calcule o total de duas formas (por linha e por coluna) e compare.</li>\n<li><strong>Estime antes.</strong> Se a resposta destoa muito do que você esperava, desconfie e investigue.</li>\n<li><strong>Use a planilha ou calculadora para o definitivo.</strong> A IA explica o método, a máquina calcula.</li>\n</ol>\n<h2>Exemplo: preço e margem</h2>\n<div class=\"exemplo\">\n<pre>Tenho uma loja de acessórios. Um produto custa 40 reais para mim. Quero uma margem de 35% sobre o preço de venda. Explique a diferença entre margem sobre o preço de venda e markup sobre o custo, dê a fórmula de cada uma, e mostre passo a passo o cálculo do preço de venda neste caso. Em seguida, mostre como conferir o resultado fazendo a conta ao contrário.</pre>\n<p>O que esperar: a explicação de que margem sobre o preço divide o custo por 1 menos a margem (40 dividido por 0,65), o resultado aproximado, e a prova inversa. Você refaz o cálculo na calculadora: se não bater, algo está errado.</p>\n</div>\n<p>Note o ganho: além do número, você aprendeu a diferença entre margem e markup, um erro comum na precificação de pequenos negócios.</p>\n<h2>Cuidado com premissas escondidas</h2>\n<p>Cálculos dependem de premissas: imposto incluso ou não, frete, comissão, arredondamento. Peça sempre: \"Liste as premissas que você assumiu.\" Muitas vezes o erro não é de conta, é de premissa diferente da sua.</p>\n<h2>Impostos, folha e cálculos legais</h2>\n<p>Alíquotas, tabelas, encargos trabalhistas e regras tributárias mudam e variam conforme o enquadramento da empresa. Não use números de impostos da IA para decidir preço, folha ou declaração. Use-a para entender o conceito e para preparar perguntas ao contador, e confirme os valores no órgão oficial ou com o profissional.</p>\n<h2>Um checklist de conferência</h2>\n<ul>\n<li>O resultado está na ordem de grandeza esperada?</li>\n<li>Refiz a conta em calculadora ou planilha?</li>\n<li>Os dados de entrada que a IA usou são os que eu informei?</li>\n<li>As premissas listadas estão corretas para o meu caso?</li>\n<li>Há imposto, taxa ou regra legal envolvida? Confirmei com fonte oficial ou profissional?</li>\n</ul>\n<div class=\"callout\">\n<p><strong>Resumo:</strong> use a IA para explicar, estruturar e conferir raciocínio. Use planilha e calculadora para o número final. Use um profissional para qualquer coisa que envolva imposto, lei ou contrato.</p>\n</div>\n<h2>Um hábito de números para a equipe</h2>\n<p>Se mais de uma pessoa usa IA com números na empresa, combine uma regra única: nenhum valor da IA vai para proposta, cobrança ou decisão sem ter sido recalculado numa planilha ou calculadora. Registre numa linha, no próprio documento, quem conferiu e quando. É um passo simples que evita o erro mais caro desse tipo de uso: o número errado que ninguém questionou porque veio de uma ferramenta confiável.</p>\n<div class=\"exercicio\">\n<h3>Exercício: a prova dos nove</h3>\n<ol>\n<li>Escolha um cálculo que você faz no trabalho (preço, comissão, desconto).</li>\n<li>Peça à IA o passo a passo com as premissas listadas.</li>\n<li>Refaça na planilha e compare. Se divergir, descubra se o erro foi de conta ou de premissa.</li>\n<li>Guarde o pedido que funcionou na biblioteca de prompts da empresa.</li>\n</ol>\n</div>",
+          "material": {
+            "titulo": "Checklist de conferência de números",
+            "conteudo": "CHECKLIST DE CONFERÊNCIA DE NÚMEROS E PLANILHAS\n\nANTES DE USAR UM NÚMERO DA IA\n[ ] O resultado está na ordem de grandeza que eu esperava?\n[ ] Refiz a conta em calculadora ou planilha (a IA explica, a máquina calcula)?\n[ ] Os dados de entrada usados pela IA são exatamente os que eu informei?\n[ ] Pedi e li as premissas assumidas (imposto incluso? frete? arredondamento?)\n[ ] Fiz a prova inversa (conta ao contrário ou por outro caminho)?\n[ ] Há imposto, encargo ou regra legal? Confirmei com fonte oficial ou com o contador.\n[ ] Apliquei fórmulas numa CÓPIA da planilha, não no original.\n\nPROMPTS ÚTEIS\n- \"Qual é a fórmula para [cálculo]? Explique cada parte e dê um exemplo numérico simples.\"\n- \"Mostre cada passo do cálculo e liste as premissas que você assumiu.\"\n- \"Agora mostre como conferir esse resultado por outro caminho.\"\n- \"Tenho uma planilha com as colunas [descreva]. Explique passo a passo como obter [pergunta], para quem usa Excel/Planilhas em nível básico.\"\n- \"Se os dados não forem suficientes para concluir, diga o que falta.\""
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Você quer resumir um contrato com CPF e endereço de pessoas. O que fazer antes de enviar à IA?",
+          "alternativas": [
+            "Enviar o arquivo inteiro, pois é rápido",
+            "Enviar apenas a primeira página",
+            "Pedir à IA que ignore os dados pessoais",
+            "Remover ou ocultar os dados pessoais e avaliar a política da ferramenta"
+          ],
+          "correta": 3,
+          "explicacao": "Dado pessoal não deve ir para uma ferramenta sem avaliação. Remover ou ocultar antes é o procedimento seguro."
+        },
+        {
+          "pergunta": "A IA resumiu um contrato e informou uma multa de rescisão. Qual é o passo seguinte?",
+          "alternativas": [
+            "Usar o valor no seu planejamento",
+            "Abrir o contrato original e conferir o trecho citado",
+            "Pedir à IA que confirme se acertou",
+            "Ignorar, pois resumos sempre erram"
+          ],
+          "correta": 1,
+          "explicacao": "O resumo é um mapa. Valores, prazos e multas precisam ser conferidos no documento original."
+        },
+        {
+          "pergunta": "Para analisar vendas com a IA sem expor clientes, qual é a melhor prática?",
+          "alternativas": [
+            "Enviar a planilha completa com nomes",
+            "Trocar apenas o primeiro nome dos clientes",
+            "Pedir o passo a passo descrevendo só as colunas, ou usar dados anonimizados",
+            "Enviar e pedir que a IA apague depois"
+          ],
+          "correta": 2,
+          "explicacao": "Descrever a estrutura e executar na própria planilha mantém os dados em casa; se precisar colar, anonimize."
+        },
+        {
+          "pergunta": "A IA calculou o preço de venda com margem e o valor parece baixo demais. O que fazer?",
+          "alternativas": [
+            "Refazer na calculadora, conferir a fórmula e as premissas",
+            "Confiar, pois a explicação estava bem escrita",
+            "Aumentar o preço em 10% por segurança",
+            "Trocar a ferramenta e usar o primeiro resultado"
+          ],
+          "correta": 0,
+          "explicacao": "Explicação convincente não prova que a conta está certa. Refazer com a fórmula e checar premissas revela o erro."
+        }
+      ]
+    },
+    {
+      "titulo": "Rotinas da empresa: reuniões, procedimentos e treinamento",
+      "descricao": "Transforme reuniões em atas e tarefas, documente procedimentos que hoje só existem na cabeça de alguém e monte treinamentos e checklists para a equipe.",
+      "aulas": [
+        {
+          "slug": "atas-e-resumos-de-reuniao",
+          "titulo": "Atas e resumos de reunião",
+          "duracao": "25 min",
+          "conteudo": "<h2>O problema: a reunião acaba e ninguém lembra o que foi decidido</h2>\n<p>Duas semanas depois, cada pessoa lembra de uma versão. Quem ia fazer o quê? Para quando? Em empresas pequenas, a ata raramente existe porque ninguém quer ser o secretário. A IA resolve o trabalho braçal: você entrega anotações ou a transcrição e recebe uma ata organizada com decisões, responsáveis e prazos. O cuidado fica por conta de quem grava e do que entra no texto.</p>\n<h2>O que entra em uma boa ata</h2>\n<ul>\n<li><strong>Data, participantes e assunto.</strong></li>\n<li><strong>Decisões tomadas:</strong> o que ficou resolvido.</li>\n<li><strong>Ações:</strong> quem faz o quê até quando.</li>\n<li><strong>Pendências e dúvidas:</strong> o que ficou em aberto.</li>\n<li><strong>Próxima reunião:</strong> data ou condição.</li>\n</ul>\n<h2>Três formas de alimentar a IA</h2>\n<ol>\n<li><strong>Anotações rápidas.</strong> Você escreve tópicos soltos durante a reunião e a IA organiza. É o caminho mais simples e o que expõe menos dados.</li>\n<li><strong>Transcrição de uma ferramenta de reunião.</strong> Muitas plataformas de videoconferência oferecem transcrição ou resumo próprios. Procure a opção nas configurações.</li>\n<li><strong>Áudio gravado.</strong> Algumas ferramentas transcrevem áudio. Avise os participantes antes de gravar e verifique a política da ferramenta sobre o conteúdo enviado.</li>\n</ol>\n<div class=\"callout\">\n<p><strong>Gravar exige transparência.</strong> Avise todos os presentes, sobretudo se houver pessoas de fora da empresa, como clientes ou fornecedores. Reuniões com assunto sensível (demissão, saúde, dados de clientes) pedem ainda mais cuidado: prefira anotações sem nomes.</p>\n</div>\n<h2>Exemplo: das anotações à ata</h2>\n<div class=\"exemplo\">\n<pre>Papel: você é assistente administrativo de uma distribuidora.\nContexto: anotações de uma reunião semanal de 5 pessoas sobre logística. Anotações: atraso nas entregas da rota sul; Carlos vai ligar para a transportadora até quarta; avaliar segundo motorista na rota, decisão adiada para a próxima reunião; Marina vai atualizar a planilha de pedidos pendentes até sexta; ninguém definiu quem avisa os clientes afetados.\nTarefa: escreva a ata com: decisões, ações (tabela com responsável, tarefa e prazo), pendências e pontos sem responsável.\nFormato: direto, em tópicos, até 250 palavras.\nRegras: use só as anotações; não invente prazos nem responsáveis; destaque o que ficou sem dono com \"SEM RESPONSÁVEL\".</pre>\n<p>O que esperar: uma ata em que \"avisar os clientes afetados\" aparece destacado como sem responsável. Esse destaque costuma ser o maior valor da ata: mostra o que escapou na conversa.</p>\n</div>\n<h2>Do resumo à ação</h2>\n<p>Depois da ata, peça o que é útil para o dia seguinte: \"Escreva uma mensagem curta para o grupo da equipe com as ações de cada um e os prazos.\" Ou \"Liste as ações em formato de checklist para eu colar no meu gerenciador de tarefas.\" A ata vira tarefa, e a tarefa vira resultado.</p>\n<h2>Revisão obrigatória</h2>\n<p>Antes de compartilhar, leia e confira com quem estava na reunião. Atribuição errada de responsável é um problema real: a IA pode trocar nomes ou assumir quem fará o quê. Confirme decisões com quem as tomou, em especial as que envolvem dinheiro.</p>\n<h2>Reuniões com clientes</h2>\n<p>Para reuniões com clientes, o resumo pode virar uma mensagem de acompanhamento: \"O que combinamos, o que cada lado faz e os prazos\". Isso reduz conflito sobre o que foi prometido. Envie somente depois de revisar e sem dados pessoais desnecessários.</p>\n<h2>Reuniões recorrentes</h2>\n<p>Em reuniões que se repetem, como a semanal da equipe, guarde a ata anterior e comece o pedido seguinte com ela: \"Esta é a ata da semana passada. Com as anotações de hoje, indique quais ações foram concluídas, quais continuam abertas e quais são novas.\" A reunião deixa de ser uma conversa solta e passa a ter memória, o que costuma reduzir a repetição de assuntos e cobranças sem fim.</p>\n<div class=\"exercicio\">\n<h3>Exercício: a próxima reunião sai com ata</h3>\n<ol>\n<li>Na próxima reunião, anote em tópicos, sem transcrever tudo.</li>\n<li>Peça a ata com o pedido acima, adaptando o contexto.</li>\n<li>Confira com um participante se as ações e prazos estão corretos.</li>\n<li>Envie a mensagem de ações para a equipe e veja se algo \"sem responsável\" aparece.</li>\n</ol>\n</div>",
+          "material": {
+            "titulo": "Modelo de pedido para ata de reunião",
+            "conteudo": "MODELO DE PEDIDO - ATA DE REUNIÃO\n\nAVISO ANTES DE GRAVAR\nSe for gravar ou transcrever, avise todos os participantes. Em reunião com assunto sensível, use somente anotações sem nomes.\n\nPROMPT\nPapel: você é assistente administrativo de [tipo de empresa].\nContexto: anotações de uma reunião de [N] pessoas sobre [assunto]. Anotações: [cole os tópicos].\nTarefa: escreva a ata com: decisões, ações (tabela com responsável, tarefa e prazo), pendências e pontos sem responsável.\nFormato: direto, em tópicos, até [N] palavras.\nRegras: use só as anotações; não invente prazos nem responsáveis; destaque com \"SEM RESPONSÁVEL\" o que não tem dono.\n\nPEDIDOS DE SEGUIMENTO\n- \"Escreva uma mensagem curta para o grupo da equipe com as ações de cada um e os prazos.\"\n- \"Liste as ações em formato de checklist.\"\n- \"Escreva um e-mail de acompanhamento para o cliente com o que combinamos e o que cada lado faz.\"\n\nREVISÃO\n[ ] Conferi responsáveis e prazos com quem participou.\n[ ] Nenhuma decisão foi inventada ou alterada.\n[ ] Retirei dados pessoais desnecessários antes de compartilhar."
+          }
+        },
+        {
+          "slug": "procedimentos-operacionais-e-checklists",
+          "titulo": "Procedimentos operacionais e checklists",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: o conhecimento vive na cabeça de uma pessoa</h2>\n<p>Como se fecha o caixa? Como se abre a loja? Como se atende uma reclamação? Em muita empresa pequena a resposta é \"pergunta pro fulano\". Quando fulano sai de férias ou deixa a empresa, o processo trava. Documentar procedimentos é uma das tarefas mais adiadas, porque dá trabalho. A IA transforma uma explicação falada em um procedimento escrito, e você só confere.</p>\n<h2>O truque: explicar falando, organizar com IA</h2>\n<p>Quem faz a tarefa todo dia explica melhor do que escreve. Peça a essa pessoa que descreva o passo a passo em voz alta (ou em tópicos soltos), anote e entregue à IA para organizar. Evite pedir que a IA invente o procedimento sozinha: ela escreve um processo genérico, que não é o da sua empresa.</p>\n<div class=\"exemplo\">\n<pre>Papel: você é um assistente que documenta procedimentos de pequenas empresas.\nContexto: uma oficina mecânica. O funcionário descreveu como recebe um carro novo: cumprimenta o cliente, pergunta o problema, anota a queixa na ficha, faz um check rápido de fora (riscos, pneus), fotografa o painel com a quilometragem, informa que o orçamento sai em até 2 horas, pega telefone e deixa o cliente assinar a ficha. Se o carro chegar guinchado, chama o gerente antes de assinar.\nTarefa: escreva o procedimento \"Recepção de veículo\" com: objetivo, quem executa, materiais necessários, passos numerados, exceções e erros comuns a evitar.\nFormato: passos curtos e objetivos, linguagem simples.\nRegras: use só o que está na descrição; se faltar passo importante, liste ao final como \"perguntas para o responsável\".</pre>\n<p>O que esperar: um procedimento numerado, com o caso do guincho como exceção, e uma lista de perguntas (por exemplo, o que fazer se o cliente se recusar a assinar). Essas perguntas mostram lacunas do processo real.</p>\n</div>\n<h2>Do procedimento ao checklist</h2>\n<p>Um procedimento é consulta. Um checklist é uso. Depois de pronto, peça: \"Transforme este procedimento em um checklist de 8 a 12 itens, cada um começando com verbo, para ser marcado durante a tarefa.\" Imprima ou coloque em um aplicativo de tarefas. Checklists reduzem esquecimento, principalmente em tarefas que se repetem.</p>\n<h2>Teste com quem nunca fez</h2>\n<p>O teste de um procedimento é simples: peça a alguém que não conhece a tarefa que siga o texto e anote onde travou. Cada trava vira um ajuste. Você também pode pedir à IA: \"Leia este procedimento como um funcionário novo e liste as dúvidas que ele teria.\" É um primeiro filtro antes do teste humano.</p>\n<h2>Procedimentos que valem documentar primeiro</h2>\n<ul>\n<li>Tarefas que só uma pessoa sabe fazer.</li>\n<li>Tarefas em que o erro custa dinheiro ou cliente (fechamento de caixa, emissão de orçamento).</li>\n<li>Tarefas que você explica sempre que entra alguém novo.</li>\n<li>Atendimento a reclamações e situações de crise.</li>\n</ul>\n<h2>Cuidados</h2>\n<p>Procedimentos que envolvem segurança, saúde ou obrigação legal (equipamentos, produtos químicos, atendimento de saúde, normas do setor) precisam ser validados por quem responde tecnicamente. A IA escreve com fluidez, mas pode omitir um passo de segurança. Não coloque nos procedimentos senhas ou dados de acesso: use \"a senha fica com [responsável]\".</p>\n<div class=\"callout\">\n<p><strong>Versionamento simples:</strong> coloque no topo de cada procedimento a data da última revisão e o responsável. Procedimento sem dono envelhece e deixa de ser seguido.</p>\n</div>\n<h2>Mantenha vivo</h2>\n<p>Um procedimento escrito e esquecido numa pasta é tão inútil quanto nenhum. Defina um gesto de manutenção: sempre que alguém encontrar um passo errado ou faltando, registra e, no fim do mês, o responsável pede à IA para incorporar as correções e atualiza a data de revisão. Assim o documento acompanha a realidade da empresa, e a equipe passa a confiar nele.</p>\n<div class=\"exercicio\">\n<h3>Exercício: um procedimento em uma hora</h3>\n<ol>\n<li>Escolha uma tarefa que só uma pessoa sabe fazer.</li>\n<li>Peça a essa pessoa que descreva o passo a passo em voz alta e anote.</li>\n<li>Gere o procedimento e o checklist com a IA e responda às \"perguntas para o responsável\".</li>\n<li>Peça a alguém que nunca fez a tarefa para testar e ajuste onde travou.</li>\n</ol>\n</div>"
+        },
+        {
+          "slug": "treinamento-e-integracao-da-equipe",
+          "titulo": "Treinamento e integração da equipe",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: treinar toma tempo de quem já não tem tempo</h2>\n<p>Cada novo funcionário significa dias de explicações repetidas. E o treinamento de quem já está na casa (um procedimento novo, uma mudança de sistema) costuma virar uma conversa de corredor. Com os procedimentos escritos, a IA ajuda a transformá-los em material de treinamento: roteiros, perguntas de fixação, cenários práticos e plano de integração.</p>\n<h2>Plano dos primeiros dias</h2>\n<p>Uma integração organizada deixa o funcionário produtivo mais cedo e menos ansioso. Peça à IA um plano com base no que você informa sobre a função e a empresa:</p>\n<div class=\"exemplo\">\n<pre>Papel: você é um consultor de integração de pessoas para pequenas empresas.\nContexto: uma clínica odontológica com 4 dentistas vai contratar uma recepcionista. Ela vai agendar consultas, receber pacientes, confirmar horários por WhatsApp e cuidar do caixa. A clínica tem procedimentos escritos para agendamento e para o caixa.\nTarefa: monte um plano de integração para a primeira semana, dia a dia, com o que ela aprende, com quem, e como saberemos que aprendeu.\nFormato: tabela com dia, atividade, responsável (use [RESPONSÁVEL]) e como verificar.\nRegras: o plano deve caber em 4 horas de explicação no total; não invente procedimentos que eu não citei; sugira leitura dos procedimentos escritos antes da prática.</pre>\n<p>O que esperar: uma tabela com cada dia, começando por visão geral da clínica e acompanhamento, passando por prática supervisionada e terminando com uma pequena avaliação. Você adapta aos horários reais.</p>\n</div>\n<h2>Transformar procedimento em treinamento</h2>\n<p>Com um procedimento pronto, peça materiais diferentes:</p>\n<ul>\n<li><strong>Roteiro de treinamento:</strong> como apresentar o procedimento em 20 minutos, com pontos de pausa.</li>\n<li><strong>Perguntas de fixação:</strong> 8 perguntas com gabarito para verificar se entendeu.</li>\n<li><strong>Cenários práticos:</strong> \"Simule cinco situações difíceis de atendimento para treinar a aplicação do procedimento.\"</li>\n<li><strong>Resumo de uma página:</strong> cartão de consulta para o balcão.</li>\n</ul>\n<h2>Simulação de atendimento</h2>\n<p>Uma aplicação poderosa é usar a IA como \"cliente de treino\". O funcionário pratica a conversa difícil sem risco:</p>\n<pre>Faça o papel de um cliente irritado que está com uma entrega atrasada em uma distribuidora. Interprete de forma realista, mas sem agressão extrema. Eu serei o atendente. Responda uma fala de cada vez. Depois de 6 trocas, encerre a simulação e me dê feedback em 3 pontos: o que fiz bem, o que posso melhorar e uma frase alternativa para um momento difícil.</pre>\n<p>É um treino de habilidade, não substitui a supervisão. O feedback da IA é opinião e deve ser complementado por alguém experiente da casa.</p>\n<h2>Cuidados</h2>\n<ul>\n<li>Treinamento sobre norma de segurança, saúde ou legislação precisa de conteúdo validado por quem tem competência na área.</li>\n<li>Avaliação não deve virar pegadinha ou punição. O objetivo é descobrir o que precisa ser reforçado.</li>\n<li>Não use dados reais de clientes ou colegas nos cenários.</li>\n<li>Informe a equipe de que a IA foi usada para montar os materiais. Transparência gera confiança.</li>\n</ul>\n<div class=\"callout\">\n<p><strong>Ideia simples:</strong> peça à IA que gere as perguntas de fixação a partir do procedimento e use as respostas erradas dos funcionários para melhorar o próprio procedimento. Se muita gente erra a mesma pergunta, o texto está confuso, não as pessoas.</p>\n</div>\n<h2>Treinar a equipe a usar a IA</h2>\n<p>O mesmo método serve para ensinar o próprio uso da IA. Reúna a equipe por 30 minutos, mostre o pedido em 5 partes com uma tarefa real da empresa e deixe cada pessoa refazer com a sua. Peça que cada um traga na semana seguinte um pedido que funcionou. O aprendizado fica mais rápido quando é prático, com tarefas que a pessoa já faz, e não com explicação genérica.</p>\n<div class=\"exercicio\">\n<h3>Exercício: o kit de treinamento de uma função</h3>\n<ol>\n<li>Escolha uma função e um procedimento já escrito.</li>\n<li>Peça o plano da primeira semana, o roteiro de 20 minutos e 8 perguntas de fixação.</li>\n<li>Faça uma simulação de atendimento com um colega observando.</li>\n<li>Ajuste o procedimento com o que o treino revelou e guarde o kit na pasta da empresa.</li>\n</ol>\n</div>",
+          "material": {
+            "titulo": "Biblioteca de prompts de rotinas e treinamento",
+            "conteudo": "BIBLIOTECA DE PROMPTS - ROTINAS DA EMPRESA\n\n1. DOCUMENTAR PROCEDIMENTO\nVocê documenta procedimentos de pequenas empresas. Descrição do funcionário: [cole as anotações]. Escreva o procedimento \"[nome]\" com objetivo, quem executa, materiais, passos numerados, exceções e erros comuns. Use só o que está na descrição; liste o que faltar como \"perguntas para o responsável\".\n\n2. CHECKLIST\nTransforme o procedimento acima em um checklist de 8 a 12 itens, cada um começando com verbo, para marcar durante a tarefa.\n\n3. TESTE DE LEITURA\nLeia o procedimento como um funcionário novo e liste as dúvidas que ele teria e os passos que parecem faltar.\n\n4. PLANO DE INTEGRAÇÃO\nMonte um plano de integração de [N] dias para a função de [função] em [tipo de empresa]. Tabela com dia, atividade, responsável ([RESPONSÁVEL]) e como verificar. Não invente procedimentos que não citei.\n\n5. PERGUNTAS DE FIXAÇÃO\nCom base no procedimento acima, crie 8 perguntas de múltipla escolha com gabarito e explicação curta.\n\n6. SIMULAÇÃO\nFaça o papel de um cliente [situação] em [tipo de empresa]. Eu serei o atendente. Responda uma fala por vez. Depois de 6 trocas, encerre e me dê feedback: o que fiz bem, o que melhorar e uma frase alternativa.\n\n7. CARTÃO DE CONSULTA\nResuma o procedimento em uma página de consulta rápida, com no máximo 10 linhas.\n\nLEMBRETE: procedimentos de segurança, saúde ou obrigação legal precisam de validação de quem responde tecnicamente. Não escreva senhas nem dados de acesso nos documentos."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Você vai gravar a reunião para a IA transcrever. Qual atitude está correta?",
+          "alternativas": [
+            "Gravar sem avisar para não inibir ninguém",
+            "Avisar todos os participantes antes e verificar a política da ferramenta",
+            "Gravar só quando for reunião com cliente, sem avisar",
+            "Não registrar nada para evitar problemas"
+          ],
+          "correta": 1,
+          "explicacao": "Transparência com os participantes é a base. Verificar a política da ferramenta evita expor conteúdo sensível."
+        },
+        {
+          "pergunta": "A ata da IA atribuiu uma tarefa a um colega que não se comprometeu com ela. Como evitar?",
+          "alternativas": [
+            "Confiar, a IA registra o que foi dito",
+            "Pedir que a IA reescreva sem nomes",
+            "Revisar a ata com quem participou antes de compartilhar",
+            "Enviar e esperar reclamação"
+          ],
+          "correta": 2,
+          "explicacao": "A IA pode atribuir responsável errado. A revisão com os participantes confirma decisões e prazos."
+        },
+        {
+          "pergunta": "Qual é a melhor forma de documentar o procedimento de fechamento de caixa que só uma funcionária conhece?",
+          "alternativas": [
+            "Pedir que ela explique em voz alta, anotar e usar a IA para organizar",
+            "Pedir à IA que invente um procedimento padrão",
+            "Copiar o procedimento de outra empresa",
+            "Esperar ela sair para documentar"
+          ],
+          "correta": 0,
+          "explicacao": "O procedimento deve refletir o processo real. A IA organiza o que a pessoa explicou, sem inventar passos."
+        },
+        {
+          "pergunta": "Você montou um treinamento sobre uso de um equipamento com risco de acidente usando IA. O que é indispensável?",
+          "alternativas": [
+            "Publicar logo para ganhar tempo",
+            "Tirar a parte de segurança para ficar curto",
+            "Pedir à IA que confirme que está seguro",
+            "Validar o conteúdo com quem responde tecnicamente pela segurança"
+          ],
+          "correta": 3,
+          "explicacao": "Conteúdo de segurança pode omitir passos críticos. A validação técnica humana não é opcional."
+        }
+      ]
+    },
+    {
+      "titulo": "Usar com segurança e criar o hábito na equipe",
+      "descricao": "Saiba o que nunca colar numa IA, como organizar a revisão humana e monte uma política simples e uma biblioteca de prompts para a empresa inteira.",
+      "aulas": [
+        {
+          "slug": "o-que-nunca-colar-na-ia-e-a-lgpd",
+          "titulo": "O que nunca colar na IA e a LGPD",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: a pressa leva dados para onde não deveriam ir</h2>\n<p>É tentador copiar a planilha de clientes, o e-mail com dados do paciente ou o contrato com os dados bancários e pedir \"organize isso\". Na pressa, ninguém pensa para onde aquele conteúdo vai. Esta aula define o que não deve ser colado, por que isso importa e como continuar aproveitando a IA sem se expor. Não é aconselhamento jurídico: é um guia prático para você decidir com cuidado e consultar um profissional quando houver dúvida.</p>\n<h2>Os quatro grupos que não entram sem avaliação</h2>\n<ol>\n<li><strong>Dados pessoais de clientes, pacientes, funcionários e fornecedores:</strong> nome com CPF, endereço, telefone, e-mail, data de nascimento, fotos, histórico de compras ligado a uma pessoa.</li>\n<li><strong>Dados pessoais sensíveis:</strong> saúde, origem racial ou étnica, convicção religiosa, opinião política, filiação sindical, vida sexual, dado genético ou biométrico.</li>\n<li><strong>Segredos da empresa:</strong> senhas, chaves de acesso, dados bancários, contratos confidenciais, planos estratégicos, fórmulas e processos próprios.</li>\n<li><strong>Informação de terceiros sob sigilo:</strong> o que um cliente confiou a você sob acordo de confidencialidade.</li>\n</ol>\n<h2>O que diz a LGPD, em linhas gerais</h2>\n<p>A Lei Geral de Proteção de Dados (Lei 13.709/2018) regula o tratamento de dados pessoais. O art. 5º define dado pessoal como informação relacionada a pessoa natural identificada ou identificável e separa os dados pessoais sensíveis. O art. 6º lista princípios como finalidade, necessidade e segurança: usar dados só para o que foi informado, só o necessário, e protegê-los. O art. 46 exige que os agentes de tratamento adotem medidas de segurança para proteger os dados de acessos não autorizados. Enviar dados de clientes a uma ferramenta externa é uma forma de tratamento e precisa ter base e cuidado. Para o seu caso concreto, converse com um advogado ou com o encarregado de dados, se a sua empresa tiver um.</p>\n<h2>As três saídas práticas</h2>\n<ul>\n<li><strong>Substitua por marcadores:</strong> [NOME], [CPF], [PEDIDO]. A IA entrega o texto, você preenche.</li>\n<li><strong>Anonimize:</strong> troque nomes por códigos (C001), remova identificadores, agregue números (\"12 clientes\" em vez de lista).</li>\n<li><strong>Avalie a ferramenta:</strong> leia a política de privacidade e as configurações de uso dos dados, e verifique se existe uma versão para empresas com regras contratuais mais fortes. Procure a opção sobre uso das conversas para treinar modelos.</li>\n</ul>\n<h2>Antes e depois</h2>\n<div class=\"exemplo\">\n<p><strong>Não faça:</strong></p>\n<pre>Resuma o histórico deste paciente: João da Silva, CPF 000.000.000-00, tratamento de ansiedade desde 2022, usa medicação X...</pre>\n<p><strong>Faça:</strong></p>\n<pre>Escreva um modelo de resumo de histórico para uma clínica, com os campos: [NOME], [IDADE], [QUEIXA PRINCIPAL], [TRATAMENTO EM ANDAMENTO], [PRÓXIMOS PASSOS]. Não preciso de dados reais, só da estrutura e de um texto-modelo.</pre>\n<p>O segundo pedido entrega o que a IA faz melhor, estrutura e redação, sem expor ninguém.</p>\n</div>\n<h2>Senhas e acessos</h2>\n<p>Nunca cole senha, token, chave de API ou dado de cartão. Se você precisa de ajuda com um erro técnico, apague a credencial antes de colar. Se por descuido colou uma credencial, troque-a imediatamente.</p>\n<h2>Erros comuns</h2>\n<ul>\n<li>Colar uma tabela \"só um pouquinho\" com dados reais.</li>\n<li>Anexar PDF de contrato sem ver o que está dentro.</li>\n<li>Usar conta pessoal da IA para assunto da empresa.</li>\n<li>Achar que apagar a conversa resolve. Apagar depois não desfaz o que já foi enviado.</li>\n<li>Deixar o assistente de e-mail ou de reunião ler tudo sem saber que dados ele processa.</li>\n</ul>\n<div class=\"callout\">\n<p><strong>Regra simples:</strong> se você não colocaria o conteúdo num cartaz na porta da empresa, não o cole numa IA sem avaliar a política da ferramenta. Em caso de dúvida, use marcadores.</p>\n</div>\n<div class=\"exercicio\">\n<h3>Exercício: o mapa de dados da empresa</h3>\n<ol>\n<li>Liste cinco tarefas em que você pensa em usar IA.</li>\n<li>Para cada uma, marque que tipo de dado está envolvido (pessoal, sensível, segredo, nenhum).</li>\n<li>Defina a saída: marcadores, anonimização ou \"não usar IA nesta tarefa\".</li>\n<li>Guarde a lista. Ela será a base da política da última aula.</li>\n</ol>\n</div>",
+          "material": {
+            "titulo": "Lista: o que nunca colar na IA",
+            "conteudo": "LISTA - O QUE NÃO COLAR NUMA IA SEM AVALIAR A FERRAMENTA\n\nNUNCA (sem avaliação da política da ferramenta e orientação do responsável)\n- Dados pessoais de clientes, pacientes e funcionários: nome completo com CPF/RG, endereço, telefone, e-mail, data de nascimento, foto.\n- Dados sensíveis: saúde, religião, opinião política, filiação sindical, vida sexual, dado genético ou biométrico.\n- Senhas, chaves de acesso, tokens, dados de cartão e dados bancários.\n- Contratos e documentos sob confidencialidade.\n- Planos estratégicos, fórmulas e processos próprios da empresa.\n\nCOMO FAZER EM VEZ DISSO\n1. Marcadores: [NOME], [CPF], [PEDIDO], [VALOR].\n2. Anonimização: códigos (C001) no lugar de nomes; números agregados.\n3. Estrutura sem conteúdo: peça o modelo, preencha você.\n4. Ferramenta avaliada: leia a política de privacidade e a opção de uso das conversas para treino; veja se há versão para empresas.\n\nSE VOCÊ COLOU ALGO INDEVIDO\n- Avise o responsável pela empresa na hora.\n- Troque imediatamente qualquer senha ou chave.\n- Registre o que foi enviado, quando e em qual ferramenta.\n- Em caso de dados de clientes, procure orientação jurídica.\n\nREFERÊNCIA: Lei 13.709/2018 (LGPD), arts. 5º, 6º e 46."
+          }
+        },
+        {
+          "slug": "revisao-humana-e-responsabilidade",
+          "titulo": "Revisão humana e responsabilidade",
+          "duracao": "25 min",
+          "conteudo": "<h2>O problema: o texto ficou tão bom que ninguém leu</h2>\n<p>O risco do uso diário de IA não é só o erro: é a pressa de confiar. Quanto mais a ferramenta acerta, mais a equipe relaxa, e o erro raro passa direto para o cliente. A responsabilidade pelo que sai da empresa é sempre de uma pessoa, não da ferramenta. Esta aula mostra como montar uma revisão que cabe na rotina e protege o negócio.</p>\n<h2>Revisar proporcional ao risco</h2>\n<p>Nem tudo exige a mesma atenção. Classifique pelo que acontece se estiver errado:</p>\n<table>\n<thead><tr><th>Risco</th><th>Exemplos</th><th>Revisão</th></tr></thead>\n<tbody>\n<tr><td>Baixo</td><td>Rascunho interno, ideias de tema, reescrita de texto seu</td><td>Leitura rápida por quem pediu</td></tr>\n<tr><td>Médio</td><td>E-mail a cliente, post, proposta, ata</td><td>Leitura atenta, conferência de números e nomes</td></tr>\n<tr><td>Alto</td><td>Contrato, cobrança jurídica, informação fiscal, saúde, segurança</td><td>Conferência na fonte e validação por profissional</td></tr>\n</tbody>\n</table>\n<h2>O que verificar em toda revisão</h2>\n<ol>\n<li><strong>Fatos:</strong> números, datas, nomes, leis, prazos.</li>\n<li><strong>Promessas:</strong> a empresa cumpre o que o texto promete?</li>\n<li><strong>Tom:</strong> soa como a nossa empresa?</li>\n<li><strong>Dados pessoais:</strong> há algo que não deveria estar?</li>\n<li><strong>Vieses e exageros:</strong> generalizações, linguagem que pode ofender, afirmações absolutas.</li>\n<li><strong>Coerência:</strong> o texto contradiz algo que dissemos antes?</li>\n</ol>\n<h2>Usar a IA para revisar a IA</h2>\n<p>Um segundo passe ajuda, e custa poucos segundos:</p>\n<div class=\"exemplo\">\n<pre>Revise o texto abaixo como um revisor crítico. Liste: (1) afirmações factuais que eu preciso conferir fora desta conversa; (2) promessas ou compromissos que a empresa estaria assumindo; (3) trechos que podem ser mal interpretados; (4) qualquer dado que pareça pessoal ou sigiloso. Não reescreva o texto; apenas liste os pontos.\n\n[texto]</pre>\n<p>O que esperar: uma lista objetiva de pontos de atenção. Ela não aprova nem reprova o texto: orienta o seu olhar para onde há risco. A decisão continua com você.</p>\n</div>\n<h2>Quem é o responsável</h2>\n<p>Defina por escrito que quem envia é quem responde. \"A IA escreveu\" não é justificativa perante o cliente. Atribuir a responsabilidade a uma pessoa nominal evita que cada um ache que o outro revisou. Em tarefas de risco alto, combine duas pessoas: quem produz e quem confere.</p>\n<h2>Transparência com o cliente</h2>\n<p>Não existe regra única sobre avisar o cliente que um texto teve apoio de IA, e o assunto evolui. Uma boa prática é nunca apresentar a IA como se fosse uma pessoa: um chatbot de atendimento, por exemplo, deve se identificar como automático e oferecer atendimento humano. Em caso de dúvida sobre obrigações do seu setor, consulte a entidade da sua área.</p>\n<h2>Registre o que deu errado</h2>\n<p>Crie uma lista simples de erros: \"A IA trocou o prazo\", \"inventou uma cláusula\", \"usou um tom frio\". Revise-a todo mês. Ela vira o seu manual de armadilhas e melhora os pedidos da biblioteca.</p>\n<div class=\"callout\">\n<p><strong>Aviso:</strong> revisão apressada é falsa segurança. Se você não tem tempo para revisar, não tem tempo para enviar. Para tarefas de risco alto, o tempo economizado na escrita deve ser investido na conferência.</p>\n</div>\n<h2>Cuidado com o excesso de confiança</h2>\n<p>Existe uma tendência conhecida de confiar demais no que vem de uma máquina. Na prática, isso aparece assim: as primeiras dez respostas estão ótimas, a revisão fica superficial e o erro da décima primeira passa. O antídoto é transformar a revisão em rotina, com checklist, e não em boa vontade. Quem revisa por checklist continua atento mesmo quando a ferramenta acerta muitas vezes seguidas.</p>\n<h2>Revisão em dupla para o que importa</h2>\n<p>Em documentos de risco alto, combine que quem produziu não é quem confere. Um olhar novo encontra o que o autor, já cansado, deixa passar. Pode ser uma troca simples entre colegas: hoje eu reviso o seu, amanhã você revisa o meu. Em empresa pequena, isso custa poucos minutos e evita retrabalho, reclamação e perda de confiança do cliente.</p>\n<div class=\"exercicio\">\n<h3>Exercício: a sua matriz de risco</h3>\n<ol>\n<li>Liste dez textos que a sua empresa envia com frequência.</li>\n<li>Classifique cada um como risco baixo, médio ou alto.</li>\n<li>Para cada nível, defina quem revisa e o que confere.</li>\n<li>Teste o pedido do revisor crítico em um texto médio e veja o que ele aponta.</li>\n</ol>\n</div>",
+          "material": {
+            "titulo": "Checklist de revisão antes de enviar",
+            "conteudo": "CHECKLIST DE REVISÃO HUMANA - ANTES DE ENVIAR UM TEXTO FEITO COM IA\n\nNÍVEL DE RISCO\n[ ] Baixo (uso interno, rascunho): leitura rápida.\n[ ] Médio (cliente, post, proposta, ata): leitura atenta e conferência.\n[ ] Alto (contrato, fiscal, saúde, segurança, jurídico): conferência na fonte e validação por profissional.\n\nCONFERÊNCIA\n[ ] Números, datas, valores e prazos estão corretos?\n[ ] Nomes de pessoas e empresas estão corretos?\n[ ] Leis, normas e fontes citadas existem? Conferi na fonte oficial?\n[ ] O texto promete algo que a empresa não cumpre (garantia, desconto, prazo)?\n[ ] O tom está de acordo com a empresa?\n[ ] Há dado pessoal ou sigiloso que não deveria estar?\n[ ] Há exagero, generalização ou linguagem que pode ofender?\n[ ] O texto contradiz algo já dito ao cliente?\n\nSEGUNDO PASSE COM A IA (prompt)\nRevise o texto como um revisor crítico. Liste: afirmações que preciso conferir fora desta conversa; promessas ou compromissos assumidos; trechos que podem ser mal interpretados; qualquer dado pessoal ou sigiloso. Não reescreva; apenas liste.\n\nRESPONSABILIDADE\nQuem envia é quem responde. Nome de quem revisou: ______  Data: ______"
+          }
+        },
+        {
+          "slug": "politica-de-uso-e-biblioteca-de-prompts",
+          "titulo": "Política de uso e biblioteca de prompts da empresa",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: cada um usa de um jeito e ninguém sabe o que está sendo feito</h2>\n<p>Quando a IA entra na empresa sem regra, acontecem duas coisas: alguns têm medo de usar e perdem produtividade, e outros usam sem cuidado e criam risco. A solução é simples e curta: uma política de uso de uma página e uma biblioteca de pedidos que a equipe compartilha. Assim o ganho de um vira o ganho de todos, e os riscos ficam sob controle.</p>\n<h2>O que entra numa política simples</h2>\n<ol>\n<li><strong>Objetivo:</strong> para que a empresa usa IA (ganhar tempo em tarefas de texto, análise e rotina).</li>\n<li><strong>Ferramentas permitidas:</strong> quais, com contas de trabalho, e quem aprovou.</li>\n<li><strong>O que nunca colar:</strong> a lista da aula 1 deste módulo.</li>\n<li><strong>Revisão humana:</strong> níveis de risco e quem revisa.</li>\n<li><strong>Responsabilidade:</strong> quem envia é quem responde.</li>\n<li><strong>Casos proibidos ou que exigem autorização:</strong> decisões sobre pessoas (contratar, demitir), pareceres jurídicos, diagnósticos, informação fiscal sem contador.</li>\n<li><strong>Como pedir ajuda ou relatar erro:</strong> a quem a equipe recorre.</li>\n<li><strong>Revisão da política:</strong> a cada seis meses, porque as ferramentas mudam.</li>\n</ol>\n<h2>Gerar o primeiro rascunho com a IA</h2>\n<div class=\"exemplo\">\n<pre>Papel: você ajuda pequenas empresas a escrever regras internas simples.\nContexto: somos uma distribuidora com 12 funcionários, que usará IA generativa para redigir textos, resumir documentos e analisar planilhas. Lidamos com dados de clientes e fornecedores. A lei de proteção de dados (LGPD) se aplica a nós.\nTarefa: escreva uma política de uso de IA de no máximo uma página, em linguagem simples, com: objetivo, ferramentas permitidas ([LISTA]), o que nunca colar, níveis de revisão, responsabilidade, casos que exigem autorização e como relatar erros.\nFormato: seções curtas com tópicos.\nRegras: não cite preços de ferramentas nem afirmações legais além de mencionar a LGPD; marque com [DECIDIR] os pontos que a diretoria precisa definir.</pre>\n<p>O que esperar: um rascunho de uma página com marcadores [DECIDIR] onde a empresa precisa tomar decisão. Revise com a diretoria e, se possível, com um advogado, antes de adotar.</p>\n</div>\n<h2>A biblioteca de prompts da empresa</h2>\n<p>A biblioteca é um documento compartilhado com os pedidos que funcionaram, organizados por área. Cada item tem: nome, quando usar, o pedido pronto com marcadores, quem criou e a data da última revisão. Comece pequeno: cinco pedidos de cada área já fazem diferença.</p>\n<table>\n<thead><tr><th>Área</th><th>Exemplos de pedidos na biblioteca</th></tr></thead>\n<tbody>\n<tr><td>Atendimento</td><td>Resposta a dúvida, notícia ruim, resposta a reclamação</td></tr>\n<tr><td>Comercial</td><td>Proposta, versão curta para WhatsApp, e-mail de acompanhamento</td></tr>\n<tr><td>Financeiro</td><td>Cobrança educada, explicação de fórmula, checklist de conferência</td></tr>\n<tr><td>Marketing</td><td>Temas de post, adaptação de formato, descrição de produto</td></tr>\n<tr><td>Administrativo</td><td>Ata, procedimento, checklist, plano de integração</td></tr>\n</tbody>\n</table>\n<h2>Criar o hábito</h2>\n<ul>\n<li><strong>Comece com um piloto:</strong> duas ou três pessoas por duas semanas, com as regras.</li>\n<li><strong>Reunião curta semanal:</strong> 15 minutos para cada um mostrar um pedido que funcionou e um erro que viu.</li>\n<li><strong>Dono da biblioteca:</strong> uma pessoa cuida da organização.</li>\n<li><strong>Meça com honestidade:</strong> compare o tempo de uma tarefa antes e depois, com os seus próprios números, e decida se vale continuar.</li>\n</ul>\n<div class=\"callout\">\n<p><strong>Para fechar:</strong> o ganho não está em usar a IA mais, e sim em usá-la melhor e com cuidado. Método de pedido, revisão humana e proteção de dados são os três pilares que você levou deste curso.</p>\n</div>\n<h2>Cuidado com a biblioteca</h2>\n<p>A biblioteca também é um documento da empresa: não guarde nela dados pessoais, senhas nem textos de clientes. Guarde apenas pedidos com marcadores. Revise os itens com frequência, porque um pedido que funcionava pode piorar quando a ferramenta muda, e apague os que ninguém usa. Uma biblioteca enxuta e atualizada é usada. Uma biblioteca enorme e confusa é abandonada.</p>\n<div class=\"exercicio\">\n<h3>Exercício: o primeiro kit da empresa</h3>\n<ol>\n<li>Gere o rascunho da política com o pedido acima e complete os pontos [DECIDIR].</li>\n<li>Crie um documento compartilhado de biblioteca e cadastre cinco pedidos que você já testou neste curso.</li>\n<li>Marque uma reunião de 15 minutos com a equipe para apresentar a política e a biblioteca.</li>\n<li>Defina a data da primeira revisão, daqui a seis meses.</li>\n</ol>\n</div>",
+          "material": {
+            "titulo": "Modelo de política de uso de IA",
+            "conteudo": "MODELO DE POLÍTICA DE USO DE IA - [NOME DA EMPRESA]\nVersão: 1.0   Data: [DATA]   Responsável: [NOME]   Próxima revisão: [DATA + 6 meses]\n\n1. OBJETIVO\nUsar ferramentas de inteligência artificial para ganhar tempo em tarefas de texto, resumo, análise e rotina, com segurança e responsabilidade.\n\n2. FERRAMENTAS PERMITIDAS\nSomente: [LISTA DE FERRAMENTAS], com contas de trabalho. Novas ferramentas devem ser aprovadas por [RESPONSÁVEL] antes do uso.\n\n3. O QUE NUNCA COLAR\n- Dados pessoais de clientes, pacientes, funcionários e fornecedores (use marcadores como [NOME] ou códigos).\n- Dados sensíveis (saúde, religião, opinião política, filiação sindical, biometria etc.).\n- Senhas, chaves de acesso, dados bancários e de cartão.\n- Contratos e informações sob confidencialidade e segredos da empresa.\nExceções só com autorização de [RESPONSÁVEL] e ferramenta avaliada.\n\n4. REVISÃO HUMANA\n- Risco baixo (uso interno): leitura rápida.\n- Risco médio (clientes, posts, propostas, atas): leitura atenta e conferência de fatos, números e nomes.\n- Risco alto (contratos, fiscal, saúde, segurança, jurídico): conferência na fonte e validação por profissional.\n\n5. RESPONSABILIDADE\nQuem envia é quem responde. \"A IA escreveu\" não é justificativa.\n\n6. O QUE EXIGE AUTORIZAÇÃO OU É PROIBIDO\n- Decisões sobre pessoas (contratar, demitir, avaliar) com base apenas em IA.\n- Pareceres jurídicos, diagnósticos, informação fiscal sem profissional.\n- Criar avaliações, depoimentos ou casos de clientes falsos.\n- [OUTRO: DECIDIR]\n\n7. TRANSPARÊNCIA\nAtendimento automatizado deve se identificar como tal e oferecer atendimento humano. [DECIDIR demais regras]\n\n8. ERROS E DÚVIDAS\nRelatar a [RESPONSÁVEL] erros, vazamentos ou dúvidas. Nenhuma pessoa será punida por relatar logo um erro de boa-fé.\n\n9. REVISÃO\nEsta política será revisada a cada 6 meses.\n\nObservação: este modelo é um ponto de partida. Valide com um profissional jurídico e adapte à realidade da empresa. Referência: Lei 13.709/2018 (LGPD)."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Você quer ajuda para organizar a lista de pacientes da clínica, com nome, CPF e queixa. Qual é a decisão correta?",
+          "alternativas": [
+            "Colar a lista completa, pois é só organização",
+            "Colar apenas os 10 primeiros pacientes",
+            "Pedir um modelo de tabela com marcadores e preencher você mesmo",
+            "Usar a conta pessoal para não aparecer na empresa"
+          ],
+          "correta": 2,
+          "explicacao": "Dados de saúde são sensíveis. Pedir só a estrutura entrega o ganho sem expor nenhum paciente."
+        },
+        {
+          "pergunta": "Um funcionário colou uma senha de sistema numa conversa com a IA. O que fazer primeiro?",
+          "alternativas": [
+            "Avisar o responsável e trocar a senha imediatamente",
+            "Apagar a conversa e considerar resolvido",
+            "Esperar para ver se algo acontece",
+            "Pedir que a IA esqueça a senha"
+          ],
+          "correta": 0,
+          "explicacao": "Apagar depois não desfaz o envio. Trocar a credencial e avisar o responsável reduz o risco."
+        },
+        {
+          "pergunta": "Um texto da IA vai para um cliente. Quem responde por ele?",
+          "alternativas": [
+            "A ferramenta de IA",
+            "O fornecedor da ferramenta",
+            "Ninguém, pois foi automático",
+            "A pessoa que enviou"
+          ],
+          "correta": 3,
+          "explicacao": "A responsabilidade é de quem envia. Por isso a política define revisão humana e responsável."
+        },
+        {
+          "pergunta": "Para a política de uso de IA da empresa funcionar de verdade, o que ajuda mais?",
+          "alternativas": [
+            "Um documento longo que ninguém lê",
+            "Uma página simples, piloto com poucas pessoas e revisão a cada seis meses",
+            "Proibir o uso para evitar riscos",
+            "Deixar cada um decidir sozinho"
+          ],
+          "correta": 1,
+          "explicacao": "Regras curtas, testadas num piloto e revisadas com frequência são seguidas e acompanham a mudança das ferramentas."
+        }
+      ]
+    }
+  ],
+  "quizFinal": [
+    {
+      "pergunta": "Você precisa de uma resposta a um cliente atrasado no pagamento. Qual pedido gera um texto mais útil?",
+      "alternativas": [
+        "Papel, contexto (histórico do cliente, tom desejado), tarefa, formato e regras, com [NOME] e [VALOR] como marcadores",
+        "\"Escreva uma cobrança\"",
+        "Colar o cadastro completo do cliente",
+        "Pedir o texto mais longo possível"
+      ],
+      "correta": 0,
+      "explicacao": "As 5 partes dão à IA o que ela não sabe sobre a situação, e os marcadores evitam dados pessoais."
+    },
+    {
+      "pergunta": "A IA cita um artigo de lei que parece perfeito para o seu caso. O que fazer?",
+      "alternativas": [
+        "Usar, pois está bem fundamentado",
+        "Trocar o número do artigo por outro parecido",
+        "Pedir que a IA repita a citação para confirmar",
+        "Conferir no texto oficial ou com um profissional antes de usar"
+      ],
+      "correta": 3,
+      "explicacao": "IA pode inventar referências plausíveis. Leis e normas devem ser conferidas na fonte."
+    },
+    {
+      "pergunta": "A primeira resposta está 70% boa, mas o tom está formal demais. Qual é o melhor passo?",
+      "alternativas": [
+        "Escrever tudo do zero",
+        "Pedir um ajuste específico: tom mais direto e cordial, mantendo o conteúdo",
+        "Abrir outra ferramenta",
+        "Aceitar como está"
+      ],
+      "correta": 1,
+      "explicacao": "Ajustes curtos e específicos aproveitam o que já está bom e custam segundos."
+    },
+    {
+      "pergunta": "Você precisa saber o que o regulamento interno diz sobre trocas. Como reduzir o risco de invenção?",
+      "alternativas": [
+        "Perguntar de forma geral e confiar",
+        "Pedir que a IA responda com mais certeza",
+        "Colar o regulamento e pedir resposta só com base nele, citando o trecho e dizendo \"não consta\" quando for o caso",
+        "Pedir uma resposta curta"
+      ],
+      "correta": 2,
+      "explicacao": "Dar o material, exigir citação e permitir \"não consta\" limita as alucinações."
+    },
+    {
+      "pergunta": "Ao montar uma proposta com a IA, qual é a conferência indispensável antes de enviar?",
+      "alternativas": [
+        "Confirmar valores, prazos, garantias e exclusões, e ver se algum compromisso foi inventado",
+        "Verificar se o texto ficou longo",
+        "Mudar a ordem das seções",
+        "Pedir à IA que garanta que está tudo certo"
+      ],
+      "correta": 0,
+      "explicacao": "A proposta é compromisso. Números trocados ou promessas inventadas geram problemas reais."
+    },
+    {
+      "pergunta": "Qual prática ajuda mais a manter o mesmo tom de voz entre vários funcionários que escrevem a clientes?",
+      "alternativas": [
+        "Cada um escrever como achar melhor",
+        "Usar sempre o tom mais formal possível",
+        "Proibir o uso de IA",
+        "Criar um guia de voz a partir de bons textos e colá-lo nos pedidos"
+      ],
+      "correta": 3,
+      "explicacao": "Um guia de voz de um parágrafo, usado em todo pedido, padroniza o estilo da equipe."
+    },
+    {
+      "pergunta": "Você quer descobrir qual categoria de produto vende mais usando a planilha de vendas, que tem nomes de clientes. Qual é a abordagem mais segura?",
+      "alternativas": [
+        "Enviar a planilha inteira",
+        "Descrever as colunas à IA, pedir o passo a passo e executar na própria planilha",
+        "Enviar a planilha e pedir para apagar os nomes depois",
+        "Colar só uma parte com nomes reais"
+      ],
+      "correta": 1,
+      "explicacao": "Descrever a estrutura mantém os dados na empresa, e ainda assim você obtém a análise."
+    },
+    {
+      "pergunta": "A IA calculou uma margem e o resultado destoa do que você esperava. O que fazer?",
+      "alternativas": [
+        "Confiar, porque o texto explicava bem",
+        "Arredondar para cima",
+        "Refazer a conta com a fórmula na calculadora, conferir premissas e fazer a prova inversa",
+        "Perguntar de novo e aceitar a segunda resposta"
+      ],
+      "correta": 2,
+      "explicacao": "IA pode errar contas com explicação convincente. A conferência independente revela o problema."
+    },
+    {
+      "pergunta": "Em uma reunião com clientes você quer usar um aplicativo de transcrição. O que é indispensável?",
+      "alternativas": [
+        "Avisar os participantes e verificar a política da ferramenta",
+        "Gravar sem avisar para não constranger",
+        "Gravar só a parte final",
+        "Usar a conta pessoal do celular"
+      ],
+      "correta": 0,
+      "explicacao": "Transparência com os participantes e avaliação da ferramenta são a base do uso responsável."
+    },
+    {
+      "pergunta": "Você precisa documentar o procedimento de uma tarefa que só uma pessoa conhece. Qual é a melhor sequência?",
+      "alternativas": [
+        "A IA inventa um procedimento padrão e a empresa adota",
+        "Adiar até a pessoa sair",
+        "Copiar de um site",
+        "A pessoa explica em voz alta, você anota, a IA organiza, e alguém que nunca fez a tarefa testa o texto"
+      ],
+      "correta": 3,
+      "explicacao": "O procedimento deve refletir o processo real, e o teste com um iniciante revela lacunas."
+    },
+    {
+      "pergunta": "Um funcionário quer colar o histórico de um cliente com nome e CPF para a IA redigir uma resposta. Qual a orientação correta?",
+      "alternativas": [
+        "Pode, se for rápido",
+        "Descrever a situação com marcadores como [NOME] e preencher depois, ou avaliar a ferramenta antes",
+        "Colar só o CPF",
+        "Pedir que a IA esqueça depois"
+      ],
+      "correta": 1,
+      "explicacao": "Dado pessoal exige cuidado (LGPD, arts. 5º, 6º e 46). Marcadores entregam o texto sem expor ninguém."
+    },
+    {
+      "pergunta": "Qual combinação descreve a política de uso de IA que mais tende a funcionar numa PME?",
+      "alternativas": [
+        "Um manual longo e proibições gerais",
+        "Nenhuma regra, confiança total",
+        "Uma página simples com ferramentas permitidas, o que nunca colar, níveis de revisão, responsável e revisão semestral",
+        "Uso livre com conta pessoal"
+      ],
+      "correta": 2,
+      "explicacao": "Regras curtas, claras e revisadas com frequência são seguidas e acompanham a mudança das ferramentas."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei nº 13.709/2018 (LGPD) - texto oficial no Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    },
+    {
+      "titulo": "Autoridade Nacional de Proteção de Dados (ANPD)",
+      "url": "https://www.gov.br/anpd/pt-br"
+    }
+  ]
+}

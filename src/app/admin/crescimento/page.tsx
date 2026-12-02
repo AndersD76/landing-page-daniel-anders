@@ -1,11 +1,11 @@
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
 import Link from "next/link";
-import { verifyAdminCookie } from "@/lib/security";
 import { consultar, temBanco, type Linha } from "@/lib/ops/sql";
 import { CLUSTERS } from "@/lib/seo/taxonomia";
 import { ISCAS } from "@/data/iscas";
 import { TIPOS_CONTEUDO } from "@/lib/conteudo/schema";
-import { mudarStatusAlvo, mudarStatusDistribuicao, mudarStatusFila, registrarVenda } from "./acoes";
+import { adminAutorizado } from "@/lib/ops/admin-auth";
+import { TAREFAS } from "@/lib/ops/tarefas";
 
 /**
  * Painel de crescimento orgânico. Lê só do banco local (espelho de GSC, Bing,
@@ -81,7 +81,7 @@ const ABAS = ["seo", "geo", "conversao", "top", "filas", "conteudo", "linha-do-t
 
 export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const sessao = (await cookies()).get("admin_session")?.value;
-  if (!verifyAdminCookie(sessao)) {
+  if (!adminAutorizado(sessao, (await headers()).get("x-admin-key")).ok) {
     return (
       <main className="max-w-xl mx-auto p-10 text-center">
         <p className="text-gray mb-4">Faça login para ver o painel.</p>
@@ -172,6 +172,9 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
         <Kpi rotulo="Cliques" valor={n(gsc?.cliques ?? 0)} nota={`CTR ${pct(gsc?.cliques ?? 0, gsc?.impressoes ?? 0)}`} />
         <Kpi rotulo="Posição média" valor={gsc?.posicao ? gsc.posicao.toFixed(1) : "—"} />
       </div>
+
+      <AbaTarefas />
+      <AbaLoja />
 
       {f.aba === "seo" && <AbaSeo base={base} />}
       {f.aba === "geo" && <AbaGeo desde={desde} pagina={f.pagina} />}
@@ -320,7 +323,7 @@ async function AbaConversao({ desde, f }: { desde: string; f: Filtros }) {
               <li key={l.id} className="flex flex-wrap items-center gap-2">
                 <span className="text-foreground">#{l.id} {l.nome}</span>
                 <span className="text-gray">{l.email} · {l.origem} · {l.landing ?? "—"} · {l.criado}</span>
-                <form action={registrarVenda} className="flex gap-1">
+                <form method="post" action="/admin/crescimento/acao" className="flex gap-1"><input type="hidden" name="acao" value="venda" />
                   <input type="hidden" name="id" value={l.id} />
                   <input name="valor" placeholder="valor R$" className="bg-white/5 border border-white/10 rounded px-2 py-1 w-24" />
                   <button className="bg-emerald-600 text-white rounded px-2 py-1">fechou</button>
@@ -389,7 +392,7 @@ async function AbaFilas() {
                 <p className="text-gray">{r.motivo}</p>
                 <div className="flex gap-2 mt-1">
                   {["aprovada", "descartada"].map((s) => (
-                    <form key={s} action={mudarStatusFila}><input type="hidden" name="id" value={r.id} /><input type="hidden" name="status" value={s} /><button className={botao}>{s}</button></form>
+                    <form key={s} method="post" action="/admin/crescimento/acao"><input type="hidden" name="acao" value="fila" /><input type="hidden" name="id" value={r.id} /><input type="hidden" name="status" value={s} /><button className={botao}>{s}</button></form>
                   ))}
                 </div>
               </li>
@@ -408,7 +411,7 @@ async function AbaFilas() {
               {a.mensagem && <details><summary className="text-gray cursor-pointer">mensagem pronta</summary><p className="whitespace-pre-line text-foreground/90 mt-1">{a.mensagem}</p></details>}
               <div className="flex gap-2 mt-1">
                 {["contatado", "respondeu", "publicado", "recusado"].map((s) => (
-                  <form key={s} action={mudarStatusAlvo}><input type="hidden" name="id" value={a.id} /><input type="hidden" name="status" value={s} /><button className={botao}>{s}</button></form>
+                  <form key={s} method="post" action="/admin/crescimento/acao"><input type="hidden" name="acao" value="alvo" /><input type="hidden" name="id" value={a.id} /><input type="hidden" name="status" value={s} /><button className={botao}>{s}</button></form>
                 ))}
               </div>
             </li>
@@ -433,7 +436,7 @@ async function AbaFilas() {
               <pre className="whitespace-pre-wrap text-foreground/90 mt-1 font-sans">{d.texto}</pre>
               <div className="flex gap-2 mt-1">
                 {["aprovado", "publicado", "descartado"].map((s) => (
-                  <form key={s} action={mudarStatusDistribuicao}><input type="hidden" name="id" value={d.id} /><input type="hidden" name="status" value={s} /><button className={botao}>{s}</button></form>
+                  <form key={s} method="post" action="/admin/crescimento/acao"><input type="hidden" name="acao" value="distribuicao" /><input type="hidden" name="id" value={d.id} /><input type="hidden" name="status" value={s} /><button className={botao}>{s}</button></form>
                 ))}
               </div>
             </li>
@@ -485,6 +488,48 @@ async function AbaLinhaTempo() {
     <>
       <Tabela titulo="Linha de base" linhas={base} vazio="A linha de base é gravada pelo primeiro job diário." />
       <Tabela titulo="Deploys, ondas, IndexNow e alertas" linhas={eventos} />
+    </>
+  );
+}
+
+async function AbaTarefas() {
+  const status = new Map((await q<{ chave: string; status: string }>(`SELECT chave, status FROM tarefas_dono`)).map((r) => [r.chave, r.status]));
+  const abertas = TAREFAS.filter((t) => (status.get(t.chave) ?? "aberta") !== "feita");
+  if (!abertas.length) return null;
+  return (
+    <section className="mb-10">
+      <h2 className="font-heading text-lg font-bold text-foreground mb-3">Suas tarefas ({abertas.length})</h2>
+      <ul className="space-y-3">
+        {abertas.map((t) => (
+          <li key={t.chave} className="glass-card text-sm">
+            <p className="font-bold text-foreground">{t.titulo} <span className="text-gray font-normal">· {t.minutos} min{status.get(t.chave) === "adiada" ? " · adiada" : ""}</span></p>
+            <ol className="list-decimal pl-5 text-gray my-2 space-y-1">{t.passos.map((x) => <li key={x}>{x}</li>)}</ol>
+            <form method="post" action="/admin/crescimento/acao" className="flex gap-2">
+              <input type="hidden" name="acao" value="tarefa" />
+              <input type="hidden" name="chave" value={t.chave} />
+              <button name="status" value="feita" className="text-xs bg-brand text-white rounded px-3 py-1">Feita</button>
+              <button name="status" value="adiada" className="text-xs border border-white/15 rounded px-3 py-1 text-gray">Adiar</button>
+            </form>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+async function AbaLoja() {
+  const vendas = await q(
+    `SELECT tipo, item_nome AS item, count(*) FILTER (WHERE status = 'pago')::int pagos, count(*) FILTER (WHERE status IN ('pendente','vencido'))::int pendentes,
+            count(*) FILTER (WHERE status = 'estornado')::int estornados, coalesce(sum(valor) FILTER (WHERE status = 'pago'),0)::float receita
+       FROM pedidos WHERE created_at > now() - interval '90 days' GROUP BY 1,2 ORDER BY receita DESC, pagos DESC`
+  );
+  const projetos = await q(
+    `SELECT id, item_nome AS projeto, to_char(paid_at,'DD/MM') pago_em, parcelas FROM pedidos WHERE tipo = 'projeto' AND status = 'pago' ORDER BY paid_at DESC LIMIT 20`
+  );
+  return (
+    <>
+      <Tabela titulo="Loja (90 dias): cursos e projetos" linhas={vendas} vazio="Nenhum pedido ainda." />
+      {projetos.length > 0 && <Tabela titulo="Projetos pagos (começar pelo briefing do cliente)" linhas={projetos} />}
     </>
   );
 }

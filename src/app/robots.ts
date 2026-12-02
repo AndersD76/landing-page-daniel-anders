@@ -9,7 +9,7 @@ import type { MetadataRoute } from "next";
  * só, com o estado que já estava em produção até ele decidir.
  */
 
-const BLOQUEIOS = ["/admin/", "/api/", "/cursos/meus-cursos", "/cursos/player/"];
+const BLOQUEIOS = ["/admin/", "/api/", "/cursos/meus-cursos", "/cursos/player/", "/comprar/", "/pedido/"];
 
 const BUSCA = [
   "Googlebot",

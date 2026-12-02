@@ -7,10 +7,11 @@ interface PageNavbarProps {
   narrow?: boolean;
 }
 
+// Ação que se resolve no site (decisão de 01/12/2026: sem "fale comigo").
 const defaultCta = {
-  href: "https://cal.com/daniel-anders-emx5kl",
-  label: "AGENDAR CALL",
-  external: true,
+  href: "/contratar",
+  label: "CONTRATAR",
+  external: false,
 };
 
 export function PageNavbar({ links, cta = defaultCta, narrow }: PageNavbarProps) {

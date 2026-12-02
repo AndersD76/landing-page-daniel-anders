@@ -130,14 +130,12 @@ export function CtaResultado({ iscaId, texto, href }: { iscaId: string; texto: s
           Ver quanto custa resolver isso
         </a>
         <a
-          href="https://cal.com/daniel-anders-emx5kl"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="/contratar"
           data-track="cta_produto_clicado"
           data-isca={iscaId}
           className="text-sm font-bold text-foreground border border-white/20 px-5 py-2.5 rounded-lg no-underline"
         >
-          Conversar 15 minutos
+          Contratar com preço fechado
         </a>
       </div>
     </div>

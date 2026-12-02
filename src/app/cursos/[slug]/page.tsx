@@ -1,438 +1,176 @@
-import { Metadata } from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { EadNavbar } from "@/components/ead/EadNavbar";
-import { EnrollButton } from "@/components/ead/EnrollButton";
+import { PageNavbar } from "@/components/layout/PageNavbar";
 import { PageFooter } from "@/components/layout/PageFooter";
+import { CaixaPreco, DadosVendedor, ListaChecks } from "@/components/loja/Blocos";
+import { aulaGratis, getCurso, listarCursos, totalAulas } from "@/lib/cursos";
+import { brl, GARANTIA_CURSO_DIAS } from "@/lib/loja/catalogo";
+import { AUTOR, ORGANIZACAO, SITE_URL } from "@/data/autor";
 
-interface Lesson {
-  id: number;
-  slug: string;
-  titulo: string;
-  duracao: string | null;
-  ordem: number;
+export async function generateStaticParams() {
+  return listarCursos().map((c) => ({ slug: c.slug }));
 }
 
-interface Module {
-  id: number;
-  titulo: string;
-  descricao: string | null;
-  ordem: number;
-  lessons: Lesson[];
-}
-
-interface CourseDetail {
-  id: number;
-  slug: string;
-  titulo: string;
-  subtitulo: string | null;
-  descricao: string | null;
-  cargaHoraria: string | null;
-  preco: string | null;
-  publico: string | null;
-  prerequisito: string | null;
-  objetivo: string | null;
-  modules: Module[];
-}
-
-async function getCourse(slug: string): Promise<CourseDetail | null> {
-  try {
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000";
-    const res = await fetch(`${baseUrl}/api/ead/courses/${slug}`, {
-      next: { revalidate: 300 },
-    });
-    if (!res.ok) return null;
-    const data = await res.json();
-    return { ...data.course, modules: data.modules } as CourseDetail;
-  } catch {
-    return null;
-  }
-}
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}): Promise<Metadata> {
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  const course = await getCourse(slug);
-  if (!course) return {};
-
-  const totalLessons = course.modules.reduce(
-    (acc, m) => acc + m.lessons.length,
-    0,
-  );
-
+  const c = getCurso(slug);
+  if (!c) return {};
+  const titulo = `${c.titulo}`.slice(0, 48);
   return {
-    title: course.titulo,
-    description:
-      course.subtitulo ||
-      `Curso gratuito: ${course.titulo}. ${totalLessons} aulas praticas com certificado.`,
-    openGraph: {
-      title: `${course.titulo} | AndersDev Cursos`,
-      description:
-        course.subtitulo ||
-        `Curso gratuito com ${totalLessons} aulas e certificado.`,
-      url: `https://www.andersdev.com.br/cursos/${slug}`,
-    },
-    alternates: {
-      canonical: `https://www.andersdev.com.br/cursos/${slug}`,
-    },
+    title: { absolute: `${titulo} | Curso AndersDev`.slice(0, 60) },
+    description: `${c.subtitulo} ${c.cargaHoraria}, 1ª aula grátis e garantia de ${GARANTIA_CURSO_DIAS} dias.`.slice(0, 155),
+    alternates: { canonical: `${SITE_URL}/cursos/${c.slug}` },
+    openGraph: { title: c.titulo, description: c.subtitulo, images: [{ url: `/og?t=${encodeURIComponent(c.titulo)}&k=Curso`, width: 1200, height: 630 }] },
   };
 }
 
-export default async function CourseDetailPage({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
+export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const course = await getCourse(slug);
-  if (!course) notFound();
+  const c = getCurso(slug);
+  if (!c) notFound();
+  const gratis = aulaGratis(c);
+  const comprar = `/comprar/curso/${c.slug}`;
+  const url = `${SITE_URL}/cursos/${c.slug}`;
+  const garantia = `Garantia de ${GARANTIA_CURSO_DIAS} dias: se não servir, você pede o reembolso em "Meus cursos" com um clique e o valor volta pelo mesmo meio de pagamento.`;
 
-  const totalLessons = course.modules.reduce(
-    (acc, m) => acc + m.lessons.length,
-    0,
-  );
-
-  const isFree = !course.preco || parseFloat(course.preco) === 0;
-
-  const courseSchema = {
-    "@context": "https://schema.org",
-    "@type": "Course",
-    name: course.titulo,
-    description: course.subtitulo || course.descricao,
-    provider: {
-      "@type": "Organization",
-      name: "AndersDev",
-      url: "https://www.andersdev.com.br",
+  const jsonLd = [
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      name: c.titulo,
+      description: c.descricao,
+      url,
+      inLanguage: "pt-BR",
+      educationalLevel: c.nivel,
+      timeRequired: `PT${c.cargaHoraria.replace("h", "H")}`,
+      provider: { "@type": "Organization", name: ORGANIZACAO.nome, url: SITE_URL },
+      offers: { "@type": "Offer", price: c.preco.toFixed(2), priceCurrency: "BRL", availability: "https://schema.org/InStock", url, category: "Paid" },
+      hasCourseInstance: { "@type": "CourseInstance", courseMode: "Online", courseWorkload: `PT${c.cargaHoraria.replace("h", "H")}` },
     },
-    isAccessibleForFree: isFree,
-    offers: isFree
-      ? { "@type": "Offer", price: "0", priceCurrency: "BRL" }
-      : undefined,
-  };
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: c.faq.map((f) => ({ "@type": "Question", name: f.pergunta, acceptedAnswer: { "@type": "Answer", text: f.resposta } })),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Início", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Cursos", item: `${SITE_URL}/cursos` },
+        { "@type": "ListItem", position: 3, name: c.titulo, item: url },
+      ],
+    },
+  ];
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(courseSchema) }}
-      />
+      {jsonLd.map((j, i) => (
+        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(j) }} />
+      ))}
+      <PageNavbar links={[{ href: "/cursos", label: "Todos os cursos" }]} cta={{ href: comprar, label: "COMPRAR" }} narrow />
+      <main id="main-content" className="max-w-[1000px] mx-auto px-4 sm:px-6 md:px-8 py-8 md:py-14" data-page-type="curso" data-cluster="cursos" data-consulta={c.titulo.toLowerCase()}>
+        <nav aria-label="Trilha" className="text-sm text-gray mb-6">
+          <Link href="/cursos" className="no-underline text-gray hover:text-brand">Cursos</Link>
+          <span className="text-gray/50 mx-2">/</span>
+          <span className="text-foreground">{c.titulo}</span>
+        </nav>
 
-      <EadNavbar />
-
-      <main className="min-h-screen">
-        {/* BREADCRUMB */}
-        <div className="container-main pt-6">
-          <div className="flex items-center gap-2 text-sm text-gray">
-            <Link
-              href="/cursos"
-              className="hover:text-brand transition-colors no-underline text-gray"
-            >
-              Cursos
-            </Link>
-            <span>/</span>
-            <span className="text-foreground">{course.titulo}</span>
-          </div>
-        </div>
-
-        {/* HERO */}
-        <section className="py-12 md:py-20">
-          <div className="container-main">
-            <div className="grid grid-cols-1 gap-8 md:grid-cols-[1fr_380px] md:gap-12 items-start">
-              {/* LEFT - Course info */}
-              <div>
-                {isFree && (
-                  <div className="inline-block text-[0.6rem] font-bold tracking-[2px] text-brand bg-brand/10 px-3 py-1 rounded-full mb-4">
-                    GRATUITO
-                  </div>
-                )}
-
-                <h1 className="font-heading text-3xl md:text-5xl font-bold leading-tight mb-4">
-                  {course.titulo}
-                </h1>
-
-                {course.subtitulo && (
-                  <p className="text-xl text-gray leading-relaxed mb-8">
-                    {course.subtitulo}
-                  </p>
-                )}
-
-                {course.descricao && (
-                  <div className="text-gray-400 leading-relaxed mb-8 whitespace-pre-line">
-                    {course.descricao}
-                  </div>
-                )}
-
-                {/* Stats */}
-                <div className="flex flex-wrap gap-6 mb-8 pb-8 border-b border-white/[0.06]">
-                  {course.cargaHoraria && (
-                    <div className="flex items-center gap-2">
-                      <svg
-                        width="18"
-                        height="18"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="2"
-                        className="text-brand"
-                      >
-                        <circle cx="12" cy="12" r="10" />
-                        <polyline points="12 6 12 12 16 14" />
-                      </svg>
-                      <span className="text-sm text-foreground">
-                        {course.cargaHoraria}
-                      </span>
-                    </div>
-                  )}
-                  <div className="flex items-center gap-2">
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      className="text-brand"
-                    >
-                      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
-                      <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
-                    </svg>
-                    <span className="text-sm text-foreground">
-                      {course.modules.length}{" "}
-                      {course.modules.length === 1 ? "modulo" : "modulos"}
-                    </span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <svg
-                      width="18"
-                      height="18"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      className="text-brand"
-                    >
-                      <polygon points="5 3 19 12 5 21 5 3" />
-                    </svg>
-                    <span className="text-sm text-foreground">
-                      {totalLessons} {totalLessons === 1 ? "aula" : "aulas"}
-                    </span>
-                  </div>
-                </div>
-
-                {/* Details */}
-                <div className="flex flex-col gap-6">
-                  {course.objetivo && (
-                    <div>
-                      <h2 className="font-heading text-lg font-bold text-foreground mb-2">
-                        Objetivo
-                      </h2>
-                      <p className="text-gray-400 leading-relaxed">
-                        {course.objetivo}
-                      </p>
-                    </div>
-                  )}
-                  {course.publico && (
-                    <div>
-                      <h2 className="font-heading text-lg font-bold text-foreground mb-2">
-                        Publico-alvo
-                      </h2>
-                      <p className="text-gray-400 leading-relaxed">
-                        {course.publico}
-                      </p>
-                    </div>
-                  )}
-                  {course.prerequisito && (
-                    <div>
-                      <h2 className="font-heading text-lg font-bold text-foreground mb-2">
-                        Pre-requisito
-                      </h2>
-                      <p className="text-gray-400 leading-relaxed">
-                        {course.prerequisito}
-                      </p>
-                    </div>
-                  )}
-                </div>
-              </div>
-
-              {/* RIGHT - Sticky CTA card */}
-              <div className="md:sticky md:top-24">
-                <div className="glass-card border-brand/10">
-                  <div className="text-center mb-6">
-                    {isFree ? (
-                      <div className="font-heading text-3xl font-bold text-brand">
-                        Gratuito
-                      </div>
-                    ) : (
-                      <div className="font-heading text-3xl font-bold text-foreground">
-                        R$ {parseFloat(course.preco!).toFixed(2).replace(".", ",")}
-                      </div>
-                    )}
-                  </div>
-
-                  <EnrollButton
-                    courseId={course.id}
-                    courseSlug={course.slug}
-                    isFree={isFree}
-                    className="block w-full text-center text-sm font-bold text-white bg-brand px-6 py-4 rounded-full no-underline hover:scale-[1.02] transition-transform shadow-brand-sm mb-4 border-none"
-                  >
-                    {isFree ? "Comecar Curso" : "Comprar Curso"}
-                  </EnrollButton>
-
-                  <div className="flex flex-col gap-3 pt-4 border-t border-white/[0.06]">
-                    <div className="flex items-center gap-2 text-sm text-gray-400">
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="2"
-                        className="text-brand/60 shrink-0"
-                      >
-                        <polyline points="20 6 9 17 4 12" />
-                      </svg>
-                      Acesso vitalicio
-                    </div>
-                    <div className="flex items-center gap-2 text-sm text-gray-400">
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="2"
-                        className="text-brand/60 shrink-0"
-                      >
-                        <polyline points="20 6 9 17 4 12" />
-                      </svg>
-                      Certificado de conclusao
-                    </div>
-                    <div className="flex items-center gap-2 text-sm text-gray-400">
-                      <svg
-                        width="16"
-                        height="16"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="2"
-                        className="text-brand/60 shrink-0"
-                      >
-                        <polyline points="20 6 9 17 4 12" />
-                      </svg>
-                      Conteudo pratico
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* MODULE LIST */}
-        <section className="py-16 md:py-24 border-t border-white/[0.04]">
-          <div className="container-main">
-            <span className="section-label">CONTEUDO PROGRAMATICO</span>
-            <h2 className="font-heading text-3xl md:text-4xl font-bold mb-8 md:mb-12">
-              {course.modules.length}{" "}
-              {course.modules.length === 1 ? "modulo" : "modulos"},{" "}
-              {totalLessons} {totalLessons === 1 ? "aula" : "aulas"}
-            </h2>
-
-            <div className="flex flex-col gap-4 max-w-3xl">
-              {course.modules
-                .sort((a, b) => a.ordem - b.ordem)
-                .map((mod, i) => (
-                  <details
-                    key={mod.id}
-                    className="glass-card group cursor-pointer"
-                    open={i === 0}
-                  >
-                    <summary className="font-heading font-bold text-foreground list-none flex items-center justify-between">
-                      <div className="flex items-center gap-4">
-                        <span className="text-xs font-mono text-brand/40">
-                          {String(i + 1).padStart(2, "0")}
-                        </span>
-                        <div>
-                          <span className="block">{mod.titulo}</span>
-                          <span className="text-xs text-gray font-normal mt-1 block">
-                            {mod.lessons.length}{" "}
-                            {mod.lessons.length === 1 ? "aula" : "aulas"}
-                          </span>
-                        </div>
-                      </div>
-                      <span className="text-brand group-open:rotate-45 transition-transform text-xl ml-4 shrink-0">
-                        +
-                      </span>
-                    </summary>
-
-                    <div className="mt-4 pt-4 border-t border-white/[0.06] flex flex-col gap-2">
-                      {mod.descricao && (
-                        <p className="text-sm text-gray-500 mb-2">
-                          {mod.descricao}
-                        </p>
-                      )}
-                      {mod.lessons
-                        .sort((a, b) => a.ordem - b.ordem)
-                        .map((lesson) => (
-                          <div
-                            key={lesson.id}
-                            className="flex items-center justify-between py-2.5 px-3 rounded-lg hover:bg-white/[0.02] transition-colors"
-                          >
-                            <div className="flex items-center gap-3">
-                              <svg
-                                width="14"
-                                height="14"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                strokeWidth="2"
-                                className="text-brand/40 shrink-0"
-                              >
-                                <polygon points="5 3 19 12 5 21 5 3" />
-                              </svg>
-                              <span className="text-sm text-gray-400">
-                                {lesson.titulo}
-                              </span>
-                            </div>
-                            {lesson.duracao && (
-                              <span className="text-xs text-gray-600 shrink-0 ml-4">
-                                {lesson.duracao}
-                              </span>
-                            )}
-                          </div>
-                        ))}
-                    </div>
-                  </details>
-                ))}
-            </div>
-          </div>
-        </section>
-
-        {/* FINAL CTA */}
-        <section className="py-16 md:py-24 border-t border-white/[0.04]">
-          <div className="container-main text-center">
-            <h2 className="font-heading text-3xl md:text-4xl font-bold mb-4">
-              Pronto para <span className="text-brand">comecar?</span>
-            </h2>
-            <p className="text-gray text-lg mb-8 max-w-xl mx-auto">
-              Crie sua conta gratuita e comece a estudar agora mesmo.
+        <div className="grid md:grid-cols-[1fr_320px] gap-10 items-start">
+          <div>
+            <p className="text-xs font-bold tracking-[3px] text-brand uppercase mb-3">
+              Curso online · {c.cargaHoraria} · {totalAulas(c)} aulas · {c.nivel}
             </p>
-            <EnrollButton
-              courseId={course.id}
-              courseSlug={course.slug}
-              isFree={isFree}
-              className="cta-btn inline-flex border-none cursor-pointer"
-            >
-              {isFree ? "COMECAR AGORA" : "COMPRAR AGORA"}
-            </EnrollButton>
-          </div>
-        </section>
-      </main>
+            <h1 className="font-heading text-3xl md:text-5xl font-bold leading-tight mb-4">{c.titulo}</h1>
+            <p className="text-xl text-foreground/90 mb-4">{c.subtitulo}</p>
+            <p className="text-gray leading-relaxed mb-6">{c.descricao}</p>
+            <Link href={`/cursos/${c.slug}/aula-gratis`} className="inline-block text-sm font-bold text-foreground border border-white/20 px-5 py-2.5 rounded-lg no-underline mb-10">
+              Assistir à 1ª aula grátis: {gratis.titulo}
+            </Link>
 
-      <PageFooter />
+            <section className="mb-10">
+              <h2 className="font-heading text-2xl font-bold mb-4">Ao final, você consegue</h2>
+              <ListaChecks itens={c.resultados} />
+            </section>
+
+            <section className="mb-10 grid sm:grid-cols-2 gap-6">
+              <div>
+                <h2 className="font-heading text-xl font-bold mb-3">Para quem é</h2>
+                <ListaChecks itens={c.paraQuem} />
+              </div>
+              <div>
+                <h2 className="font-heading text-xl font-bold mb-3">Para quem não é</h2>
+                <ul className="list-disc pl-5 space-y-2 text-gray">
+                  {c.naoEParaQuem.map((x) => (
+                    <li key={x}>{x}</li>
+                  ))}
+                </ul>
+              </div>
+            </section>
+
+            <section className="mb-10">
+              <h2 className="font-heading text-2xl font-bold mb-4">O que tem dentro</h2>
+              <ol className="space-y-4">
+                {c.modulos.map((m, i) => (
+                  <li key={m.titulo} className="glass-card">
+                    <p className="font-bold text-foreground">
+                      Módulo {i + 1}: {m.titulo}
+                    </p>
+                    <p className="text-sm text-gray mb-2">{m.descricao}</p>
+                    <ul className="text-sm text-gray space-y-1">
+                      {m.aulas.map((a, j) => (
+                        <li key={a.slug}>
+                          {i === 0 && j === 0 ? "▶ " : "· "}
+                          {a.titulo} <span className="text-gray/70">({a.duracao}{a.material ? " + material" : ""})</span>
+                          {i === 0 && j === 0 && (
+                            <Link href={`/cursos/${c.slug}/aula-gratis`} className="ml-2 text-brand underline">grátis</Link>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </li>
+                ))}
+              </ol>
+              <p className="text-sm text-gray mt-3">Quiz em cada módulo e prova final. Certificado digital com código de verificação ao atingir 70%.</p>
+            </section>
+
+            <section className="mb-10">
+              <h2 className="font-heading text-xl font-bold mb-3">Ferramentas usadas</h2>
+              <p className="text-gray">{c.ferramentas.join(", ")}. Há opções com plano gratuito para acompanhar o curso.</p>
+            </section>
+
+            <section className="mb-10">
+              <h2 className="font-heading text-2xl font-bold mb-5">Perguntas frequentes</h2>
+              {c.faq.map((f) => (
+                <div key={f.pergunta} className="mb-5">
+                  <h3 className="font-bold text-foreground mb-1">{f.pergunta}</h3>
+                  <p className="text-gray leading-relaxed">{f.resposta}</p>
+                </div>
+              ))}
+            </section>
+
+            <section className="glass-card mb-10 text-sm text-gray">
+              <p>
+                <strong className="text-foreground">Quem ensina:</strong> {AUTOR.nome}, {AUTOR.cargo.toLowerCase()}. {AUTOR.resumo}{" "}
+                <Link href="/sobre/daniel-anders" className="text-brand underline">Sobre o autor</Link>.
+              </p>
+            </section>
+            <DadosVendedor />
+          </div>
+
+          <aside className="md:sticky md:top-24">
+            <CaixaPreco preco={c.preco} href={comprar} botao="Comprar o curso" garantia={garantia} nota={`Acesso por 12 meses. ${brl(c.preco)} uma vez, sem mensalidade.`} />
+          </aside>
+        </div>
+      </main>
+      <div className="md:hidden fixed bottom-0 inset-x-0 z-[600] bg-surface-black/95 border-t border-white/10 px-3 py-2 flex items-center gap-3" data-barra-isca>
+        <p className="flex-1 text-xs text-gray-200">{brl(c.preco)} · garantia de {GARANTIA_CURSO_DIAS} dias</p>
+        <Link href={comprar} className="text-xs font-bold text-white bg-brand px-4 py-2 rounded-full no-underline" data-track="cta_produto_clicado">
+          Comprar
+        </Link>
+      </div>
+      <PageFooter narrow />
     </>
   );
 }

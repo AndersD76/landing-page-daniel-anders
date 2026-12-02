@@ -1,0 +1,436 @@
+{
+  "slug": "ia-com-seguranca-lgpd-e-regras-de-uso",
+  "titulo": "IA com segurança: LGPD e regras de uso na empresa",
+  "subtitulo": "Libere o uso de IA na sua equipe sem expor dado de cliente nem segredo da empresa.",
+  "descricao": "Um curso curto e prático para quem quer que a equipe use IA com segurança. Você entende o que acontece com o que é digitado numa ferramenta, aplica os pontos da LGPD que importam no dia a dia e sai com uma política de uso de 1 página e um treinamento de 30 minutos prontos para usar. Conteúdo informativo, não substitui parecer jurídico.",
+  "cargaHoraria": "4h",
+  "nivel": "iniciante",
+  "preco": 97,
+  "publico": "Dono e gestor de pequena e média empresa que quer liberar o uso de IA na equipe sem expor dados de clientes nem segredos do negócio.",
+  "prerequisito": "Nenhum",
+  "objetivo": "Deixar a empresa com regras claras, uma política de uso de IA e uma equipe treinada para usar ferramentas de IA sem vazar informação.",
+  "paraQuem": [
+    "Dono de oficina, loja, clínica ou distribuidora cujos funcionários já usam IA escondido ou sem orientação",
+    "Gestor que precisa decidir qual ferramenta de IA pode ser usada e com quais dados",
+    "Responsável por escritório de contabilidade ou advocacia que lida com informação de terceiros",
+    "Gerente administrativo ou de RH encarregado de escrever as regras internas",
+    "Profissional que quer usar IA no trabalho e não sabe o que pode ou não colar na ferramenta"
+  ],
+  "naoEParaQuem": [
+    "Quem procura parecer jurídico ou consultoria de adequação completa à LGPD: o curso é informativo e não substitui advogado",
+    "Quem quer aprender a usar IA para produzir mais (esse é outro assunto): aqui o foco é risco e regra",
+    "Empresas com exigências setoriais específicas, como hospitais de grande porte, que precisam de equipe de compliance dedicada"
+  ],
+  "resultados": [
+    "Ao final, você consegue explicar à sua equipe o que acontece com o que se digita numa ferramenta de IA.",
+    "Ao final, você consegue avaliar a política de dados de uma ferramenta com um checklist de perguntas objetivas.",
+    "Ao final, você consegue listar os 5 tipos de informação que não vão para uma IA pública na sua empresa.",
+    "Ao final, você consegue indicar quais artigos da LGPD se aplicam ao uso de IA e o que cada um pede na prática.",
+    "Ao final, você consegue ter uma política de uso de IA de 1 página escrita para a sua empresa.",
+    "Ao final, você consegue conduzir um treinamento de 30 minutos com a equipe usando um roteiro pronto.",
+    "Ao final, você consegue agir de forma organizada quando alguém colar um dado indevido numa ferramenta."
+  ],
+  "ferramentas": [
+    "Qualquer ferramenta de IA de conversa que sua equipe já usa ou pretende usar (ChatGPT, Claude, Gemini, Copilot etc.)",
+    "Um editor de texto ou planilha para a política e o registro de uso",
+    "Texto oficial da LGPD (Lei 13.709/2018), com link nas fontes"
+  ],
+  "faq": [
+    {
+      "pergunta": "Preciso saber programar ou entender de tecnologia?",
+      "resposta": "Não. O curso é escrito para dono e gestor de empresa comum. Você não vai configurar servidor nem escrever código. O foco é entender o risco, ler a política de uma ferramenta, aplicar a LGPD no uso de IA e definir regras para a equipe, com modelos prontos para copiar e adaptar."
+    },
+    {
+      "pergunta": "Funciona no celular?",
+      "resposta": "Sim. As aulas são texto, com exemplos e exercícios, e abrem no navegador do celular, do tablet ou do computador. Os materiais de apoio, como o modelo de política e o roteiro de treinamento, também podem ser copiados do celular, embora para adaptar a política seja mais confortável usar um computador."
+    },
+    {
+      "pergunta": "Por quanto tempo tenho acesso?",
+      "resposta": "Você tem acesso ao curso por 12 meses a partir da compra. Nesse período pode rever as aulas quantas vezes quiser, refazer os quizzes e copiar os materiais. Recomendamos aplicar a política e o treinamento já nas primeiras semanas, enquanto o conteúdo está fresco."
+    },
+    {
+      "pergunta": "Tem certificado?",
+      "resposta": "Sim. Ao passar na prova final, com pelo menos 70% de acertos, você recebe um certificado digital com código de verificação. Qualquer pessoa pode conferir a autenticidade pelo código. Se não passar de primeira, pode revisar as aulas e tentar de novo."
+    },
+    {
+      "pergunta": "E se eu não gostar do curso?",
+      "resposta": "Você tem garantia de 7 dias. Se achar que o curso não serve para você, peça o reembolso na área Meus cursos, sem precisar justificar demais. Além disso, a primeira aula é grátis: você pode assistir antes de comprar e ver se o estilo e o nível de profundidade combinam com o que procura."
+    },
+    {
+      "pergunta": "As ferramentas de IA que vou usar são pagas?",
+      "resposta": "Este curso quase não exige ferramenta. Os exercícios usam documentos e o que sua empresa já tem. Quando citamos uma ferramenta de IA como exemplo, há opções com plano gratuito, mas as condições mudam com frequência. Por isso ensinamos a avaliar qualquer ferramenta, e não a depender de uma específica."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais) — Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    },
+    {
+      "titulo": "Autoridade Nacional de Proteção de Dados (ANPD)",
+      "url": "https://www.gov.br/anpd/pt-br"
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "Os riscos reais",
+      "descricao": "O que acontece com o que você digita numa IA, como ler a política de dados de uma ferramenta e o que nunca deve ser colado numa IA pública.",
+      "aulas": [
+        {
+          "slug": "o-que-acontece-com-o-que-voce-digita",
+          "titulo": "O que acontece com o que você digita numa IA",
+          "duracao": "25 min",
+          "conteudo": "<h2>O problema: sua equipe já usa IA, e você não sabe o que ela cola lá</h2>\n<p>A atendente da clínica pede ajuda à IA para responder um paciente. O vendedor da distribuidora cola uma planilha de clientes para \"organizar\". A contadora resume um contrato inteiro. Ninguém fez por mal. Todos queriam trabalhar mais rápido. O risco está no que foi digitado, e quase ninguém sabe para onde isso vai.</p>\n<div class=\"callout\"><p><strong>Aviso importante:</strong> este curso é conteúdo informativo e educativo. Ele não é parecer jurídico e não substitui a orientação de um advogado ou de um encarregado de dados. Use-o para entender o assunto e organizar a sua empresa. Para situações específicas e de maior risco, consulte um profissional habilitado.</p></div>\n<h2>O caminho do texto que você digita</h2>\n<p>Quando você escreve numa ferramenta de IA, o texto sai do seu computador e viaja pela internet até servidores da empresa que opera a ferramenta. Lá, um modelo de linguagem processa o pedido e devolve a resposta. Entre o envio e a resposta, vários destinos são possíveis. O que muda de ferramenta para ferramenta e de plano para plano é o que a empresa faz com esse texto depois.</p>\n<p>Em geral, existem quatro coisas que podem acontecer com o que você digitou:</p>\n<ul>\n<li><strong>Fica guardado no seu histórico.</strong> Você consegue rever a conversa depois. Isso significa que o texto existe num servidor de terceiros.</li>\n<li><strong>Pode ser usado para melhorar o modelo.</strong> Algumas ferramentas, em certas configurações, podem usar as conversas para treinamento. Outras desligam isso por padrão ou permitem desligar.</li>\n<li><strong>Pode ser lido por pessoas.</strong> Muitas políticas preveem que funcionários do fornecedor revisem conversas em casos específicos, como segurança ou abuso.</li>\n<li><strong>Pode ficar por um prazo definido.</strong> Cada fornecedor tem regras de retenção, e elas mudam.</li>\n</ul>\n<p>Repare no verbo \"pode\". Não existe resposta única válida para todas as ferramentas. Por isso, o curso não ensina uma lista de \"ferramentas boas e ruins\". Ensina o método para você descobrir, ferramenta por ferramenta, o que ela faz com os dados.</p>\n<h2>Conta pessoal, conta de equipe e conta corporativa</h2>\n<p>Uma mesma ferramenta costuma ter versões diferentes: uma conta gratuita pessoal, planos para equipes e planos corporativos. As regras sobre dados podem ser diferentes entre elas. Em muitos casos, planos voltados a empresas oferecem controles adicionais, como desligar o uso das conversas para treinamento. Mas isso não é regra universal. Você precisa conferir na política da ferramenta, e não presumir.</p>\n<p>O ponto que mais gera problema é a <strong>conta pessoal usada para trabalho</strong>. O funcionário entra com o e-mail pessoal, cola dados da empresa e a empresa nem sabe que isso aconteceu. Você não tem como auditar, não tem como apagar e não tem contrato com o fornecedor.</p>\n<h2>O que não acontece (e vale desmistificar)</h2>\n<p>A IA não \"sai contando\" o que você digitou para outro usuário de forma direta. O risco real é mais simples e mais comum: o dado deixa o controle da sua empresa, passa a existir num servidor de terceiros, sob regras que você não escreveu. Se uma informação é confidencial, o fato de ela sair do seu controle já é o problema, mesmo que nada aconteça depois.</p>\n<div class=\"exemplo\"><p><strong>Exemplo: oficina mecânica</strong></p>\n<p>O gerente cola no chat: \"Responda este cliente. João Silva, CPF 000.000.000-00, carro placa ABC-0000, reclamou que o orçamento subiu.\" A IA escreve uma resposta boa. O problema: nome, CPF e placa foram parar num servidor de terceiros sem necessidade. A mesma resposta sairia igual com o pedido assim:</p>\n<pre>Escreva uma resposta educada a um cliente que reclamou que o orçamento\nsubiu depois de a oficina encontrar uma peça extra com defeito.\nExplique que o item não estava visível na primeira avaliação.\nTom: calmo, direto, sem culpar o cliente.</pre>\n<p>Depois, o gerente coloca o nome e os dados do cliente no texto final, fora da ferramenta. O resultado é o mesmo e a exposição some.</p></div>\n<h2>A regra de ouro que vale para qualquer ferramenta</h2>\n<p>Antes de digitar, pergunte: <strong>\"Eu me sentiria confortável se esse texto fosse parar numa pasta compartilhada com gente de fora da empresa?\"</strong> Se a resposta for não, o texto não vai para uma IA pública. Você pode reescrever o pedido sem os dados sensíveis, trocar nomes por \"Cliente A\" ou usar uma ferramenta que a empresa avaliou e aprovou.</p>\n<h2>O que vem nas próximas aulas</h2>\n<p>Na próxima aula você aprende a ler a política de dados de uma ferramenta, em 10 minutos, com um checklist. Depois, vê os 5 tipos de informação que nunca vão para uma IA pública. No módulo 2, a LGPD aplicada ao uso de IA, artigo por artigo. No módulo 3, a política de uso de 1 página, o treinamento de 30 minutos e o plano para quando alguém colar um dado indevido.</p>\n<div class=\"exercicio\"><h3>Exercício: o mapa de uso da sua empresa</h3>\n<ol>\n<li>Pergunte à equipe, sem punir ninguém, quem usa IA no trabalho e qual ferramenta usa.</li>\n<li>Anote: a ferramenta, se a conta é pessoal ou da empresa, e que tipo de tarefa é feita nela.</li>\n<li>Marque as tarefas em que aparecem dados de cliente, de funcionário ou da empresa.</li>\n</ol>\n<p>Guarde esse mapa. Ele é a base da política que você vai escrever no módulo 3.</p></div>"
+        },
+        {
+          "slug": "como-ler-a-politica-de-dados-de-uma-ferramenta",
+          "titulo": "Como ler a política de dados de uma ferramenta de IA",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: ninguém lê os termos, e é neles que está a resposta</h2>\n<p>Antes de liberar uma ferramenta de IA para a equipe, você precisa saber o que ela faz com os dados. A resposta está nos termos de uso e na política de privacidade, textos longos que quase ninguém lê. A boa notícia: você não precisa ler tudo. Precisa buscar sete respostas específicas. Esta aula entrega o método e o checklist.</p>\n<h2>Onde encontrar o que importa</h2>\n<p>Procure no site da ferramenta, geralmente no rodapé, os documentos chamados <strong>Termos de uso</strong>, <strong>Política de privacidade</strong> e, quando existir, <strong>Termos para empresas</strong> ou <strong>Adendo de processamento de dados</strong>. Procure também uma página de \"segurança\" ou \"central de confiança\". Os nomes variam. Use a busca do navegador (Ctrl+F) com palavras como \"treinamento\", \"retenção\", \"excluir\", \"subprocessadores\" e \"transferência\".</p>\n<h2>As sete perguntas que você precisa responder</h2>\n<ol>\n<li><strong>As minhas conversas são usadas para treinar ou melhorar o modelo?</strong> Se sim, existe opção de desligar? Onde fica essa configuração?</li>\n<li><strong>Por quanto tempo os dados ficam guardados?</strong> E eu consigo apagar o histórico? A exclusão é de fato definitiva?</li>\n<li><strong>Quem pode ler o que eu escrevo?</strong> A política cita revisão por pessoas? Em quais situações?</li>\n<li><strong>Onde os dados ficam armazenados e processados?</strong> A política fala de servidores em outros países? Isso importa para a LGPD, como você vê no módulo 2.</li>\n<li><strong>Com quem a ferramenta compartilha os dados?</strong> Procure por \"terceiros\" e \"subprocessadores\".</li>\n<li><strong>O plano que eu uso é o mesmo ao qual a política se refere?</strong> Muitas regras valem só para planos de empresa. Se você usa conta gratuita, confirme o que vale para ela.</li>\n<li><strong>Como a ferramenta protege os dados e avisa se houver incidente?</strong> Procure por criptografia, controle de acesso e comunicação de incidentes.</li>\n</ol>\n<div class=\"callout\"><p>Atenção: a política muda com o tempo. Anote a data em que você conferiu e programe revisar a avaliação a cada 6 meses ou quando a ferramenta avisar de mudança nos termos.</p></div>\n<h2>Sinais de alerta</h2>\n<ul>\n<li>A política não responde claramente às perguntas 1 e 2.</li>\n<li>Os termos dizem que você concede ao fornecedor ampla licença sobre o que você envia.</li>\n<li>Não há como separar conta pessoal de conta da empresa.</li>\n<li>Não há canal para apagar dados ou falar com o fornecedor sobre privacidade.</li>\n<li>A ferramenta é pouco conhecida, sem endereço ou empresa identificável por trás.</li>\n</ul>\n<p>Um sinal de alerta não obriga a descartar a ferramenta, mas muda o que pode ser colado nela. Uma ferramenta sem resposta clara sobre treinamento, por exemplo, só serve para texto que poderia ser público.</p>\n<h2>Classifique a ferramenta em três níveis</h2>\n<table>\n<thead><tr><th>Nível</th><th>Quando</th><th>O que pode entrar</th></tr></thead>\n<tbody>\n<tr><td>Liberada</td><td>Respondeu bem às 7 perguntas, plano da empresa, treinamento desligado</td><td>Informação interna comum, sem dado pessoal sensível</td></tr>\n<tr><td>Restrita</td><td>Faltam respostas ou só há conta pessoal</td><td>Só texto sem dado pessoal e sem segredo</td></tr>\n<tr><td>Proibida</td><td>Política confusa, sem contato, sem como apagar</td><td>Nada da empresa</td></tr>\n</tbody></table>\n<div class=\"exemplo\"><p><strong>Exemplo: escritório de contabilidade</strong></p>\n<p>O contador quer usar uma ferramenta de IA para resumir contratos. Ele abre a política, procura \"treinamento\" e encontra que, no plano gratuito, as conversas podem ser usadas para melhorar o modelo, mas que há uma configuração para desligar. Procura \"excluir\" e acha como apagar o histórico. A política não esclarece onde os dados ficam armazenados. Resultado: a ferramenta fica <strong>restrita</strong> até ele confirmar o local de armazenamento e migrar para um plano de empresa. Enquanto isso, só entra texto sem nome de cliente e sem valores.</p></div>\n<p>No material desta aula você recebe o checklist completo de avaliação de ferramenta, pronto para preencher em 10 minutos por ferramenta.</p>\n<div class=\"exercicio\"><h3>Exercício: avalie a ferramenta que sua equipe mais usa</h3>\n<ol>\n<li>Abra a política de privacidade e os termos da ferramenta mais citada no seu mapa de uso.</li>\n<li>Preencha o checklist do material desta aula.</li>\n<li>Classifique a ferramenta como liberada, restrita ou proibida e escreva a data.</li>\n</ol>\n<p>Se não achar uma resposta, anote \"sem resposta\". Isso também é informação.</p></div>",
+          "material": {
+            "titulo": "Checklist de avaliação de ferramenta de IA",
+            "conteudo": "CHECKLIST DE AVALIAÇÃO DE FERRAMENTA DE IA\n(Conteúdo informativo. Não substitui orientação jurídica.)\n\nFerramenta: ______________________   Plano avaliado: ______________________\nData da avaliação: ____/____/______   Responsável: ______________________\nLink da política de privacidade: ______________________\nLink dos termos de uso: ______________________\n\n1. USO PARA TREINAMENTO\n[ ] A política diz se as conversas treinam o modelo?\n[ ] Existe opção de desligar? Onde: ______________________\n[ ] Está desligada na nossa conta?\n\n2. RETENÇÃO E EXCLUSÃO\n[ ] A política informa por quanto tempo os dados ficam guardados?\n[ ] Conseguimos apagar o histórico?\n[ ] Conseguimos pedir a exclusão definitiva por um canal oficial?\n\n3. ACESSO POR PESSOAS\n[ ] A política explica quando funcionários do fornecedor podem ler conversas?\n\n4. LOCAL DE ARMAZENAMENTO E TRANSFERÊNCIA INTERNACIONAL\n[ ] A política informa em que países os dados são armazenados ou processados?\n[ ] Há menção a transferência internacional e às garantias usadas?\n\n5. COMPARTILHAMENTO COM TERCEIROS\n[ ] A política lista ou descreve terceiros e subprocessadores?\n\n6. PLANO E CONTA\n[ ] A conta é da empresa (e-mail corporativo), e não pessoal?\n[ ] As regras que lemos valem para o plano que usamos?\n\n7. SEGURANÇA E INCIDENTES\n[ ] A política cita medidas de segurança (acesso, criptografia)?\n[ ] Há compromisso de avisar sobre incidentes?\n\n8. CONTATO\n[ ] Existe canal para falar sobre privacidade e dados?\n[ ] A empresa por trás da ferramenta é identificável?\n\nRESULTADO\n[ ] LIBERADA  - pode receber informação interna comum, sem dado pessoal sensível\n[ ] RESTRITA  - só texto sem dado pessoal e sem segredo da empresa\n[ ] PROIBIDA  - nada da empresa\n\nPendências para virar \"liberada\": ____________________________________\nPróxima revisão (a cada 6 meses): ____/____/______"
+          }
+        },
+        {
+          "slug": "os-5-tipos-de-informacao-que-nunca-vao-para-uma-ia-publica",
+          "titulo": "Os 5 tipos de informação que nunca vão para uma IA pública",
+          "duracao": "25 min",
+          "conteudo": "<h2>O problema: \"posso colar isso?\" vira dúvida de todo dia</h2>\n<p>A equipe precisa de uma resposta simples para decidir em segundos. Esta aula entrega cinco categorias de informação que ficam de fora de qualquer ferramenta de IA pública, ou seja, aquela cuja política você não avaliou ou que não é da empresa. São regras de prudência para a rotina. Elas não dependem de ferramenta específica.</p>\n<h2>1. Dado pessoal de clientes e de terceiros</h2>\n<p>Nome completo, CPF, RG, endereço, telefone, e-mail, placa de veículo, dados de pedido ligados a uma pessoa. A LGPD define dado pessoal como informação relacionada a pessoa natural identificada ou identificável. Se dá para saber de quem se trata, é dado pessoal. Na prática: troque por \"Cliente A\" ou descreva a situação sem identificar ninguém.</p>\n<h2>2. Dado pessoal sensível</h2>\n<p>A LGPD trata de forma mais rigorosa dados sobre origem racial ou étnica, convicção religiosa, opinião política, filiação sindical, saúde, vida sexual, dado genético ou biométrico. Numa clínica, isso inclui prontuários, exames e queixas de pacientes. No módulo 2 você vê o art. 11. Aqui a regra é direta: esse tipo de dado não entra numa IA pública.</p>\n<h2>3. Senhas, chaves e acessos</h2>\n<p>Senhas, tokens, chaves de API, códigos de verificação, acesso ao banco de dados, link de acesso ao sistema, dados de cartão. Não existe cenário em que isso precise ser colado numa conversa. Se você precisa de ajuda com um sistema, descreva o erro sem expor a credencial. Se uma senha for colada por engano, trate como vazada e troque na hora.</p>\n<h2>4. Segredos do negócio</h2>\n<p>Margens, custos por produto, lista de fornecedores com condições, tabela de preços de atacado, estratégia comercial, planilha de comissão, planos de expansão, código-fonte proprietário. O dano aqui não é jurídico, é concorrencial. A pergunta é: se um concorrente lesse isso, eu perderia vantagem?</p>\n<h2>5. Documentos sob sigilo ou confidencialidade contratual</h2>\n<p>Contratos com cláusula de confidencialidade, documentos de clientes entregues ao escritório, propostas de terceiros, informações de processos, relatórios internos de funcionários, avaliações de desempenho, dados trabalhistas e de folha. Mesmo que a ferramenta seja segura, o seu compromisso com quem entregou o documento pode proibir o envio a terceiros.</p>\n<div class=\"callout\"><p>Estas cinco categorias valem para ferramentas públicas ou não avaliadas. Uma ferramenta que você avaliou e liberou pode receber alguns desses dados, desde que a política da empresa permita e haja base legal. Isso é assunto do módulo 2 e do módulo 3. Em dúvida, a resposta é não.</p></div>\n<h2>Como pedir ajuda sem expor</h2>\n<p>Na maioria das tarefas dá para obter a mesma ajuda sem o dado. Três técnicas:</p>\n<ul>\n<li><strong>Troque por marcadores:</strong> \"Cliente A\", \"Fornecedor B\", \"R$ XX\" no lugar de valores reais.</li>\n<li><strong>Descreva a estrutura, não o conteúdo:</strong> em vez de colar a planilha, diga quais colunas ela tem e peça a fórmula.</li>\n<li><strong>Use exemplos fictícios:</strong> invente três linhas parecidas com as reais e peça o modelo.</li>\n</ul>\n<div class=\"exemplo\"><p><strong>Exemplo: distribuidora</strong></p>\n<p>O vendedor quer um texto de cobrança. Em vez de colar o nome do cliente, o valor e a data, ele escreve:</p>\n<pre>Escreva uma mensagem de cobrança amigável para um cliente de\ndistribuidora que está com uma fatura vencida há 10 dias.\nUse os marcadores [NOME], [VALOR] e [DATA DE VENCIMENTO].\nTom: cordial, firme, sem ameaça. Máximo de 5 linhas.</pre>\n<p>Ele recebe o modelo e preenche os marcadores fora da ferramenta. Revisa antes de enviar ao cliente.</p></div>\n<div class=\"exercicio\"><h3>Exercício: adapte a lista à sua empresa</h3>\n<ol>\n<li>Para cada uma das 5 categorias, escreva 2 exemplos reais da sua empresa (sem dados verdadeiros, só o tipo de documento).</li>\n<li>Pense em uma tarefa recente em que a equipe colaria um desses itens e reescreva o pedido usando marcadores.</li>\n<li>Guarde a lista: ela entra na política de 1 página do módulo 3.</li>\n</ol></div>"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Uma funcionária usa a conta pessoal de uma ferramenta de IA para resumir documentos da empresa. Qual é o principal problema?",
+          "alternativas": [
+            "A IA vai contar o conteúdo para outros usuários",
+            "A empresa não tem contrato, nem controle, nem como auditar ou apagar o que foi enviado",
+            "Contas pessoais são sempre ilegais",
+            "O resumo sai pior em conta pessoal"
+          ],
+          "correta": 1,
+          "explicacao": "O risco real é o dado sair do controle da empresa para um servidor de terceiros, sob regras que a empresa não definiu e sem possibilidade de auditoria."
+        },
+        {
+          "pergunta": "Ao avaliar uma ferramenta, você não encontra na política se as conversas treinam o modelo. O que fazer?",
+          "alternativas": [
+            "Considerar que não treinam e liberar",
+            "Liberar só para dados de clientes",
+            "Tratar como restrita: só entra texto que poderia ser público, até obter a resposta",
+            "Proibir o uso de qualquer IA na empresa"
+          ],
+          "correta": 2,
+          "explicacao": "Ausência de resposta é informação. Sem resposta clara, a ferramenta fica restrita e só recebe texto sem dado pessoal nem segredo."
+        },
+        {
+          "pergunta": "O vendedor quer um texto de cobrança. Qual é a melhor forma de pedir à IA?",
+          "alternativas": [
+            "Colar o nome, o CPF e o valor do cliente para a mensagem ficar pronta",
+            "Pedir um modelo com marcadores como [NOME] e [VALOR] e preencher fora da ferramenta",
+            "Enviar a planilha inteira de inadimplentes",
+            "Pedir o texto e anexar o contrato do cliente"
+          ],
+          "correta": 1,
+          "explicacao": "Marcadores dão o mesmo resultado sem expor dado pessoal. O vendedor completa e revisa o texto fora da ferramenta."
+        },
+        {
+          "pergunta": "Qual item NÃO deve ser colado numa IA pública em nenhuma hipótese?",
+          "alternativas": [
+            "Uma pergunta geral sobre como organizar um estoque",
+            "Uma senha de acesso ao sistema da empresa",
+            "Um modelo de e-mail com marcadores",
+            "Uma lista de ideias de nome para uma promoção"
+          ],
+          "correta": 1,
+          "explicacao": "Senhas e chaves nunca são necessárias para obter ajuda. Se for colada por engano, deve ser trocada imediatamente."
+        }
+      ]
+    },
+    {
+      "titulo": "LGPD aplicada ao uso de IA",
+      "descricao": "Os artigos da Lei 13.709/2018 que importam quando a equipe usa IA: bases legais, dados sensíveis, transparência, segurança, transferência internacional e decisões automatizadas.",
+      "aulas": [
+        {
+          "slug": "lgpd-bases-legais-e-dados-sensiveis",
+          "titulo": "Bases legais (art. 7º) e dados sensíveis (art. 11)",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: \"posso usar o dado do cliente na IA?\"</h2>\n<p>A LGPD (Lei nº 13.709/2018) não proíbe a IA. Ela diz quando é permitido tratar dado pessoal. Usar uma ferramenta de IA com dado de cliente é uma forma de tratamento, então precisa de um motivo válido. Esse motivo se chama <strong>base legal</strong>. Lembrete: este conteúdo é informativo e não substitui orientação jurídica.</p>\n<h2>O que é \"tratamento\" e quem é quem</h2>\n<p>Tratamento é qualquer operação com dado pessoal: coletar, armazenar, consultar, enviar, resumir. Quando sua empresa decide para que usa o dado do cliente, ela é a <strong>controladora</strong>. A empresa que opera a ferramenta de IA e processa o dado a seu mando costuma ser a <strong>operadora</strong>. Na prática, a responsabilidade pelo uso que você faz do dado é sua, mesmo que o servidor seja de terceiros.</p>\n<h2>As bases legais do art. 7º</h2>\n<p>O art. 7º diz que o tratamento de dados pessoais somente poderá ser realizado nas hipóteses que lista. As mais comuns numa empresa pequena:</p>\n<ul>\n<li><strong>Consentimento do titular</strong> (inciso I): o cliente concordou com aquele uso.</li>\n<li><strong>Cumprimento de obrigação legal ou regulatória</strong> (inciso II): por exemplo, guardar nota fiscal.</li>\n<li><strong>Execução de contrato ou procedimentos preliminares</strong> (inciso V): o dado é necessário para entregar o que o cliente contratou ou para fazer o orçamento que ele pediu.</li>\n<li><strong>Exercício regular de direitos em processo</strong> (inciso VI).</li>\n<li><strong>Legítimo interesse</strong> (inciso IX): interesse legítimo da empresa ou de terceiro, exceto quando prevalecem direitos e liberdades do titular.</li>\n<li><strong>Proteção do crédito</strong> (inciso X).</li>\n</ul>\n<p>A lista tem outras hipóteses, como proteção da vida e tutela da saúde por profissionais de saúde. Confira o texto completo no link das fontes.</p>\n<div class=\"callout\"><p>Ter uma base legal para guardar o dado do cliente não significa ter base legal para mandá-lo a qualquer ferramenta de IA. Cada finalidade precisa se encaixar numa base. Se você não consegue explicar a finalidade em uma frase, não use o dado.</p></div>\n<h2>Como pensar na prática</h2>\n<p>Faça três perguntas antes de usar dado pessoal numa IA:</p>\n<ol>\n<li><strong>Para quê?</strong> Qual é a finalidade? \"Responder a reclamação do cliente\" é uma finalidade. \"Ver o que a IA faz\" não é.</li>\n<li><strong>Preciso mesmo do dado pessoal?</strong> Quase sempre dá para usar marcadores. A lei trabalha com a ideia de usar o mínimo necessário.</li>\n<li><strong>Qual base legal sustenta?</strong> Contrato, obrigação legal, legítimo interesse ou consentimento.</li>\n</ol>\n<p>Se a resposta à pergunta 2 for \"não preciso\", o assunto acaba ali. Esse é o caminho mais seguro e mais barato.</p>\n<h2>Dados sensíveis: o art. 11</h2>\n<p>Dado pessoal sensível é uma categoria com regras mais rígidas, por exemplo dados sobre saúde, origem racial ou étnica, convicção religiosa, opinião política, filiação sindical, vida sexual, dado genético ou biométrico. O art. 11 diz que o tratamento desses dados somente poderá ocorrer em hipóteses específicas. A primeira é quando o titular ou seu responsável legal consentir, de forma específica e destacada, para finalidades específicas. A segunda reúne situações em que o tratamento é indispensável, sem consentimento, para finalidades que a lei enumera.</p>\n<p>Para a rotina da pequena empresa, a consequência é simples: <strong>dado sensível não entra em ferramenta de IA</strong> sem uma avaliação cuidadosa da ferramenta, da base legal e, de preferência, orientação de um profissional. Numa clínica, o prontuário e a queixa do paciente ficam fora. Num escritório, dados de saúde de um funcionário numa perícia ou atestado também.</p>\n<div class=\"exemplo\"><p><strong>Exemplo: clínica de fisioterapia</strong></p>\n<p>A recepcionista quer que a IA escreva uma mensagem de lembrete de consulta. A finalidade é executar o serviço contratado. Ela pode pedir o modelo com marcadores. Já o fisioterapeuta quer que a IA resuma a evolução clínica de um paciente. Isso envolve dado de saúde, que é sensível. Mesmo com boa intenção, a regra é: não colar. Se a clínica quiser um dia usar IA nesse tipo de tarefa, a decisão passa por uma ferramenta avaliada, base legal definida e orientação especializada.</p></div>\n<div class=\"exercicio\"><h3>Exercício: classifique 5 usos reais</h3>\n<ol>\n<li>Pegue 5 tarefas do seu mapa de uso do módulo 1 que envolvem dado de cliente ou funcionário.</li>\n<li>Para cada uma, escreva a finalidade em uma frase e se o dado é pessoal comum, sensível ou desnecessário.</li>\n<li>Para as comuns, anote a base legal provável (contrato, legítimo interesse etc.). Para as sensíveis, escreva \"não usar em IA sem avaliação\".</li>\n</ol></div>",
+          "material": {
+            "titulo": "Guia rápido: artigos da LGPD aplicados ao uso de IA",
+            "conteudo": "GUIA RÁPIDO — LGPD (Lei nº 13.709/2018) APLICADA AO USO DE IA\n(Material informativo. Confira sempre o texto oficial: planalto.gov.br. Não substitui orientação jurídica.)\n\nART. 7º — BASES LEGAIS\nO tratamento de dados pessoais só pode ocorrer nas hipóteses do artigo (consentimento, obrigação legal, execução de contrato, exercício de direitos, legítimo interesse, proteção do crédito, entre outras).\nPergunta prática: qual é a finalidade deste uso, qual base legal o sustenta e eu preciso mesmo do dado pessoal?\n\nART. 9º — TRANSPARÊNCIA\nO titular tem direito a informações claras, adequadas e ostensivas sobre o tratamento (finalidade, forma e duração, controlador, uso compartilhado, direitos).\nPergunta prática: o nosso aviso de privacidade condiz com o uso real de ferramentas de terceiros?\n\nART. 11 — DADOS SENSÍVEIS\nRegras mais rígidas (consentimento específico e destacado ou hipóteses próprias da lei).\nPergunta prática: o dado é de saúde, biometria, religião, origem racial etc.? Então não entra em IA sem avaliação e orientação especializada.\n\nART. 20 — DECISÕES AUTOMATIZADAS\nO titular pode pedir revisão de decisões tomadas unicamente com base em tratamento automatizado que afetem seus interesses, e informações sobre os critérios.\nPergunta prática: existe uma pessoa que revisa e consegue explicar a decisão?\n\nART. 33 — TRANSFERÊNCIA INTERNACIONAL\nSó é permitida nos casos listados (país com grau adequado de proteção, garantias comprovadas, consentimento específico e em destaque, entre outros).\nPergunta prática: onde a ferramenta guarda e processa os dados e que garantias a política descreve?\n\nART. 46 — SEGURANÇA\nMedidas técnicas e administrativas aptas a proteger os dados contra acessos não autorizados e situações acidentais ou ilícitas.\nPergunta prática: temos conta corporativa, autenticação em dois passos, política escrita e treinamento?\n\nART. 48 — INCIDENTES\nComunicação à autoridade nacional e ao titular quando o incidente puder acarretar risco ou dano relevante.\nPergunta prática: temos um plano para quando alguém colar um dado indevido?"
+          }
+        },
+        {
+          "slug": "transparencia-seguranca-e-transferencia-internacional",
+          "titulo": "Transparência (art. 9º), segurança (art. 46) e transferência internacional (art. 33)",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: o cliente tem direito de saber o que você faz com o dado dele</h2>\n<p>Usar IA no atendimento, no financeiro ou no comercial muda o caminho do dado do cliente. Três artigos da LGPD ajudam a organizar isso: o que você precisa informar, como proteger e o que fazer quando a ferramenta está em outro país. Conteúdo informativo, sem valor de parecer jurídico.</p>\n<h2>Transparência: art. 9º</h2>\n<p>O art. 9º dá ao titular o direito de acesso facilitado às informações sobre o tratamento de seus dados, que devem ser disponibilizadas de forma clara, adequada e ostensiva. Entre as informações previstas estão a finalidade específica do tratamento, a forma e a duração, a identificação e o contato do controlador, o uso compartilhado de dados e a finalidade, as responsabilidades dos agentes e os direitos do titular.</p>\n<p>O que isso significa para quem usa IA: se você usa uma ferramenta de terceiros para tratar dado de cliente, isso é um compartilhamento que deve estar descrito de forma compreensível na sua política de privacidade ou aviso ao cliente. Não é preciso listar o nome de cada ferramenta de IA em todo contato, mas a política deve ser fiel à realidade. Se hoje ela diz \"não compartilhamos dados com terceiros\" e a equipe cola dado de cliente numa IA externa, existe uma contradição a corrigir.</p>\n<h2>Segurança: art. 46</h2>\n<p>O art. 46 determina que os agentes de tratamento adotem medidas de segurança, técnicas e administrativas, aptas a proteger os dados pessoais contra acessos não autorizados e situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou qualquer forma de tratamento inadequado ou ilícito. A palavra \"administrativas\" importa: regra interna, treinamento e controle de acesso contam como medida de segurança, não só software.</p>\n<p>Para o uso de IA, as medidas que você pode adotar logo:</p>\n<ul>\n<li>Usar conta corporativa, não pessoal, em ferramentas aprovadas.</li>\n<li>Ativar autenticação em dois passos nas contas.</li>\n<li>Ter política escrita de uso de IA e treinar a equipe (módulo 3).</li>\n<li>Limitar quem tem acesso a dados de clientes.</li>\n<li>Ter um plano para quando algo der errado.</li>\n</ul>\n<div class=\"callout\"><p>Quando acontece incidente de segurança que possa acarretar risco ou dano relevante aos titulares, o art. 48 prevê que o controlador comunique a autoridade nacional e o titular. Por isso a aula final do módulo 3 trata do que fazer quando alguém cola dado indevido.</p></div>\n<h2>Transferência internacional: art. 33</h2>\n<p>Boa parte das ferramentas de IA opera com servidores fora do Brasil. O art. 33 diz que a transferência internacional de dados pessoais somente é permitida nos casos que lista. Entre eles: para países ou organismos internacionais que proporcionem grau de proteção adequado; quando o controlador oferecer e comprovar garantias de cumprimento dos princípios e dos direitos do titular; e quando o titular tiver fornecido consentimento específico e em destaque para a transferência. A lista tem outras hipóteses, que você confere no texto oficial.</p>\n<p>Como isso vira rotina para quem não é advogado:</p>\n<ol>\n<li>Na avaliação da ferramenta (checklist do módulo 1), registre onde os dados são armazenados e se a política descreve as garantias para transferência internacional.</li>\n<li>Se a política não diz nada, a ferramenta não recebe dado pessoal.</li>\n<li>Se a empresa precisa mesmo enviar dado pessoal a uma ferramenta no exterior, busque orientação especializada para definir a hipótese do art. 33 aplicável.</li>\n</ol>\n<div class=\"exemplo\"><p><strong>Exemplo: loja de materiais de construção</strong></p>\n<p>A loja quer usar uma IA para responder dúvidas de clientes no WhatsApp. O dono revisa três pontos. Transparência: o aviso de privacidade menciona que o atendimento usa ferramentas de terceiros? Não menciona, então ele atualiza o texto. Segurança: quem tem acesso à conta da ferramenta? Só o gerente, com autenticação em dois passos. Transferência internacional: a política da ferramenta informa onde ficam os dados? Informa, e descreve as garantias. Ainda assim, ele define que as respostas usarão só a dúvida do cliente, sem CPF nem endereço, e que um funcionário revisa antes de enviar.</p></div>\n<div class=\"exercicio\"><h3>Exercício: três verificações na sua empresa</h3>\n<ol>\n<li>Releia o aviso de privacidade ou os termos que sua empresa mostra ao cliente. Ele condiz com o uso real de IA? Anote o que precisa mudar.</li>\n<li>Liste as medidas de segurança que você já tem e as que faltam (conta corporativa, autenticação em dois passos, política escrita).</li>\n<li>Na avaliação de uma ferramenta que você usa, preencha o item 4 do checklist: onde os dados ficam e que garantias a política descreve.</li>\n</ol></div>"
+        },
+        {
+          "slug": "decisoes-automatizadas-e-revisao-humana-art-20",
+          "titulo": "Decisões automatizadas (art. 20) e a obrigação prática de revisar",
+          "duracao": "25 min",
+          "conteudo": "<h2>O problema: a IA recomenda, e alguém acaba decidindo só com base nela</h2>\n<p>Uma financeira pequena usa IA para filtrar pedidos de crédito. Uma loja usa um sistema para aprovar ou negar troca. Uma empresa usa IA para ranquear currículos. Quando a máquina decide, e a pessoa afetada não tem como entender nem contestar, surge um problema legal e de relacionamento. A LGPD trata disso no art. 20. Conteúdo informativo, sem valor de parecer jurídico.</p>\n<h2>O que diz o art. 20</h2>\n<p>O art. 20 garante ao titular dos dados o direito de solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais que afetem seus interesses. O §1º diz que o controlador deverá fornecer, sempre que solicitadas, informações claras e adequadas a respeito dos critérios e dos procedimentos utilizados para a decisão automatizada, observados os segredos comercial e industrial.</p>\n<p>Duas palavras importam: <strong>\"unicamente\"</strong> e <strong>\"afetem seus interesses\"</strong>. A lei olha para decisões em que não há pessoa no meio e que têm efeito sobre alguém, como negar crédito, recusar um candidato ou cancelar um serviço.</p>\n<h2>Três situações para separar</h2>\n<table>\n<thead><tr><th>Situação</th><th>Quem decide</th><th>Risco</th></tr></thead>\n<tbody>\n<tr><td>IA escreve rascunho de resposta; funcionário revisa e envia</td><td>Pessoa</td><td>Baixo, desde que a revisão seja real</td></tr>\n<tr><td>IA resume currículos; RH lê e decide</td><td>Pessoa, com apoio da IA</td><td>Médio: cuidado com viés e com confiar demais no resumo</td></tr>\n<tr><td>Sistema nega crédito ou cancela contrato sem pessoa envolvida</td><td>Máquina</td><td>Alto: o art. 20 passa a importar</td></tr>\n</tbody></table>\n<h2>A revisão humana tem que ser de verdade</h2>\n<p>Dizer que \"uma pessoa aprova\" não basta se a pessoa clica em \"aprovar\" sem ler. Para a revisão contar na prática, defina:</p>\n<ul>\n<li><strong>Quem revisa:</strong> um responsável com nome, que entende do assunto.</li>\n<li><strong>O que revisa:</strong> a resposta inteira e os fatos citados, não só o tom.</li>\n<li><strong>Quando revisa:</strong> sempre antes de enviar algo ao cliente ou de tomar uma decisão que o afete.</li>\n<li><strong>O que pode mudar:</strong> o revisor tem poder de corrigir ou descartar a sugestão.</li>\n</ul>\n<p>A IA pode inventar informação que soa correta. Por isso a revisão humana também protege a empresa de enviar erro ao cliente, independentemente da lei.</p>\n<div class=\"callout\"><p>Regra de bolso: a IA pode preparar, resumir e sugerir. A decisão que afeta uma pessoa, como cobrança, recusa, cancelamento ou contratação, é de uma pessoa, que consegue explicar o critério usado.</p></div>\n<h2>Se o cliente pedir explicação</h2>\n<p>Se alguém questionar uma decisão que envolveu tratamento automatizado, a empresa precisa ser capaz de explicar os critérios. Isso exige guardar um registro simples de como a decisão foi tomada e de qual ferramenta participou. O módulo 3 traz um modelo de registro de uso.</p>\n<div class=\"exemplo\"><p><strong>Exemplo: distribuidora com limite de crédito</strong></p>\n<p>A distribuidora usa uma ferramenta que sugere o limite de crédito de cada revendedor. Ela define que a sugestão é só uma recomendação. O responsável financeiro olha o histórico real do cliente, ajusta se necessário e registra o motivo (\"limite reduzido por atraso recorrente\"). Se o revendedor perguntar por que o limite é aquele, a empresa consegue explicar em termos claros, sem depender do que o sistema respondeu.</p></div>\n<div class=\"exercicio\"><h3>Exercício: encontre suas decisões automatizadas</h3>\n<ol>\n<li>Liste decisões na sua empresa que afetam pessoas: crédito, aprovação de troca, seleção de candidatos, cancelamento, preço diferenciado.</li>\n<li>Para cada uma, marque se alguma ferramenta ou automação participa e se existe uma pessoa que revisa de verdade.</li>\n<li>Onde não houver revisão, defina o responsável e o momento da revisão.</li>\n</ol></div>"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Uma oficina quer usar dados de clientes para uma IA gerar lembretes de revisão do veículo. O que ela deve verificar primeiro?",
+          "alternativas": [
+            "Se a IA é gratuita",
+            "Se existe finalidade clara e base legal para esse uso, e se o dado pessoal é mesmo necessário",
+            "Se o cliente tem e-mail",
+            "Nada: o cliente já é da oficina"
+          ],
+          "correta": 1,
+          "explicacao": "Cada finalidade precisa de base legal (art. 7º) e o ideal é usar só o mínimo necessário. Ter o dado para outro fim não autoriza qualquer uso."
+        },
+        {
+          "pergunta": "O fisioterapeuta quer que a IA resuma a evolução clínica de um paciente. Qual é a postura mais segura?",
+          "alternativas": [
+            "Colar o prontuário, pois a clínica é a controladora",
+            "Remover só o nome e colar o resto, sem avaliação",
+            "Não colar dado de saúde: é dado sensível (art. 11) e só poderia ser usado após avaliar ferramenta, base legal e orientação especializada",
+            "Pedir ao paciente que cole ele mesmo"
+          ],
+          "correta": 2,
+          "explicacao": "Dado de saúde é sensível e tem hipóteses específicas no art. 11. Sem avaliação completa, a regra é não usar em IA."
+        },
+        {
+          "pergunta": "A política de privacidade da empresa diz que não compartilha dados com terceiros, mas a equipe cola dados de clientes numa IA externa. O que isso indica?",
+          "alternativas": [
+            "Que está tudo certo, pois a IA não é uma pessoa",
+            "Uma contradição com a transparência do art. 9º, que pede informação clara sobre o compartilhamento",
+            "Que a empresa precisa trocar de ferramenta, e só",
+            "Que o cliente deve ser multado"
+          ],
+          "correta": 1,
+          "explicacao": "O art. 9º pede informações claras sobre o tratamento, inclusive uso compartilhado. A política precisa refletir a prática real."
+        },
+        {
+          "pergunta": "Qual situação é a que mais se aproxima do tema do art. 20?",
+          "alternativas": [
+            "A IA escreve um rascunho que o atendente revisa e envia",
+            "Um sistema nega um crédito automaticamente, sem pessoa envolvida, e o cliente quer entender o motivo",
+            "A IA sugere ideias de título para uma promoção",
+            "A IA traduz um manual interno"
+          ],
+          "correta": 1,
+          "explicacao": "O art. 20 trata de decisões tomadas unicamente com base em tratamento automatizado que afetem os interesses do titular, que pode pedir revisão."
+        }
+      ]
+    },
+    {
+      "titulo": "Regras na prática",
+      "descricao": "A política de uso de IA de 1 página, o treinamento de 30 minutos, o registro do que foi automatizado e o que fazer se alguém colar um dado indevido.",
+      "aulas": [
+        {
+          "slug": "politica-de-uso-de-ia-de-uma-pagina",
+          "titulo": "A política de uso de IA em 1 página",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: a equipe usa IA sem regra, ou a regra é \"não pode nada\"</h2>\n<p>Sem regra escrita, cada funcionário decide sozinho o que colar numa IA. Com proibição total, o uso continua escondido, em conta pessoal, e você perde o controle. O caminho do meio é uma política curta, de 1 página, que a equipe leia em 3 minutos e consiga seguir sem consultar o chefe. Conteúdo informativo, sem valor de parecer jurídico.</p>\n<h2>Por que 1 página</h2>\n<p>Política de 20 páginas ninguém lê. A política de IA precisa caber numa folha, em linguagem de gente, porque ela vale como medida administrativa de segurança (art. 46 da LGPD) apenas se for conhecida e praticada. Quanto mais simples, maior a chance de ser cumprida.</p>\n<h2>As 8 partes da política</h2>\n<ol>\n<li><strong>Objetivo:</strong> uma frase dizendo que a empresa incentiva o uso de IA com segurança.</li>\n<li><strong>Ferramentas aprovadas:</strong> a lista, com o nível de cada uma (liberada ou restrita), com base no checklist do módulo 1.</li>\n<li><strong>Contas:</strong> só conta corporativa. Conta pessoal não pode ser usada com informação da empresa.</li>\n<li><strong>O que nunca entra:</strong> os 5 tipos de informação, adaptados com exemplos da sua empresa.</li>\n<li><strong>Como pedir ajuda sem expor:</strong> marcadores, descrição de estrutura e exemplos fictícios.</li>\n<li><strong>Revisão humana:</strong> nada gerado por IA vai ao cliente, a órgão público ou ao jurídico sem revisão de uma pessoa.</li>\n<li><strong>Decisões:</strong> a IA não decide sobre pessoas. Crédito, contratação, cancelamento e punição são decisões humanas.</li>\n<li><strong>Se algo der errado:</strong> avise o responsável na hora, sem medo de bronca, e siga o plano da última aula.</li>\n</ol>\n<h2>Detalhes que fazem a diferença</h2>\n<ul>\n<li><strong>Nomeie um responsável.</strong> Uma pessoa a quem a equipe pergunta e que mantém a lista de ferramentas. Em empresa pequena, pode ser o dono.</li>\n<li><strong>Peça ferramenta nova por escrito.</strong> Quem quer usar uma ferramenta que não está na lista pede, e o responsável faz a avaliação com o checklist.</li>\n<li><strong>Revise a política a cada 6 meses.</strong> Ferramentas e termos mudam.</li>\n<li><strong>Tom de apoio, não de punição.</strong> Quem erra e avisa rápido protege a empresa. Se avisar gera medo, ninguém avisa.</li>\n</ul>\n<div class=\"callout\"><p>A política não substitui contrato nem orientação jurídica. Se sua empresa trata dados sensíveis em escala, como uma clínica, ou tem contratos com cláusulas rígidas de confidencialidade, valide o texto final com um advogado ou com o encarregado de dados.</p></div>\n<div class=\"exemplo\"><p><strong>Exemplo: trecho da política de uma clínica odontológica</strong></p>\n<pre>3. CONTAS\nUse somente a conta corporativa nas ferramentas aprovadas.\nNão use e-mail ou conta pessoal para tarefas da clínica.\n\n4. O QUE NUNCA ENTRA\n- Nome, CPF, telefone ou foto de paciente\n- Prontuário, exame, radiografia ou qualquer dado de saúde\n- Senhas e acessos do sistema da clínica\n- Valores de repasse a dentistas e acordos com fornecedores\n- Contratos e laudos com cláusula de sigilo\n\n6. REVISÃO HUMANA\nMensagens preparadas com IA só são enviadas a pacientes\ndepois de lidas e aprovadas por quem envia.</pre></div>\n<p>O material desta aula traz o modelo completo, pronto para adaptar. Troque os exemplos pelos da sua empresa, remova o que não se aplica e preencha o nome do responsável.</p>\n<div class=\"exercicio\"><h3>Exercício: escreva a primeira versão da sua política</h3>\n<ol>\n<li>Copie o modelo do material e preencha os dados da empresa.</li>\n<li>Use o mapa de uso do módulo 1 e a lista dos 5 tipos de informação que você adaptou.</li>\n<li>Peça a uma pessoa da equipe que leia e diga o que não entendeu. Reescreva esses trechos.</li>\n<li>Defina a data da primeira revisão, daqui a 6 meses.</li>\n</ol></div>",
+          "material": {
+            "titulo": "Modelo de política de uso de IA (1 página)",
+            "conteudo": "POLÍTICA DE USO DE INTELIGÊNCIA ARTIFICIAL — [NOME DA EMPRESA]\nVersão 1 — Data: ____/____/______ — Responsável: [NOME E CARGO]\n(Modelo informativo. Adapte à sua empresa e, se tratar dados sensíveis ou tiver contratos com sigilo rígido, valide com um profissional jurídico.)\n\n1. OBJETIVO\nIncentivamos o uso de ferramentas de IA para trabalhar melhor, com segurança para os clientes, para a equipe e para a empresa.\n\n2. FERRAMENTAS APROVADAS\n- [Ferramenta 1] — Nível: LIBERADA / RESTRITA — Uso permitido: [descrever]\n- [Ferramenta 2] — Nível: LIBERADA / RESTRITA — Uso permitido: [descrever]\nPara usar uma ferramenta que não está na lista, peça ao responsável. Ela será avaliada antes.\nNíveis: LIBERADA = pode receber informação interna comum, sem dado pessoal sensível. RESTRITA = só texto sem dado pessoal e sem segredo da empresa.\n\n3. CONTAS\nUse somente a conta corporativa nas ferramentas aprovadas. Não use e-mail ou conta pessoal para tarefas da empresa.\n\n4. O QUE NUNCA ENTRA EM UMA IA\na) Dados pessoais de clientes e terceiros (nome, CPF, telefone, endereço, placa etc.): [exemplos da nossa empresa]\nb) Dados pessoais sensíveis (saúde, origem racial, religião, opinião política, biometria etc.): [exemplos]\nc) Senhas, chaves, códigos e acessos\nd) Segredos do negócio (custos, margens, fornecedores, estratégia): [exemplos]\ne) Documentos sob sigilo ou confidencialidade contratual: [exemplos]\n\n5. COMO PEDIR AJUDA SEM EXPOR\nUse marcadores ([NOME], [VALOR]), descreva a estrutura em vez de colar o conteúdo, ou use exemplos fictícios.\n\n6. REVISÃO HUMANA\nTudo o que a IA produzir e for enviado a cliente, a órgão público ou usado em documento oficial deve ser lido e aprovado por uma pessoa. A IA pode errar e inventar informação.\n\n7. DECISÕES SOBRE PESSOAS\nA IA pode apoiar, mas não decide sozinha sobre crédito, contratação, cancelamento, punição ou qualquer assunto que afete uma pessoa. A decisão é humana e deve poder ser explicada.\n\n8. REGISTRO\nTarefas recorrentes feitas com IA são anotadas no registro de uso (ferramenta, tarefa, quem revisa).\n\n9. SE ALGO DER ERRADO\nColou um dado que não devia? Avise o responsável imediatamente. Quem avisa rápido ajuda a empresa a reduzir o dano e não será punido por avisar.\n\n10. REVISÃO DA POLÍTICA\nEsta política é revisada a cada 6 meses ou quando uma ferramenta mudar seus termos.\n\nCiente: [NOME DO FUNCIONÁRIO] — Data: ____/____/______"
+          }
+        },
+        {
+          "slug": "treinamento-de-30-minutos-e-revisao-humana",
+          "titulo": "Treinamento da equipe em 30 minutos e revisão humana",
+          "duracao": "25 min",
+          "conteudo": "<h2>O problema: a política existe, mas ninguém lembra dela</h2>\n<p>Uma política guardada numa pasta não protege ninguém. O que muda o comportamento é a equipe entender o porquê, ver exemplos do dia a dia e saber a quem recorrer. Um treinamento curto, de 30 minutos, basta para a maioria das empresas pequenas. Esta aula ensina a conduzi-lo e mostra como funciona a revisão humana na prática.</p>\n<h2>A estrutura dos 30 minutos</h2>\n<table>\n<thead><tr><th>Tempo</th><th>Bloco</th><th>O que fazer</th></tr></thead>\n<tbody>\n<tr><td>0 a 5 min</td><td>Por que estamos aqui</td><td>Explique que a empresa quer usar IA e que as regras existem para proteger todos</td></tr>\n<tr><td>5 a 10 min</td><td>O caminho do texto</td><td>Mostre o que acontece com o que se digita (aula 1)</td></tr>\n<tr><td>10 a 15 min</td><td>Os 5 tipos que não entram</td><td>Use exemplos da empresa, não genéricos</td></tr>\n<tr><td>15 a 22 min</td><td>Prática: reescreva o pedido</td><td>Exercício em dupla com marcadores</td></tr>\n<tr><td>22 a 27 min</td><td>Revisão humana e erros</td><td>O que revisar e o que fazer se algo escapar</td></tr>\n<tr><td>27 a 30 min</td><td>Perguntas e assinatura</td><td>Entregue a política e peça a ciência de cada pessoa</td></tr>\n</tbody></table>\n<h2>A prática é o centro</h2>\n<p>Em vez de falar sobre risco, faça cada dupla reescrever um pedido \"perigoso\" de forma segura. Por exemplo: \"Responda à reclamação de Maria Souza, CPF tal, que comprou o produto X e quer reembolso\" vira \"Escreva uma resposta a uma cliente que pediu reembolso de um produto, dentro do prazo, com tom cordial\". Quem pratica uma vez, reconhece o padrão depois.</p>\n<h2>Revisão humana: o que olhar</h2>\n<p>A IA escreve bem e erra com a mesma confiança. Antes de enviar qualquer coisa gerada por IA a um cliente, quem envia confere:</p>\n<ol>\n<li><strong>Fatos:</strong> prazos, valores, nomes, políticas da empresa. A IA pode inventar.</li>\n<li><strong>Promessas:</strong> o texto promete algo que a empresa não pode cumprir?</li>\n<li><strong>Dados:</strong> há algum dado de outra pessoa ou da empresa que não devia estar ali?</li>\n<li><strong>Tom:</strong> soa como a empresa? Está adequado ao cliente?</li>\n<li><strong>Destinatário:</strong> a mensagem vai para a pessoa certa?</li>\n</ol>\n<div class=\"callout\"><p>Revisar é ler com atenção e estar disposto a mudar ou descartar. Se o revisor nunca altera nada, talvez não esteja revisando de verdade.</p></div>\n<h2>Como tornar a regra fácil de seguir</h2>\n<ul>\n<li>Deixe a lista dos \"5 que não entram\" visível, por exemplo como cartaz ou fixada no grupo da equipe.</li>\n<li>Tenha à mão modelos de pedido com marcadores para as tarefas mais comuns.</li>\n<li>Faça o treinamento com novos funcionários e repita uma vez por ano ou quando a política mudar.</li>\n<li>Pergunte à equipe em que tarefas a IA ajuda mais. A regra funciona melhor quando permite o que é útil.</li>\n</ul>\n<div class=\"exemplo\"><p><strong>Exemplo: escritório de contabilidade com 6 pessoas</strong></p>\n<p>O sócio reúne a equipe numa sexta-feira, 30 minutos antes do fim do expediente. Usa o roteiro do material. No bloco de prática, cada dupla recebe um pedido real da rotina, sem os dados verdadeiros, e o reescreve. Uma dupla percebe que um pedido de \"resumir o contrato do cliente X\" poderia virar \"resuma as cláusulas padrão de um contrato de prestação de serviços\" e que o contrato real nem precisaria sair do sistema. No final, todos assinam a ciência da política.</p></div>\n<div class=\"exercicio\"><h3>Exercício: agende e prepare o seu treinamento</h3>\n<ol>\n<li>Marque uma data nos próximos 15 dias e convide a equipe.</li>\n<li>Abra o roteiro do material desta aula e troque os exemplos pelos da sua empresa.</li>\n<li>Separe 3 pedidos reais, sem dados verdadeiros, para o bloco de prática.</li>\n<li>Imprima ou compartilhe a política para a ciência de cada pessoa.</li>\n</ol></div>",
+          "material": {
+            "titulo": "Roteiro do treinamento de 30 minutos",
+            "conteudo": "ROTEIRO — TREINAMENTO DE USO SEGURO DE IA (30 MINUTOS)\n(Material informativo. Adapte os exemplos à sua empresa.)\n\nPREPARAÇÃO (antes da reunião)\n- Imprima ou compartilhe a política de 1 página.\n- Separe 3 pedidos reais da rotina, SEM dados verdadeiros, para o exercício.\n- Prepare a lista \"5 tipos que não entram\" com exemplos da empresa.\n\n0-5 MIN | POR QUE ESTAMOS AQUI\nFale: \"A empresa quer que vocês usem IA. As regras existem para proteger os clientes, vocês e a empresa. Quem avisar rápido de um erro não será punido.\"\n\n5-10 MIN | O CAMINHO DO TEXTO\nExplique: o que se digita sai do computador, vai para servidores de terceiros e pode ficar guardado. Por isso, só usamos contas corporativas e ferramentas aprovadas.\n\n10-15 MIN | OS 5 TIPOS QUE NÃO ENTRAM\n1) Dado pessoal de clientes e terceiros\n2) Dado pessoal sensível\n3) Senhas, chaves e acessos\n4) Segredos do negócio\n5) Documentos sob sigilo\nPara cada um, dê 2 exemplos da nossa empresa.\n\n15-22 MIN | PRÁTICA EM DUPLAS\nCada dupla recebe um pedido real e o reescreve usando marcadores ([NOME], [VALOR]) ou descrevendo a estrutura, sem os dados verdadeiros. Duas duplas apresentam o resultado.\n\n22-27 MIN | REVISÃO HUMANA E ERROS\nChecklist do revisor: fatos, promessas, dados indevidos, tom, destinatário.\nSe colou um dado que não devia: avise [RESPONSÁVEL] imediatamente. Não apague e esconda.\n\n27-30 MIN | PERGUNTAS E CIÊNCIA\nResponda dúvidas. Cada pessoa assina a ciência da política.\n\nREGISTRO DO TREINAMENTO\nData: ____/____/______   Duração: ______   Responsável: ______________________\nParticipantes (nome e assinatura): ______________________________________________\nDúvidas que surgiram e ajustes na política: ______________________________________"
+          }
+        },
+        {
+          "slug": "registro-de-uso-e-o-que-fazer-se-colaram-dado-indevido",
+          "titulo": "Registro do que foi automatizado e o que fazer se colaram dado indevido",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: o erro vai acontecer, e o que conta é como a empresa responde</h2>\n<p>Mesmo com política e treinamento, alguém vai colar um dado que não devia. Um CPF no meio de um texto, uma planilha inteira anexada por engano. A diferença entre um susto e um problema grande está em ter um plano e em saber o que a empresa automatizou. Esta aula fecha o curso com o registro de uso e o plano de resposta. Conteúdo informativo, sem valor de parecer jurídico.</p>\n<h2>O registro do que foi automatizado</h2>\n<p>É uma planilha simples, com uma linha por tarefa que usa IA. Ela serve para saber o que está acontecendo, para responder a um cliente que pergunte como seus dados foram usados e para revisar riscos. Colunas sugeridas:</p>\n<ul>\n<li>Tarefa (ex.: \"rascunho de resposta a reclamações\").</li>\n<li>Ferramenta e conta usadas.</li>\n<li>Tipo de dado envolvido (nenhum, pessoal comum, sensível).</li>\n<li>Quem revisa o resultado antes de usar.</li>\n<li>Há decisão sobre pessoa envolvida? Quem decide?</li>\n<li>Data da última revisão.</li>\n</ul>\n<p>Esse registro ajuda a cumprir, na prática, a ideia de que a empresa sabe o que faz com os dados e consegue explicar. Também ajuda na transparência (art. 9º) e na explicação de decisões automatizadas (art. 20).</p>\n<h2>Se alguém colou dado indevido: plano em 6 passos</h2>\n<ol>\n<li><strong>Pare e avise.</strong> A pessoa interrompe o uso e avisa o responsável na hora. Quanto mais cedo, melhor.</li>\n<li><strong>Registre o que aconteceu.</strong> Qual ferramenta, qual conta, o que foi colado, quando, quantas pessoas foram afetadas.</li>\n<li><strong>Contenha.</strong> Apague a conversa ou o arquivo na ferramenta, se houver essa opção. Verifique se existe opção de pedir exclusão pelo canal do fornecedor. Se o dado for senha ou chave, troque imediatamente.</li>\n<li><strong>Avalie a gravidade.</strong> Era dado comum ou sensível? Foi um dado de uma pessoa ou de centenas? A ferramenta era avaliada ou não? Há risco ou dano relevante para os titulares?</li>\n<li><strong>Decida se é preciso comunicar.</strong> O art. 48 da LGPD prevê que o controlador comunique a autoridade nacional e o titular quando ocorrer incidente de segurança que possa acarretar risco ou dano relevante aos titulares. Se houver dúvida sobre a gravidade, busque orientação de um advogado ou encarregado de dados antes de decidir.</li>\n<li><strong>Corrija a causa.</strong> Atualize a política, reforce o treinamento e ajuste o que facilitou o erro.</li>\n</ol>\n<div class=\"callout\"><p>Este plano organiza a resposta, mas não define se o seu caso é um incidente que exige comunicação formal. Essa análise depende dos fatos e deve ter apoio especializado quando houver dúvida. Consulte a página da ANPD, nas fontes, para as orientações oficiais.</p></div>\n<h2>A cultura que faz o plano funcionar</h2>\n<p>Se avisar um erro resultar em bronca pública, a equipe esconde. O erro escondido é mais caro. Deixe claro, na política e no treinamento, que quem avisa rápido não será punido por avisar. A repetição de descuido sem aviso é outra conversa.</p>\n<div class=\"exemplo\"><p><strong>Exemplo: loja de roupas com e-commerce</strong></p>\n<p>Uma atendente cola numa ferramenta de IA uma planilha com nome, telefone e endereço de 40 clientes para \"organizar por cidade\". Ela percebe o erro depois do envio e avisa a gerente em 10 minutos. A gerente registra: ferramenta, conta (corporativa), dados (nome, telefone, endereço), quantidade (40). Apaga a conversa, confere que o treinamento de modelo está desligado na conta, consulta a política da ferramenta sobre exclusão e solicita a remoção pelo canal oficial. Ela classifica o caso como de gravidade baixa por ser uma ferramenta avaliada e conta corporativa, mas anota que, se tivessem sido dados sensíveis, buscaria orientação jurídica antes de decidir sobre a comunicação. Depois, cria um modelo para organizar planilhas sem dados pessoais e reforça o ponto no próximo treinamento.</p></div>\n<div class=\"exercicio\"><h3>Exercício: monte seu registro e seu plano</h3>\n<ol>\n<li>Crie a planilha de registro com as colunas sugeridas e preencha com 3 tarefas reais que usam IA.</li>\n<li>Escreva o plano de 6 passos com nomes: quem é o responsável, quem apaga, quem consulta o jurídico.</li>\n<li>Salve os contatos do seu advogado ou contador para ter à mão num incidente.</li>\n<li>Combine com a equipe a frase: \"avisar rápido é a regra\".</li>\n</ol></div>"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "A equipe usa IA sem regra e você quer começar. Qual é o melhor primeiro passo?",
+          "alternativas": [
+            "Proibir qualquer uso de IA",
+            "Escrever uma política curta, com ferramentas aprovadas, contas corporativas e o que nunca entra",
+            "Esperar acontecer um problema",
+            "Pedir que cada um decida sozinho"
+          ],
+          "correta": 1,
+          "explicacao": "Proibição total empurra o uso para contas pessoais. Uma política curta, lida e praticada é medida administrativa de segurança."
+        },
+        {
+          "pergunta": "Na revisão humana de um texto gerado por IA, o que NÃO basta conferir?",
+          "alternativas": [
+            "Prazos e valores citados",
+            "Se há promessas que a empresa não pode cumprir",
+            "Apenas se o tom está agradável",
+            "Se o destinatário está certo"
+          ],
+          "correta": 2,
+          "explicacao": "Revisar é conferir fatos, promessas, dados indevidos, tom e destinatário. Olhar só o tom deixa passar erros mais graves."
+        },
+        {
+          "pergunta": "Um funcionário percebe que colou uma lista de clientes numa IA. O que a empresa deve incentivar?",
+          "alternativas": [
+            "Que ele apague e não conte a ninguém",
+            "Que ele avise o responsável na hora para registrar e conter, sem medo de punição por avisar",
+            "Que espere para ver se algo acontece",
+            "Que ele troque de ferramenta"
+          ],
+          "correta": 1,
+          "explicacao": "Avisar rápido permite registrar, conter e avaliar a gravidade. Esconder o erro aumenta o dano."
+        },
+        {
+          "pergunta": "A empresa colou uma senha de acesso em uma ferramenta de IA por engano. Qual é a primeira medida?",
+          "alternativas": [
+            "Esperar para ver se alguém usa",
+            "Trocar a senha imediatamente e seguir o plano de resposta",
+            "Fazer uma nova política",
+            "Pedir que a IA esqueça"
+          ],
+          "correta": 1,
+          "explicacao": "Senha colada deve ser tratada como vazada e trocada na hora, além de registrar o ocorrido."
+        }
+      ]
+    }
+  ],
+  "quizFinal": [
+    {
+      "pergunta": "Qual afirmação descreve melhor o risco de digitar dados da empresa numa IA pública?",
+      "alternativas": [
+        "A IA conta o conteúdo a outros usuários",
+        "Não há risco se a resposta for boa",
+        "O dado sai do controle da empresa e passa a existir em servidor de terceiros, sob regras que a empresa não definiu",
+        "O risco só existe para empresas grandes"
+      ],
+      "correta": 2,
+      "explicacao": "O risco central é perder controle sobre a informação, independentemente de ela ser exposta depois."
+    },
+    {
+      "pergunta": "Ao avaliar uma ferramenta, qual pergunta é essencial?",
+      "alternativas": [
+        "As conversas treinam o modelo, por quanto tempo ficam guardadas e consigo apagá-las?",
+        "Qual a cor do aplicativo?",
+        "Quantos usuários ela tem?",
+        "Ela é a mais conhecida?"
+      ],
+      "correta": 0,
+      "explicacao": "Treinamento, retenção e exclusão estão entre as respostas centrais do checklist."
+    },
+    {
+      "pergunta": "Uma ferramenta tem política confusa e não informa como apagar dados. Qual nível combina?",
+      "alternativas": [
+        "Liberada",
+        "Liberada para dados de clientes",
+        "Liberada para a diretoria",
+        "Restrita, só para texto sem dado pessoal, ou proibida se não houver contato"
+      ],
+      "correta": 3,
+      "explicacao": "Sem respostas claras, a ferramenta não deve receber dado pessoal nem segredos."
+    },
+    {
+      "pergunta": "Qual dos itens pode ser enviado a uma IA pública sem problema?",
+      "alternativas": [
+        "Planilha de margem por produto",
+        "Uma pergunta geral sobre como organizar a agenda da equipe",
+        "Prontuário de paciente",
+        "Senha do sistema financeiro"
+      ],
+      "correta": 1,
+      "explicacao": "Pergunta genérica não contém dado pessoal, segredo ou credencial."
+    },
+    {
+      "pergunta": "O dono quer um texto de cobrança. Qual pedido é o mais seguro?",
+      "alternativas": [
+        "Colar nome, CPF e valor do cliente",
+        "Anexar o contrato",
+        "Pedir um modelo com marcadores e preencher fora da ferramenta",
+        "Enviar a lista de devedores"
+      ],
+      "correta": 2,
+      "explicacao": "Marcadores entregam o mesmo resultado sem expor dados."
+    },
+    {
+      "pergunta": "Para usar dado pessoal de cliente numa IA, o primeiro passo segundo a LGPD é:",
+      "alternativas": [
+        "Ver se a ferramenta é famosa",
+        "Pedir permissão ao fornecedor",
+        "Nada, pois o cliente já é da empresa",
+        "Definir a finalidade e a base legal do art. 7º, e avaliar se o dado é mesmo necessário"
+      ],
+      "correta": 3,
+      "explicacao": "Todo tratamento precisa de finalidade e base legal; o dado deve ser o mínimo necessário."
+    },
+    {
+      "pergunta": "Uma clínica quer usar IA para resumir queixas de pacientes. O que a LGPD sugere?",
+      "alternativas": [
+        "Que dado de saúde é sensível (art. 11), então só com avaliação cuidadosa, base legal adequada e orientação especializada",
+        "Que é livre, pois é da clínica",
+        "Que basta tirar o sobrenome",
+        "Que basta usar conta gratuita"
+      ],
+      "correta": 0,
+      "explicacao": "Dado de saúde tem regras específicas e mais rígidas."
+    },
+    {
+      "pergunta": "A empresa diz no aviso que não compartilha dados com terceiros, mas usa IA externa com dados de clientes. Qual é o problema?",
+      "alternativas": [
+        "Nenhum",
+        "Falta de transparência (art. 9º): o aviso precisa refletir o uso real",
+        "A IA é ilegal",
+        "O cliente deve ser avisado por telegrama"
+      ],
+      "correta": 1,
+      "explicacao": "O art. 9º pede informação clara e fiel sobre o tratamento."
+    },
+    {
+      "pergunta": "A ferramenta de IA armazena dados em outro país. O que fazer?",
+      "alternativas": [
+        "Ignorar, pois é a internet",
+        "Proibir toda tecnologia",
+        "Enviar só dados de pessoas fora do Brasil",
+        "Verificar na política onde os dados ficam e quais garantias existem (art. 33), e buscar orientação se for enviar dado pessoal"
+      ],
+      "correta": 3,
+      "explicacao": "A transferência internacional só é permitida nos casos do art. 33; a avaliação da ferramenta deve registrar isso."
+    },
+    {
+      "pergunta": "Qual cenário envolve mais diretamente o art. 20?",
+      "alternativas": [
+        "A IA sugere um título de post",
+        "A IA traduz um e-mail",
+        "Um sistema nega crédito sem intervenção humana e o cliente quer entender o critério",
+        "A IA organiza uma agenda"
+      ],
+      "correta": 2,
+      "explicacao": "O art. 20 trata de decisões unicamente automatizadas que afetam interesses do titular."
+    },
+    {
+      "pergunta": "A política de uso de IA deve, entre outras coisas:",
+      "alternativas": [
+        "Ser curta, listar ferramentas aprovadas, exigir conta corporativa, definir o que nunca entra e a revisão humana",
+        "Ter 30 páginas para ser completa",
+        "Proibir toda IA",
+        "Ser secreta"
+      ],
+      "correta": 0,
+      "explicacao": "Política curta e praticada funciona como medida administrativa de segurança."
+    },
+    {
+      "pergunta": "Alguém colou uma lista de clientes numa IA por engano. O que a empresa deve fazer?",
+      "alternativas": [
+        "Esconder o caso",
+        "Registrar, conter (apagar e pedir exclusão), avaliar gravidade, buscar orientação sobre comunicação (art. 48) e corrigir a causa",
+        "Demitir sem ouvir",
+        "Esperar"
+      ],
+      "correta": 1,
+      "explicacao": "Responder de forma organizada reduz o dano e prepara a empresa para decidir sobre eventual comunicação."
+    }
+  ]
+}

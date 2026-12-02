@@ -18,6 +18,35 @@ interface EnrolledCourse {
   totalLessons: number;
   completedLessons: number;
   progress: number;
+  pedidoId: number | null;
+}
+
+/** Garantia de 7 dias: reembolso pedido pelo próprio aluno, sem falar com ninguém. */
+function BotaoReembolso({ pedidoId }: { pedidoId: number }) {
+  const [estado, setEstado] = useState<"" | "confirmar" | "ok" | string>("");
+  if (estado === "ok") return <p className="text-xs text-gray">Reembolso solicitado. O valor volta pelo mesmo meio de pagamento.</p>;
+  if (estado === "confirmar")
+    return (
+      <button
+        type="button"
+        className="text-xs text-gray underline"
+        onClick={async () => {
+          const r = await fetch("/api/loja/reembolso", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pedidoId }) });
+          const j = await r.json().catch(() => ({}));
+          setEstado(r.ok ? "ok" : j.erro || "Não foi possível agora.");
+        }}
+      >
+        Confirmar reembolso (o acesso será encerrado)
+      </button>
+    );
+  return (
+    <span className="text-xs text-gray">
+      {estado && <span className="mr-2">{estado}</span>}
+      <button type="button" className="underline" onClick={() => setEstado("confirmar")}>
+        Garantia de 7 dias: pedir reembolso
+      </button>
+    </span>
+  );
 }
 
 export default function MeusCursosPage() {
@@ -131,9 +160,12 @@ export default function MeusCursosPage() {
                             ? "Revisar"
                             : course.completedLessons > 0
                               ? "Continuar"
-                              : "Comecar"}
+                              : "Começar"}
                         </Link>
                       </div>
+                      {course.pedidoId && Date.now() - new Date(course.enrolledAt).getTime() < 7 * 86400_000 && (
+                        <BotaoReembolso pedidoId={course.pedidoId} />
+                      )}
                     </div>
 
                     {/* Progress bar */}

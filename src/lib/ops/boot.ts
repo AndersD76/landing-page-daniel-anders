@@ -10,7 +10,8 @@
  */
 
 import { aplicarMigracoes } from "./migracoes";
-import { anotar, registrarExecucao, temBanco } from "./sql";
+import { anotar, consultar, executar, registrarExecucao, temBanco } from "./sql";
+import { carregarCursosNoBanco } from "@/lib/cursos";
 import {
   anunciarNovidades,
   sincronizarConteudo,
@@ -42,6 +43,7 @@ export async function sincronizarNaInicializacao() {
         anotar("deploy", `Deploy ${sha.slice(0, 7)}`, process.env.RAILWAY_GIT_COMMIT_MESSAGE?.slice(0, 500), `deploy:${sha}`)
       );
     }
+    await etapa("cursos", async () => `${await carregarCursosNoBanco(executar, consultar)} aulas`);
     await etapa("conteudo", () => sincronizarConteudo());
     await etapa("mapa-buscas", () => sincronizarMapaBuscas());
     await etapa("off-page", () => sincronizarOffPage());

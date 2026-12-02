@@ -8,6 +8,7 @@
 
 import { Resend } from "resend";
 import { escapeHtml, generateUnsubscribeToken } from "./security";
+import { avisoDonoAtivo } from "./email";
 
 const FROM = "Daniel Anders <contato@andersdev.com.br>";
 export const SITE = "https://www.andersdev.com.br";
@@ -72,8 +73,8 @@ export async function enviarResultadoIsca(p: {
     : "";
   const html = moldura(
     `<p>Olá, ${escapeHtml(p.nome.split(" ")[0])}!</p>${htmlRelatorio(p.relatorio)}${download}
-<p style="margin-top:24px">${escapeHtml(p.cta.texto)}: <a href="${p.cta.href}" style="color:#e63946">${p.cta.href.replace(SITE, "andersdev.com.br")}</a></p>
-<p>Se quiser conversar sobre o resultado, é só responder este e-mail.</p><p>— Daniel Anders</p>`,
+<p style="margin-top:24px"><a href="${p.cta.href}" style="display:inline-block;padding:12px 22px;background:#1a202c;color:#fff;font-weight:bold;text-decoration:none;border-radius:8px">${escapeHtml(p.cta.texto)}</a></p>
+<p>— Daniel Anders</p>`,
     `Você recebeu este e-mail porque pediu este resultado em andersdev.com.br. Ele não inscreve você em nenhuma lista.`
   );
   try {
@@ -114,6 +115,8 @@ export async function enviarEmailSequencia(p: { para: string; assunto: string; c
 }
 
 export async function enviarAlertaInterno(assunto: string, html: string): Promise<boolean> {
+  // Desligado por padrão: o alerta fica registrado no painel (anotacoes).
+  if (!avisoDonoAtivo()) return false;
   const r = resend();
   if (!r) return false;
   try {
@@ -121,6 +124,27 @@ export async function enviarAlertaInterno(assunto: string, html: string): Promis
     return true;
   } catch (e) {
     console.error("enviarAlertaInterno:", e);
+    return false;
+  }
+}
+
+/** E-mail transacional ao cliente (compra, acesso, lembrete de pagamento). Nunca pede resposta. */
+export async function enviarTransacional(p: { para: string; assunto: string; corpoHtml: string; botao?: { texto: string; href: string } }): Promise<boolean> {
+  const r = resend();
+  if (!r) return false;
+  const botao = p.botao
+    ? `<p style="margin:24px 0"><a href="${p.botao.href}" style="display:inline-block;padding:12px 22px;background:#e63946;color:#fff;font-weight:bold;text-decoration:none;border-radius:8px">${escapeHtml(p.botao.texto)}</a></p>`
+    : "";
+  try {
+    await r.emails.send({
+      from: FROM,
+      to: p.para,
+      subject: p.assunto,
+      html: moldura(`${p.corpoHtml}${botao}<p>— Daniel Anders, AndersDev</p>`, "Mensagem automática sobre a sua compra em andersdev.com.br. Dúvidas frequentes: www.andersdev.com.br/ajuda."),
+    });
+    return true;
+  } catch (e) {
+    console.error("enviarTransacional:", e instanceof Error ? e.message : e);
     return false;
   }
 }

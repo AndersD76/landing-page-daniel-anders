@@ -6,7 +6,8 @@ import { escapeHtml } from "./security";
 const BRAND_RED = "#e63946";
 const BRAND_NAVY = "#0a1929";
 const SITE_URL = "https://www.andersdev.com.br";
-const CAL_URL = "https://cal.com/daniel-anders-emx5kl";
+// Ação no próprio site (sem call e sem pedir resposta — decisão de 01/12/2026).
+const CAL_URL = "https://www.andersdev.com.br/contratar";
 
 function layout(content: string, unsubscribeUrl: string): string {
   return `<!DOCTYPE html>
@@ -75,7 +76,7 @@ function nurtureEmail1(name: string, unsubscribeUrl: string): string {
     </ol>
     <p>Se tiver dúvidas, é só responder este email. Eu leio todas as respostas pessoalmente.</p>
     <p style="margin-top:24px;">
-      ${ctaButton("Agendar call gratuita de 15 min", CAL_URL)}
+      ${ctaButton("Ver pacotes com preço fechado", CAL_URL)}
     </p>
     <p style="color:#666;font-size:14px;">Até o próximo email,<br><strong>Daniel Anders</strong></p>`,
     unsubscribeUrl,
@@ -105,7 +106,7 @@ function nurtureEmail2(name: string, unsubscribeUrl: string): string {
 
     <p>O template que você baixou já te guia para evitar esses erros. Já começou a preencher?</p>
     <p style="margin-top:24px;">
-      ${ctaButton("Precisa de ajuda? Fale comigo", CAL_URL)}
+      ${ctaButton("Ver escopo e preço dos pacotes", CAL_URL)}
     </p>
     <p style="color:#666;font-size:14px;">Abraço,<br><strong>Daniel Anders</strong></p>`,
     unsubscribeUrl,
@@ -194,7 +195,7 @@ function nurtureEmail4(name: string, unsubscribeUrl: string): string {
     <p><strong>Faltou algum?</strong> Use o template para preencher as lacunas antes de contratar.</p>
 
     <p style="margin-top:24px;">
-      ${ctaButton("Revisar minha spec com um especialista", CAL_URL)}
+      ${ctaButton("Calcular o preço do meu app", "https://www.andersdev.com.br/calculadora-app")}
     </p>
     <p style="color:#666;font-size:14px;">Daniel Anders</p>`,
     unsubscribeUrl,
@@ -227,7 +228,7 @@ function nurtureEmail5(name: string, unsubscribeUrl: string): string {
     <p>O primeiro passo é uma <strong>conversa gratuita de 15 minutos</strong>. Sem compromisso, sem pitch de vendas. Só entender seu projeto e ver se faz sentido trabalharmos juntos.</p>
 
     <p style="text-align:center;margin-top:24px;">
-      ${ctaButton("AGENDAR CONVERSA GRATUITA", CAL_URL)}
+      ${ctaButton("CONTRATAR COM PREÇO FECHADO", CAL_URL)}
     </p>
 
     <p style="color:#666;font-size:14px;margin-top:24px;">

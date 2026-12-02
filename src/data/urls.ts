@@ -16,6 +16,8 @@ import type { UrlSitemap } from "@/lib/sitemap";
 import { paginasNoArDoTipo, type TipoConteudo } from "@/lib/conteudo";
 import { CLUSTERS } from "@/lib/seo/taxonomia";
 import { ISCAS } from "./iscas";
+import { listarCursos } from "@/lib/cursos";
+import { pacotes } from "@/lib/loja/catalogo";
 
 export { BASE_URL };
 
@@ -147,6 +149,21 @@ export function urlsFerramentasEHubs(): UrlSitemap[] {
   }));
 }
 
+/** Loja: cursos (página de venda e aula grátis), pacotes de projeto e ajuda. */
+export function urlsLoja(): UrlSitemap[] {
+  const rev = "2026-12-01";
+  return [
+    { loc: `${BASE_URL}/cursos`, lastmod: rev, priority: 0.9 },
+    ...listarCursos().flatMap((c) => [
+      { loc: `${BASE_URL}/cursos/${c.slug}`, lastmod: rev, priority: 0.9 },
+      { loc: `${BASE_URL}/cursos/${c.slug}/aula-gratis`, lastmod: rev, priority: 0.6 },
+    ]),
+    { loc: `${BASE_URL}/contratar`, lastmod: rev, priority: 0.9 },
+    ...pacotes().map((p) => ({ loc: `${BASE_URL}/contratar/${p.slug}`, lastmod: rev, priority: 0.8 })),
+    { loc: `${BASE_URL}/ajuda`, lastmod: rev, priority: 0.4 },
+  ];
+}
+
 export const TIPOS_SITEMAP: Array<{ arquivo: string; tipo: TipoConteudo }> = [
   { arquivo: "sitemap-guias.xml", tipo: "pilar" },
   { arquivo: "sitemap-perguntas.xml", tipo: "satelite" },
@@ -158,6 +175,7 @@ export const TIPOS_SITEMAP: Array<{ arquivo: string; tipo: TipoConteudo }> = [
 
 export function todasUrlsIndexaveis(): string[] {
   return [
+    ...urlsLoja(),
     ...urlsFerramentasEHubs(),
     ...TIPOS_SITEMAP.flatMap((t) => urlsConteudo(t.tipo)),
     ...urlsFixas(),

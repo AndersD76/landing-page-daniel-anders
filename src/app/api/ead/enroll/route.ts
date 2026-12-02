@@ -29,7 +29,7 @@ export async function POST(req: NextRequest) {
     }
 
     const [course] = await db
-      .select({ id: eadCourses.id, ativo: eadCourses.ativo })
+      .select({ id: eadCourses.id, ativo: eadCourses.ativo, preco: eadCourses.preco, slug: eadCourses.slug })
       .from(eadCourses)
       .where(eq(eadCourses.id, courseId))
       .limit(1);
@@ -38,6 +38,14 @@ export async function POST(req: NextRequest) {
       return NextResponse.json(
         { error: "Curso não encontrado." },
         { status: 404 },
+      );
+    }
+
+    // Curso pago só libera pela loja, depois do pagamento confirmado no Asaas.
+    if (Number(course.preco ?? 0) > 0) {
+      return NextResponse.json(
+        { error: "Este curso é pago. Conclua a compra para liberar o acesso.", comprar: `/comprar/curso/${course.slug}` },
+        { status: 402 },
       );
     }
 

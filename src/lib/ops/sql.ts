@@ -27,7 +27,7 @@ function cliente(): NeonQueryFunction<false, false> {
 
 export type Linha = Record<string, unknown>;
 
-export async function consultar<T extends Linha = Linha>(texto: string, params: unknown[] = []): Promise<T[]> {
+export async function consultar<T = Linha>(texto: string, params: unknown[] = []): Promise<T[]> {
   const r = await cliente().query(texto, params);
   return r as unknown as T[];
 }

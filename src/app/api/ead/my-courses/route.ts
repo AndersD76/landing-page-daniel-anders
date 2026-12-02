@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { matriculaValida } from "@/lib/ead/acesso";
 import { db } from "@/lib/db";
 import {
   eadCourses,
@@ -24,6 +25,7 @@ export async function GET(req: NextRequest) {
       .select({
         enrollmentId: eadEnrollments.id,
         enrolledAt: eadEnrollments.createdAt,
+        pedidoId: eadEnrollments.pedidoId,
         courseId: eadCourses.id,
         slug: eadCourses.slug,
         titulo: eadCourses.titulo,
@@ -50,7 +52,7 @@ export async function GET(req: NextRequest) {
       })
       .from(eadEnrollments)
       .innerJoin(eadCourses, eq(eadEnrollments.courseId, eadCourses.id))
-      .where(eq(eadEnrollments.userId, payload.userId))
+      .where(and(eq(eadEnrollments.userId, payload.userId), matriculaValida()))
       .orderBy(eadEnrollments.createdAt);
 
     const courses = enrollments.map((e) => {

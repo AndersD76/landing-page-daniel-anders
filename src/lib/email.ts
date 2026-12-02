@@ -4,6 +4,15 @@ import { escapeHtml } from "./security";
 const FROM_EMAIL = "Daniel Anders <contato@andersdev.com.br>";
 const NOTIFY_EMAIL = "danielanders76@gmail.com";
 
+/**
+ * Aviso ao dono (lead, venda, alerta, resumo) fica DESLIGADO por decisão de
+ * 01/12/2026: o que depende dele aparece no painel /admin/crescimento, que o
+ * Prospecta mostra na aba Crescimento. Religar só com AVISOS_DONO_EMAIL=true.
+ */
+export function avisoDonoAtivo(): boolean {
+  return process.env.AVISOS_DONO_EMAIL === "true";
+}
+
 function getResend() {
   return new Resend(process.env.RESEND_API_KEY);
 }
@@ -39,6 +48,7 @@ function assuntoLead(lead: LeadNotificationData): string {
 }
 
 export async function sendLeadNotification(lead: LeadNotificationData) {
+  if (!avisoDonoAtivo()) return;
   try {
     await getResend().emails.send({
       from: FROM_EMAIL,
@@ -96,6 +106,7 @@ export async function sendLeadMagnetEmail(to: string, name: string) {
 }
 
 export async function sendWebhookNotification(lead: LeadNotificationData) {
+  if (!avisoDonoAtivo()) return;
   const slackUrl = process.env.SLACK_WEBHOOK_URL;
   if (slackUrl) {
     try {

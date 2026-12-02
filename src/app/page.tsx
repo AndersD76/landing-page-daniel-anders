@@ -70,11 +70,6 @@ export default function HomePage() {
       {/* SOCIAL PROOF BAR */}
       <div className="border-y border-white/[0.04] bg-white/[0.02]">
         <div className="container-main flex items-center justify-center gap-6 md:gap-10 py-4 flex-wrap text-sm text-gray-500">
-          <span className="flex items-center gap-1.5">
-            <span className="text-yellow-400">★★★★★</span>
-            <span className="font-bold text-foreground">{t("proof_rating")}</span>
-          </span>
-          <span className="hidden sm:inline text-white/10">|</span>
           <span>{t("proof_projects")}</span>
           <span className="hidden sm:inline text-white/10">|</span>
           <span>{t("proof_years")}</span>
@@ -82,6 +77,22 @@ export default function HomePage() {
           <span>{t("proof_location")}</span>
         </div>
       </div>
+
+      {/* LOJA: comprar sem precisar falar com ninguém */}
+      <section className="py-10 md:py-14 border-b border-white/[0.04]">
+        <div className="container-main grid md:grid-cols-2 gap-5">
+          <Link href="/contratar" className="glass-card no-underline block hover:border-brand/40" data-track="cta_produto_clicado">
+            <span className="text-[11px] font-bold tracking-[3px] text-brand uppercase">Preço fechado</span>
+            <span className="block font-heading text-xl md:text-2xl font-bold text-foreground mt-2 mb-1">Contrate seu site, loja, app ou sistema</span>
+            <span className="block text-sm text-gray">Escopo, prazo e preço na página. Pix ou até 12x no cartão. →</span>
+          </Link>
+          <Link href="/cursos" className="glass-card no-underline block hover:border-brand/40" data-track="cta_produto_clicado">
+            <span className="text-[11px] font-bold tracking-[3px] text-brand uppercase">Novo</span>
+            <span className="block font-heading text-xl md:text-2xl font-bold text-foreground mt-2 mb-1">Cursos de IA para usar na empresa</span>
+            <span className="block text-sm text-gray">1ª aula grátis, garantia de 7 dias e certificado. →</span>
+          </Link>
+        </div>
+      </section>
 
 
       {/* 3 CAMINHOS */}

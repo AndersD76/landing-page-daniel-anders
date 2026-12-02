@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { matriculaValida } from "@/lib/ead/acesso";
 import { randomUUID } from "crypto";
 import { db } from "@/lib/db";
 import {
@@ -48,6 +49,7 @@ export async function GET(
         and(
           eq(eadEnrollments.userId, payload.userId),
           eq(eadEnrollments.courseId, course.id),
+          matriculaValida(),
         ),
       )
       .limit(1);
@@ -126,6 +128,7 @@ export async function POST(
         and(
           eq(eadEnrollments.userId, payload.userId),
           eq(eadEnrollments.courseId, course.id),
+          matriculaValida(),
         ),
       )
       .limit(1);

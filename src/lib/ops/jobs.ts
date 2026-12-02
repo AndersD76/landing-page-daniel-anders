@@ -469,8 +469,10 @@ export async function resumoSemanal(): Promise<string> {
 <h3>Filas</h3>${lista(fila.map((f) => `${f.status}: ${f.n}`))}
 <h3>5 próximas ações</h3>${lista(acoes.map((a) => `${a.consulta} — ${a.motivo}`))}
 <p><a href="${SITE}/admin/crescimento">Abrir o painel</a></p>`;
+  // Resumo fica no painel (linha do tempo); e-mail só se o dono religar os avisos.
+  await anotar("resumo", `Resumo semanal — ${dia(0).split("-").reverse().join("/")}`, html.replace(/<[^>]+>/g, " ").replace(/s+/g, " ").slice(0, 3000), `resumo:${dia(0)}`);
   await enviarAlertaInterno(`Resumo semanal — ${dia(0).split("-").reverse().join("/")}`, html);
-  return "enviado";
+  return "gravado no painel";
 }
 
 export async function jobSemanal(): Promise<Resultado> {

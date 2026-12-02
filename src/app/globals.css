@@ -280,3 +280,20 @@
 body:has([data-barra-isca]) .mobile-cta-global {
   display: none;
 }
+
+/* Conteúdo das aulas (HTML dos cursos) */
+.aula-conteudo { color: #cbd5e1; line-height: 1.75; font-size: 1.0625rem; }
+.aula-conteudo h2 { font-family: var(--font-space-grotesk), sans-serif; font-size: 1.5rem; font-weight: 700; color: #f8fafc; margin: 2rem 0 0.75rem; }
+.aula-conteudo h3 { font-size: 1.15rem; font-weight: 700; color: #f1f5f9; margin: 1.5rem 0 0.5rem; }
+.aula-conteudo p { margin: 0 0 1rem; }
+.aula-conteudo ul, .aula-conteudo ol { padding-left: 1.4rem; margin: 0 0 1rem; }
+.aula-conteudo ul { list-style: disc; }
+.aula-conteudo ol { list-style: decimal; }
+.aula-conteudo li { margin-bottom: 0.35rem; }
+.aula-conteudo pre { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; padding: 1rem; white-space: pre-wrap; font-size: 0.9rem; margin: 0 0 1rem; }
+.aula-conteudo table { width: 100%; border-collapse: collapse; margin: 0 0 1rem; font-size: 0.95rem; }
+.aula-conteudo th, .aula-conteudo td { border-bottom: 1px solid rgba(255,255,255,0.1); padding: 0.5rem; text-align: left; vertical-align: top; }
+.aula-conteudo .callout, .aula-conteudo .exemplo, .aula-conteudo .exercicio { border-radius: 12px; padding: 1rem 1.25rem; margin: 1.25rem 0; border: 1px solid rgba(255,255,255,0.12); }
+.aula-conteudo .callout { background: rgba(230,57,70,0.08); border-color: rgba(230,57,70,0.35); }
+.aula-conteudo .exemplo { background: rgba(56,189,248,0.06); }
+.aula-conteudo .exercicio { background: rgba(34,197,94,0.07); border-color: rgba(34,197,94,0.35); }

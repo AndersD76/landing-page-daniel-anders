@@ -108,6 +108,11 @@ export const eadEnrollments = pgTable(
       .notNull(),
     orderId: integer("order_id").references(() => eadOrders.id),
     createdAt: timestamp("created_at").defaultNow().notNull(),
+    /** reembolso (garantia de 7 dias) ou estorno retira o acesso */
+    revogadaEm: timestamp("revogada_em"),
+    pedidoId: integer("pedido_id"),
+    /** acesso por 12 meses a partir da compra */
+    expiraEm: timestamp("expira_em"),
   },
   (t) => [unique().on(t.userId, t.courseId)],
 );

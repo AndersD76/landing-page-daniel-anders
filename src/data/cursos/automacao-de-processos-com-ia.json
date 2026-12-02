@@ -1,0 +1,636 @@
+{
+  "slug": "automacao-de-processos-com-ia",
+  "titulo": "Automação de processos com IA, sem programar",
+  "subtitulo": "Faça as tarefas repetitivas de planilha, e-mail e retrabalho rodarem sozinhas, com segurança e revisão humana.",
+  "descricao": "Você aprende a mapear seus processos, escolher o que vale automatizar e montar fluxos reais com ferramentas no-code como n8n, Make e Zapier. Depois coloca IA nos fluxos para classificar, extrair e resumir, e aprende a rodar tudo com logs, dono definido e cuidado com a LGPD. A primeira aula é grátis.",
+  "cargaHoraria": "10h",
+  "nivel": "iniciante",
+  "preco": 297,
+  "publico": "Donos, gestores e profissionais de pequenas e médias empresas que vivem em planilha, e-mail e retrabalho.",
+  "prerequisito": "Nenhum. Basta saber usar e-mail e planilha no dia a dia.",
+  "objetivo": "Sair com um primeiro fluxo automatizado funcionando, com IA onde ela ajuda e com controle sobre erros, acessos e dados de clientes.",
+  "paraQuem": [
+    "Dono de loja, oficina ou distribuidora que lança pedidos à mão numa planilha",
+    "Gestor de clínica ou consultório que quer lembretes e confirmações sem depender da memória da recepção",
+    "Profissional de escritório de contabilidade ou administrativo que copia dados de e-mails e documentos todo dia",
+    "Líder de equipe que perde horas em relatórios e tarefas repetitivas toda semana",
+    "Profissional autônomo que quer organizar o atendimento sem contratar mais gente",
+    "Responsável por TI em empresa pequena que precisa orientar a equipe sobre automação segura"
+  ],
+  "naoEParaQuem": [
+    "Quem quer aprender a programar integrações com código: o curso é de ferramentas visuais, sem programação",
+    "Quem espera um fluxo pronto para copiar e colar: o curso ensina o método, e cada empresa tem seu processo",
+    "Quem pretende automatizar decisões de alto risco, como crédito, saúde ou contratação, sem revisão humana"
+  ],
+  "resultados": [
+    "Ao final, você consegue mapear um processo e calcular quantas horas por mês ele consome",
+    "Ao final, você consegue pontuar suas tarefas e decidir qual vale automatizar primeiro, e qual não deve ser automatizada",
+    "Ao final, você consegue montar e testar fluxos de formulário para planilha, e-mail para registro e lembrete automático",
+    "Ao final, você consegue escrever o prompt de um passo de IA que classifica, extrai ou resume com formato previsível",
+    "Ao final, você consegue validar a saída da IA e definir quando uma pessoa precisa aprovar antes do envio",
+    "Ao final, você consegue configurar avisos de erro, documentar o fluxo e definir dono e substituto",
+    "Ao final, você consegue avaliar os riscos de LGPD de um fluxo e saber quando chamar um desenvolvedor"
+  ],
+  "ferramentas": [
+    "Uma plataforma de automação no-code (n8n, Make ou Zapier; há opções com plano gratuito)",
+    "Uma ferramenta de IA conversacional (ChatGPT, Claude, Gemini ou Copilot) para testar prompts",
+    "Planilha (Excel ou Google Planilhas) e e-mail que você já usa",
+    "Um formulário online (Google Forms ou similar)"
+  ],
+  "faq": [
+    {
+      "pergunta": "Preciso saber programar?",
+      "resposta": "Não. O curso usa ferramentas visuais, em que você arrasta etapas e preenche campos. O que você precisa é de raciocínio lógico básico, que o curso treina com a lógica de gatilho, ação e condição. Se um dia o seu caso exigir código, você vai saber reconhecer e conversar com um desenvolvedor de forma preparada."
+    },
+    {
+      "pergunta": "Funciona no celular?",
+      "resposta": "Você consegue assistir às aulas, fazer os quizzes e baixar os materiais pelo celular. Para montar os fluxos, porém, recomendamos computador, porque as plataformas de automação são mais confortáveis em tela grande. Muitos alunos leem a aula no celular e praticam depois no computador."
+    },
+    {
+      "pergunta": "Quanto tempo tenho de acesso?",
+      "resposta": "O acesso ao curso é de 12 meses a partir da matrícula. Nesse período você pode rever as aulas quantas vezes quiser, refazer os quizzes e baixar de novo os materiais de apoio. Você estuda no seu ritmo, sem horário fixo, e pode pausar e voltar quando quiser."
+    },
+    {
+      "pergunta": "Tem certificado?",
+      "resposta": "Sim. Ao passar na prova final, com pelo menos 70% de acerto, você recebe um certificado digital com código de verificação, que qualquer pessoa pode conferir. Ele atesta a conclusão do curso e não substitui diploma. A prova pode ser refeita se você não atingir a nota na primeira tentativa."
+    },
+    {
+      "pergunta": "E se eu não gostar do curso?",
+      "resposta": "A primeira aula é gratuita, para você experimentar o formato antes de pagar. Depois de matriculado, há garantia de 7 dias: se o curso não for para você, peça o reembolso na área Meus cursos, sem burocracia e sem precisar justificar. Assim você decide com segurança."
+    },
+    {
+      "pergunta": "As ferramentas de automação são pagas?",
+      "resposta": "Há opções com plano gratuito, suficientes para os primeiros fluxos do curso. Como planos e limites mudam com frequência, não citamos valores: confira as condições atuais no site de cada ferramenta. Você escolhe a plataforma que fizer sentido para o seu caso, e o método ensinado vale para qualquer uma."
+    }
+  ],
+  "modulos": [
+    {
+      "titulo": "Onde automatizar",
+      "descricao": "Antes de qualquer ferramenta, você aprende a enxergar seus processos, medir quanto tempo eles consomem e escolher o primeiro que vale a pena automatizar.",
+      "aulas": [
+        {
+          "slug": "mapeie-um-processo-em-30-minutos",
+          "titulo": "Mapeie um processo em 30 minutos e descubra o que ele custa",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: ninguém sabe quanto tempo perde</h2>\n<p>Quase toda empresa pequena tem uma tarefa que ninguém questiona porque sempre foi assim. Alguém copia pedidos do e-mail para a planilha. Alguém reenvia o mesmo lembrete de pagamento toda segunda. Cada repetição leva poucos minutos, por isso parece barata. Somada ao longo do mês, não é.</p>\n<p>Automatizar sem medir é a receita para gastar semanas montando um fluxo que economiza dez minutos. Nesta aula, que é gratuita, você vai fazer duas coisas: mapear um processo real em 30 minutos e calcular, com uma conta simples, quanto tempo ele consome por mês.</p>\n<h2>O que é um processo, na prática</h2>\n<p>Processo é uma sequência de passos que se repete e tem um começo claro (o que dispara) e um fim claro (o que fica pronto). \"Atender cliente\" é vago demais. \"Receber pedido por e-mail e lançar na planilha de pedidos\" é um processo.</p>\n<h2>O método dos cinco campos</h2>\n<p>Para cada passo, anote cinco informações. Faça isso olhando o trabalho real, não de memória.</p>\n<ol>\n<li><strong>Gatilho:</strong> o que faz o processo começar (chegou um e-mail, o cliente preencheu um formulário, virou segunda-feira).</li>\n<li><strong>Passo:</strong> o que a pessoa faz, em verbo no infinitivo (copiar, conferir, enviar).</li>\n<li><strong>Onde:</strong> em qual programa ou arquivo (e-mail, planilha, sistema de gestão, WhatsApp).</li>\n<li><strong>Tempo:</strong> quantos minutos leva uma vez.</li>\n<li><strong>Decisão:</strong> o passo exige julgamento humano ou é sempre igual?</li>\n</ol>\n<h2>Exemplo completo (hipotético)</h2>\n<div class=\"exemplo\">\n<p>Uma distribuidora fictícia recebe pedidos de lojistas por e-mail. A atendente lança cada pedido numa planilha e responde confirmando. O mapa ficaria assim:</p>\n<table>\n<thead><tr><th>Passo</th><th>Onde</th><th>Minutos</th><th>Decisão?</th></tr></thead>\n<tbody>\n<tr><td>Abrir o e-mail e ler o pedido</td><td>E-mail</td><td>2</td><td>Sim, precisa entender o texto</td></tr>\n<tr><td>Copiar cliente, itens e quantidades</td><td>Planilha</td><td>4</td><td>Não</td></tr>\n<tr><td>Conferir se o cliente está cadastrado</td><td>Planilha</td><td>1</td><td>Não</td></tr>\n<tr><td>Responder confirmando o recebimento</td><td>E-mail</td><td>2</td><td>Não</td></tr>\n</tbody>\n</table>\n<p>Total por pedido: 9 minutos.</p>\n</div>\n<h2>A conta do custo mensal</h2>\n<p>A fórmula cabe numa linha:</p>\n<pre>minutos por vez x vezes por mês = minutos por mês\nminutos por mês / 60 = horas por mês</pre>\n<p>No exemplo, imagine 40 pedidos por mês. São 9 x 40 = 360 minutos, ou 6 horas por mês. Em um ano, 72 horas, quase nove dias de trabalho de oito horas. Os números são inventados para ilustrar: os seus virão da sua rotina.</p>\n<p>Agora separe os passos. Dos nove minutos, sete são cópia e confirmação, sem decisão. Esses são candidatos fortes à automação. Os dois minutos de leitura exigem entender texto livre, algo que a IA pode ajudar a fazer, como você verá no módulo 4.</p>\n<div class=\"callout\"><p><strong>Atenção ao otimismo:</strong> o tempo que você economiza nunca é 100% do total. Sempre sobra revisão e exceção. Use a conta como ordem de grandeza, não como promessa.</p></div>\n<h2>O que vem depois desta aula</h2>\n<p>Este curso leva você do mapa até um fluxo rodando sozinho. No módulo 2 você aprende a lógica de gatilho, ação e dados. No 3 monta seus primeiros fluxos. No 4 coloca IA para classificar, extrair e resumir. No 5 aprende a rodar tudo com segurança e dentro da LGPD.</p>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Escolha um processo que você ou sua equipe repete pelo menos uma vez por semana.</li>\n<li>Abra a planilha de mapeamento (material desta aula) e preencha os cinco campos para cada passo. Cronometre uma execução real.</li>\n<li>Calcule as horas por mês e por ano.</li>\n<li>Marque com um X os passos sem decisão humana. Guarde essa planilha: ela será a base das próximas aulas.</li>\n</ol></div>",
+          "material": {
+            "titulo": "Planilha de mapeamento de processo",
+            "conteudo": "PLANILHA DE MAPEAMENTO DE PROCESSO\nCopie as colunas abaixo para uma planilha (Excel, Google Planilhas ou similar).\n\nNome do processo: ______________________\nResponsável hoje: ______________________\nQuantas vezes por mês acontece: ______\n\nCOLUNAS (uma linha por passo)\nA) Nº do passo\nB) Gatilho (o que dispara este passo)\nC) Passo (verbo no infinitivo: copiar, conferir, enviar...)\nD) Onde (e-mail, planilha, sistema, WhatsApp...)\nE) Minutos por execução (cronometre uma vez de verdade)\nF) Exige decisão humana? (Sim / Não)\nG) Dado que entra\nH) Dado que sai\nI) O que costuma dar errado\n\nLINHAS DE EXEMPLO (hipotéticas, apague e use as suas)\n1 | Chegou e-mail de pedido | Ler o pedido | E-mail | 2 | Sim | texto do e-mail | itens e quantidades | pedido incompleto\n2 | Pedido lido | Copiar cliente, itens e quantidades | Planilha | 4 | Não | itens e quantidades | linha na planilha | erro de digitação\n3 | Linha criada | Conferir cadastro do cliente | Planilha | 1 | Não | nome do cliente | ok ou pendente | cliente com nome diferente\n4 | Cadastro conferido | Responder confirmando | E-mail | 2 | Não | dados do pedido | e-mail enviado | esquecer de responder\n\nCÁLCULO (no pé da planilha)\nTotal de minutos por execução = soma da coluna E\nMinutos por mês = total por execução x vezes por mês\nHoras por mês = minutos por mês / 60\nHoras por ano = horas por mês x 12\nMinutos em passos SEM decisão = soma da coluna E onde F = Não\nPercentual automatizável (estimativa) = minutos sem decisão / total\n\nLembrete: é estimativa. Sempre sobra revisão e exceção."
+          }
+        },
+        {
+          "slug": "quatro-criterios-para-escolher-o-que-automatizar",
+          "titulo": "Os quatro critérios para escolher o que automatizar",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: tudo parece candidato</h2>\n<p>Depois de mapear um processo, é comum querer automatizar tudo ao mesmo tempo. O resultado costuma ser um monte de fluxos pela metade. A saída é ter um filtro objetivo, que diga qual processo entra primeiro e qual fica para depois ou nunca.</p>\n<h2>Os quatro critérios</h2>\n<p>Dê uma nota de 1 a 3 para cada critério, onde 3 é \"favorece automatizar\".</p>\n<h3>1. Frequência</h3>\n<p>Quantas vezes por mês acontece? Uma tarefa que ocorre toda semana paga o esforço de montagem muito mais rápido do que uma que ocorre duas vezes por ano. Nota 3: diária ou semanal. Nota 1: poucas vezes por ano.</p>\n<h3>2. Regra clara</h3>\n<p>Dá para escrever o passo como \"se isso, então aquilo\"? Se um colega novo conseguiria executar seguindo uma folha de instruções, a regra é clara. Nota 3: sempre igual. Nota 1: depende de julgamento, humor, contexto.</p>\n<h3>3. Dados digitais e acessíveis</h3>\n<p>As informações já estão em formato que um programa consegue ler (planilha, formulário, e-mail, sistema com integração)? Papel, foto de caderno e conversa de balcão são difíceis de automatizar. Nota 3: tudo em meio digital estruturado. Nota 1: papel ou voz.</p>\n<h3>4. Custo do erro</h3>\n<p>Se o fluxo errar, qual o estrago? Uma confirmação de recebimento duplicada é incômoda. Uma cobrança enviada ao cliente errado é um problema sério. Aqui a lógica é invertida: nota 3 para erro barato e fácil de desfazer, nota 1 para erro caro ou irreversível.</p>\n<h2>Como usar as notas</h2>\n<p>Some os quatro critérios. De 10 a 12 pontos, é candidato forte. De 7 a 9, vale com cuidado e revisão humana. Abaixo de 7, deixe como está por enquanto.</p>\n<div class=\"exemplo\">\n<p>Duas tarefas hipotéticas de um escritório de contabilidade:</p>\n<table>\n<thead><tr><th>Tarefa</th><th>Frequência</th><th>Regra clara</th><th>Dados digitais</th><th>Custo do erro</th><th>Total</th></tr></thead>\n<tbody>\n<tr><td>Lembrar clientes do envio mensal de documentos</td><td>3</td><td>3</td><td>3</td><td>3</td><td>12</td></tr>\n<tr><td>Decidir o enquadramento de um cliente novo</td><td>1</td><td>1</td><td>2</td><td>1</td><td>5</td></tr>\n</tbody>\n</table>\n<p>A primeira é a candidata óbvia. A segunda é trabalho de especialista: a automação, no máximo, prepara informação para a pessoa decidir.</p>\n</div>\n<h2>Um quinto fator: o ganho para quem faz</h2>\n<p>Nem sempre o melhor critério é horas economizadas. Às vezes a tarefa leva pouco tempo, mas é a que mais irrita a equipe ou a que mais é esquecida. Esquecimento também tem custo: uma cobrança que não saiu, um retorno que não foi dado. Considere isso como desempate.</p>\n<div class=\"callout\"><p><strong>Regra de bolso:</strong> comece por tarefas de erro barato. Seu primeiro fluxo é também seu treino. Aprenda em algo que não derrube a empresa se falhar.</p></div>\n<h2>Como lidar com empate</h2>\n<p>Quando duas tarefas ficam com a mesma pontuação, pergunte qual delas tem um responsável claro e dados mais organizados. Uma tarefa com dono definido é mais fácil de testar e de manter. Pergunte também qual tem resultado mais visível: ver o fluxo funcionando logo no começo dá confiança à equipe para os próximos passos.</p>\n<h2>Armadilha comum: automatizar um processo ruim</h2>\n<p>Se o processo atual é confuso, cheio de exceções e retrabalho, automatizá-lo só faz o caos andar mais rápido. Às vezes o ganho maior está em simplificar antes: eliminar um passo desnecessário, padronizar um formulário, definir um nome fixo para os arquivos. Faça essa pergunta sempre: \"esse passo precisa existir?\".</p>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Liste de cinco a oito tarefas repetitivas da sua rotina ou da sua equipe.</li>\n<li>Dê notas de 1 a 3 para cada um dos quatro critérios e some.</li>\n<li>Para as duas mais bem colocadas, responda: esse passo precisa existir ou dá para simplificar antes?</li>\n<li>Anote o nome da vencedora. Ela será seu primeiro fluxo no módulo 3.</li>\n</ol></div>",
+          "material": {
+            "titulo": "Planilha de pontuação dos quatro critérios",
+            "conteudo": "PONTUAÇÃO DAS CANDIDATAS A AUTOMAÇÃO\n\nNota de 1 a 3 em cada critério (3 = favorece automatizar).\n\nFrequência: 3 = diária ou semanal | 2 = mensal | 1 = poucas vezes por ano\nRegra clara: 3 = sempre igual, dá para escrever \"se isso, então aquilo\" | 2 = poucas exceções | 1 = depende de julgamento\nDados digitais: 3 = tudo em formulário, planilha ou e-mail | 2 = parte em papel ou conversa | 1 = papel ou voz\nCusto do erro: 3 = erro barato e fácil de desfazer | 2 = erro incômodo | 1 = erro caro ou irreversível\n\nTABELA (uma linha por tarefa)\nTarefa | Frequência | Regra clara | Dados digitais | Custo do erro | Total\n\nLEITURA DO TOTAL\n10 a 12: candidata forte\n7 a 9: vale com cuidado e revisão humana antes de enviar algo a cliente\nabaixo de 7: deixe como está por enquanto\n\nPERGUNTAS DE DESEMPATE\n- Qual tarefa a equipe mais detesta fazer?\n- Qual tarefa é mais esquecida?\n- Esse passo precisa existir ou dá para simplificar antes de automatizar?"
+          }
+        },
+        {
+          "slug": "desenhe-o-fluxo-no-papel-primeiro",
+          "titulo": "Desenhe o fluxo no papel antes de abrir a ferramenta",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: abrir a ferramenta cedo demais</h2>\n<p>O erro mais comum de quem começa é abrir o n8n, o Make ou o Zapier e sair arrastando blocos. Meia hora depois está perdido, porque não decidiu quais dados entram, o que acontece quando algo falta e quem recebe o resultado. A ferramenta executa a sua ideia, mas não a substitui.</p>\n<p>A regra desta aula: se você não consegue explicar o fluxo em uma folha de papel, ainda não está pronto para montá-lo.</p>\n<h2>O desenho em quatro linhas</h2>\n<p>Escreva, nesta ordem:</p>\n<ol>\n<li><strong>Quando:</strong> o gatilho (chegou e-mail com tal assunto, nova linha na planilha, todo dia às 8h).</li>\n<li><strong>Entra:</strong> quais dados chegam e de onde.</li>\n<li><strong>Faz:</strong> os passos, na ordem, cada um com um verbo.</li>\n<li><strong>Sai:</strong> qual resultado fica pronto e onde (linha registrada, e-mail enviado, aviso para uma pessoa).</li>\n</ol>\n<h2>Os dois ramos que ninguém desenha</h2>\n<p>Todo fluxo tem um caminho feliz, em que tudo dá certo. Mas a vida real traz dois ramos que você precisa prever desde o papel:</p>\n<ul>\n<li><strong>Dado faltando ou estranho:</strong> e se o pedido vier sem quantidade? E se o e-mail vier em branco?</li>\n<li><strong>Falha técnica:</strong> e se a planilha estiver fora do ar? E se o serviço de e-mail recusar o envio?</li>\n</ul>\n<p>Para cada ramo, decida: o fluxo para e avisa alguém, tenta de novo, ou segue com um valor padrão? Essa decisão simples evita a maior parte das dores de cabeça depois.</p>\n<div class=\"exemplo\">\n<p>Fluxo hipotético de uma clínica de fisioterapia: \"enviar lembrete de consulta\".</p>\n<table>\n<thead><tr><th>Item</th><th>Definição</th></tr></thead>\n<tbody>\n<tr><td>Quando</td><td>Todo dia às 17h</td></tr>\n<tr><td>Entra</td><td>Planilha de agenda, com nome, telefone, e-mail, data e horário</td></tr>\n<tr><td>Faz</td><td>1) Filtrar consultas de amanhã. 2) Para cada uma, montar a mensagem. 3) Enviar o lembrete. 4) Marcar \"lembrete enviado\" na planilha.</td></tr>\n<tr><td>Sai</td><td>Lembrete enviado e coluna marcada</td></tr>\n<tr><td>Se faltar dado</td><td>Paciente sem e-mail: não envia e adiciona o nome numa lista de pendências para a recepção</td></tr>\n<tr><td>Se falhar</td><td>Avisar a recepção por e-mail com o motivo</td></tr>\n</tbody>\n</table>\n</div>\n<p>Repare que a clínica fictícia não inventou nada técnico: só pensou antes. A ferramenta vai executar essas linhas.</p>\n<h2>A regra do \"primeiro o menor\"</h2>\n<p>Desenhe a menor versão útil do fluxo. No exemplo, a primeira versão pode apenas avisar a recepção por e-mail com a lista de amanhã, sem enviar nada ao paciente. Quando isso estiver rodando bem, você evolui para o envio direto. Começar pequeno reduz o risco e dá uma vitória rápida.</p>\n<div class=\"callout\"><p><strong>Segurança desde o desenho:</strong> marque no papel todo passo em que um dado pessoal de cliente passa de um lugar para outro. No módulo 5 você vai revisar cada um deles. Se o fluxo envia mensagem para cliente, decida se um humano revisa antes do envio.</p></div>\n<h2>Escreva em palavras do dia a dia</h2>\n<p>Evite termos técnicos no desenho. Em vez de \"disparar webhook\", escreva \"quando o cliente enviar o formulário\". O desenho precisa ser compreendido por quem conhece o negócio, e não só por quem conhece a ferramenta. Se o dono do processo lê o papel e diz \"é isso mesmo\", você tem a validação mais importante antes de gastar horas na montagem.</p>\n<h2>Como saber se o desenho está bom</h2>\n<p>Entregue o papel a um colega e pergunte: \"se eu sumisse, você conseguiria montar isso?\". Se ele tiver dúvidas, o desenho tem lacunas. Corrija agora, quando consertar custa uma borracha.</p>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Pegue a tarefa vencedora da aula anterior.</li>\n<li>Desenhe o fluxo com as quatro linhas e os dois ramos (dado faltando e falha técnica).</li>\n<li>Reduza para a menor versão útil e escreva qual seria o primeiro resultado visível.</li>\n<li>Mostre o papel para alguém da equipe e anote as dúvidas.</li>\n</ol></div>",
+          "material": {
+            "titulo": "Modelo de desenho de fluxo",
+            "conteudo": "MODELO DE DESENHO DE FLUXO (preencha antes de abrir qualquer ferramenta)\n\nNome do fluxo: ______________________\nResponsável (dono do fluxo): ______________________\n\n1. QUANDO (gatilho)\n______________________\n\n2. ENTRA (dados e de onde vêm)\n______________________\n\n3. FAZ (passos em ordem, um verbo por passo)\n1) ______________________\n2) ______________________\n3) ______________________\n4) ______________________\n\n4. SAI (resultado e onde fica)\n______________________\n\nRAMOS QUE NINGUÉM DESENHA\nSe faltar dado: o fluxo (para e avisa / segue com valor padrão). Avisar quem? ______\nSe falhar a ferramenta: (tenta de novo / para e avisa). Avisar quem? ______\n\nDADOS PESSOAIS\nAlgum passo move nome, telefone, e-mail ou documento de cliente? (Sim / Não)\nEm qual passo? ______\nUm humano revisa antes de algo ser enviado ao cliente? (Sim / Não)\n\nMENOR VERSÃO ÚTIL\nQual é a primeira versão, mais simples, que já ajuda? ______________________\n\nTESTE DO COLEGA\nAlguém de fora conseguiu entender o desenho? (Sim / Não) Dúvidas: ______"
+          }
+        },
+        {
+          "slug": "lista-de-candidatas-e-primeira-vitoria",
+          "titulo": "Sua lista de candidatas e a primeira vitória",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: começar grande e desistir</h2>\n<p>Muita gente entusiasmada monta um fluxo enorme no primeiro fim de semana, esbarra em três problemas e abandona a ideia. A automação que funciona numa empresa pequena quase sempre nasce de uma sequência de vitórias pequenas. Esta aula fecha o módulo transformando tudo que você mapeou em um plano de ataque.</p>\n<h2>O portfólio de automações em três faixas</h2>\n<p>Pegue suas candidatas e distribua em três faixas:</p>\n<ul>\n<li><strong>Faixa 1, rápidas:</strong> um gatilho, uma ou duas ações, sem IA, erro barato. Exemplo: copiar respostas de formulário para uma planilha. Levam poucas horas para montar.</li>\n<li><strong>Faixa 2, intermediárias:</strong> vários passos, condições, talvez uma IA classificando texto. Exigem testes cuidadosos.</li>\n<li><strong>Faixa 3, sensíveis:</strong> envolvem dinheiro, dado delicado ou comunicação direta com cliente. Só entram com revisão humana e depois de você ter experiência.</li>\n</ul>\n<p>Regra do curso: comece pela faixa 1, avance para a 2 e trate a faixa 3 com extremo cuidado. Algumas ficarão para sempre com uma pessoa no comando, e tudo bem.</p>\n<h2>Defina a métrica antes de ligar</h2>\n<p>Como você vai saber que funcionou? Escolha um número simples que dá para conferir sozinho, sem ferramenta cara:</p>\n<ul>\n<li>minutos por execução antes e depois;</li>\n<li>quantidade de itens esquecidos por mês;</li>\n<li>tempo entre o pedido chegar e a confirmação sair.</li>\n</ul>\n<p>Anote o valor de hoje. Daqui a um mês, meça de novo. Sem a medida inicial, você só vai ter impressão.</p>\n<div class=\"exemplo\">\n<p>Plano hipotético de uma oficina mecânica, com três candidatas:</p>\n<table>\n<thead><tr><th>Candidata</th><th>Faixa</th><th>Métrica</th><th>Ordem</th></tr></thead>\n<tbody>\n<tr><td>Registrar pedidos de orçamento do formulário do site na planilha</td><td>1</td><td>Orçamentos sem resposta ao fim do dia</td><td>1º</td></tr>\n<tr><td>Lembrar clientes da revisão programada</td><td>1</td><td>Revisões marcadas por mês</td><td>2º</td></tr>\n<tr><td>Classificar mensagens recebidas por tipo (orçamento, dúvida, reclamação)</td><td>2</td><td>Tempo até a primeira resposta</td><td>3º</td></tr>\n</tbody>\n</table>\n</div>\n<h2>O custo escondido: manutenção</h2>\n<p>Todo fluxo, depois de pronto, precisa de alguém que o observe. Contas expiram, formulários mudam, planilhas ganham colunas. Ao escolher quantos fluxos ligar, pense em quem vai cuidar de cada um. Cinco fluxos sem dono viram cinco problemas futuros. Voltaremos a isso no módulo 5.</p>\n<div class=\"callout\"><p><strong>Honestidade:</strong> nem toda tarefa vale a automação. Se o cálculo da aula 1 mostrou uma hora por mês e o fluxo levará um dia para montar, talvez não compense. Decida com os números na mão.</p></div>\n<h2>Envolva a equipe desde o início</h2>\n<p>Quem executa a tarefa hoje conhece as exceções que não estão em nenhum documento: o cliente que sempre manda o pedido em outro formato, o dia do mês em que tudo atrasa. Converse com essa pessoa antes de desenhar o fluxo e deixe claro que a automação é para tirar o trabalho repetitivo dela, não para substituí-la. Equipes que se sentem ouvidas ajudam a testar e a encontrar erros, enquanto equipes que se sentem ameaçadas escondem os problemas.</p>\n<h2>Cuidado com a pressa</h2>\n<p>Resista à tentação de automatizar tudo em uma semana. Cada fluxo novo é mais uma coisa para manter. Prefira dois ou três fluxos bem-feitos, documentados e observados a dez fluxos frágeis. A economia de tempo de verdade vem de fluxos que continuam funcionando daqui a seis meses, sem que ninguém precise lembrar como foram feitos.</p>\n<p>Ao final deste curso, você terá um conjunto de práticas para repetir sempre que surgir uma nova ideia: medir, pontuar, desenhar, testar pequeno, observar e documentar. Esse ciclo é mais valioso do que qualquer ferramenta específica, porque se aplica a todas.</p>\n<h2>Seu primeiro compromisso</h2>\n<p>Reserve um horário na agenda, de duas a três horas, para montar o primeiro fluxo depois do módulo 3. Sem bloco de tempo reservado, a automação vira o projeto que fica para depois. Escreva no calendário agora.</p>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Distribua suas candidatas nas três faixas.</li>\n<li>Para cada uma das três primeiras, escreva a métrica e o valor atual.</li>\n<li>Defina quem será o dono de cada fluxo.</li>\n<li>Marque na agenda o bloco de tempo para montar o primeiro fluxo.</li>\n</ol></div>"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Você vai mapear um processo de pedidos. Qual é a melhor forma de preencher a coluna de tempo?",
+          "alternativas": [
+            "Estimar de memória, já que você conhece bem a tarefa",
+            "Cronometrar uma execução real",
+            "Perguntar a um amigo de outra empresa",
+            "Deixar em branco até ter a ferramenta"
+          ],
+          "correta": 1,
+          "explicacao": "A memória costuma errar para menos ou para mais. Cronometrar uma execução real dá um número confiável para a conta do custo mensal."
+        },
+        {
+          "pergunta": "Uma tarefa acontece duas vezes por ano, depende de muito julgamento e o erro é caro. O que a pontuação dos quatro critérios sugere?",
+          "alternativas": [
+            "Automatizar primeiro, para ganhar prática",
+            "Automatizar com IA sem revisão",
+            "Automatizar só a parte do erro",
+            "Deixar como está por enquanto"
+          ],
+          "correta": 3,
+          "explicacao": "Baixa frequência, regra pouco clara e erro caro somam pontuação baixa. O esforço de montar não compensa e o risco é alto."
+        },
+        {
+          "pergunta": "Por que desenhar os ramos de dado faltando e de falha técnica antes de montar o fluxo?",
+          "alternativas": [
+            "Porque a maior parte dos problemas reais aparece fora do caminho feliz",
+            "Porque a ferramenta exige esse desenho",
+            "Porque deixa o fluxo mais rápido",
+            "Porque reduz o custo da ferramenta"
+          ],
+          "correta": 0,
+          "explicacao": "O caminho feliz funciona no teste. Os problemas surgem quando falta informação ou algo falha, e decidir isso no papel é muito mais barato."
+        },
+        {
+          "pergunta": "Seu primeiro fluxo deve ser:",
+          "alternativas": [
+            "O mais complexo, para aprender de uma vez",
+            "Um que envie mensagens a clientes sem revisão",
+            "Pequeno, de erro barato e com métrica definida",
+            "Um que dependa de várias ferramentas novas"
+          ],
+          "correta": 2,
+          "explicacao": "Começar pequeno e de erro barato dá aprendizado e uma vitória rápida, e a métrica prévia permite provar que funcionou."
+        }
+      ]
+    },
+    {
+      "titulo": "Fundamentos de automação no-code",
+      "descricao": "Gatilho, ação, dados e erros: a lógica que é igual em qualquer ferramenta. Você compara n8n, Make e Zapier e aprende a reconhecer quando não automatizar.",
+      "aulas": [
+        {
+          "slug": "gatilho-acao-e-condicao",
+          "titulo": "Gatilho, ação e condição: a lógica de qualquer automação",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: cada ferramenta parece um mundo novo</h2>\n<p>Quem abre uma plataforma de automação pela primeira vez vê dezenas de blocos, nomes novos e menus. A boa notícia é que por baixo de toda essa variedade existem apenas três peças. Entendendo-as, você consegue trabalhar em qualquer ferramenta, inclusive nas que ainda vão surgir.</p>\n<h2>Peça 1: o gatilho</h2>\n<p>É o evento que acorda o fluxo. Sem gatilho, nada acontece. Os gatilhos mais comuns se dividem em três famílias:</p>\n<ul>\n<li><strong>Evento:</strong> algo aconteceu (chegou e-mail, o formulário foi enviado, uma linha foi adicionada à planilha).</li>\n<li><strong>Horário:</strong> é hora de rodar (todo dia às 8h, toda segunda-feira, dia 5 de cada mês).</li>\n<li><strong>Chamada externa:</strong> outro sistema avisa o fluxo por meio de um endereço próprio, geralmente chamado webhook. Você não precisa dominar isso agora: basta saber que existe e que a ferramenta mostra o passo a passo.</li>\n</ul>\n<h2>Peça 2: a ação</h2>\n<p>É o que o fluxo faz: criar uma linha, enviar um e-mail, salvar um arquivo, atualizar um campo, avisar uma pessoa. Um fluxo tem uma ou várias ações em sequência, e a saída de uma pode alimentar a próxima.</p>\n<h2>Peça 3: a condição</h2>\n<p>É o \"se\" que escolhe o caminho. \"Se o valor do pedido for maior que o limite, avise o gerente; senão, apenas registre\". Condições transformam um fluxo linear em um fluxo que decide. Elas também são sua principal ferramenta de segurança, porque permitem barrar o que não deveria seguir.</p>\n<h2>Ainda existem dois conceitos auxiliares</h2>\n<ul>\n<li><strong>Filtro:</strong> uma condição que, se falhar, simplesmente encerra o fluxo para aquele item.</li>\n<li><strong>Repetição (loop):</strong> o fluxo recebe uma lista (por exemplo, dez consultas de amanhã) e executa as mesmas ações para cada item.</li>\n</ul>\n<div class=\"exemplo\">\n<p>Fluxo hipotético de uma loja de roupas: \"avisar a equipe quando entra pedido grande\".</p>\n<table>\n<thead><tr><th>Etapa</th><th>Tipo</th><th>O que acontece</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Gatilho (evento)</td><td>Nova linha na planilha de pedidos</td></tr>\n<tr><td>2</td><td>Condição</td><td>Quantidade de peças é maior que 50?</td></tr>\n<tr><td>3a</td><td>Ação (se sim)</td><td>Enviar e-mail ao responsável de compras</td></tr>\n<tr><td>3b</td><td>Ação (se não)</td><td>Nada, o fluxo termina</td></tr>\n</tbody>\n</table>\n<p>O número 50 é só ilustração. Na sua empresa será o valor que faz sentido para o seu negócio.</p>\n</div>\n<h2>Como pensar: frase de uma linha</h2>\n<p>Treine descrever qualquer fluxo numa frase: \"Quando [gatilho], se [condição], então [ação]\". Se a frase não sai limpa, o fluxo ainda está confuso. \"Quando chega um e-mail com anexo, se o remetente é cliente cadastrado, então salvar o anexo na pasta do cliente e avisar o financeiro.\"</p>\n<h2>Execução, teste e histórico</h2>\n<p>Quase toda plataforma oferece um modo de teste, em que você roda o fluxo com um exemplo e vê o que cada passo recebeu e devolveu. Use e abuse dele. Ver os dados passando por cada etapa é a melhor forma de entender o que está acontecendo, e é o primeiro lugar a olhar quando algo sai diferente do esperado.</p>\n<h2>Em que a ferramenta ajuda e em que não</h2>\n<p>A plataforma cuida da parte chata: conectar-se aos serviços, guardar suas autorizações, repetir tentativas e manter histórico das execuções. Ela não decide por você o que é um \"cliente cadastrado\" nem o limite de um pedido grande. Regras de negócio são sempre suas.</p>\n<div class=\"callout\"><p><strong>Cuidado com autorizações:</strong> ao conectar e-mail, planilha ou sistema a uma plataforma, você concede acesso. Conecte apenas o necessário, de preferência com uma conta da empresa, e saiba quem na equipe pode ver ou alterar essa conexão. Nunca compartilhe senhas por mensagem.</p></div>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Pegue o desenho de fluxo da tarefa que você escolheu no módulo 1.</li>\n<li>Reescreva-o na frase \"Quando..., se..., então...\".</li>\n<li>Marque qual é o gatilho (e a família dele), quais são as ações e quais são as condições.</li>\n<li>Escreva duas condições de segurança que você adicionaria para barrar casos estranhos.</li>\n</ol></div>"
+        },
+        {
+          "slug": "dados-campos-e-formatos",
+          "titulo": "Dados entre os passos: campos, formatos e mapeamento",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: o fluxo roda e o resultado sai errado</h2>\n<p>Boa parte dos erros em automação não vem da lógica, vem dos dados. Uma data que chega como \"05/03\" e é lida como março em um lugar e maio em outro. Um nome com espaço sobrando que faz o sistema não reconhecer o cliente. Um número com vírgula tratado como texto. Esta aula mostra como os dados viajam de um passo ao outro e como evitar esses tropeços.</p>\n<h2>Cada passo devolve um pacote de campos</h2>\n<p>Quando um passo termina, ele deixa pronto um conjunto de campos com nome e valor. O gatilho \"novo envio de formulário\" entrega, por exemplo, os campos nome, telefone, e-mail e mensagem. Os passos seguintes podem usar esses campos, apontando para eles na ferramenta. Isso se chama mapeamento: você diz \"no campo Destinatário do e-mail, use o campo e-mail que veio do formulário\".</p>\n<h2>Os tipos de dado que importam</h2>\n<table>\n<thead><tr><th>Tipo</th><th>Exemplo</th><th>Armadilha comum</th></tr></thead>\n<tbody>\n<tr><td>Texto</td><td>Nome do cliente</td><td>Espaços sobrando, maiúsculas e minúsculas diferentes</td></tr>\n<tr><td>Número</td><td>Quantidade, valor</td><td>Vírgula e ponto decimal; número guardado como texto</td></tr>\n<tr><td>Data e hora</td><td>Data da consulta</td><td>Formato dia/mês, fuso horário, data como texto</td></tr>\n<tr><td>Verdadeiro ou falso</td><td>Cliente ativo?</td><td>\"Sim\" e \"true\" não são a mesma coisa para a ferramenta</td></tr>\n<tr><td>Lista</td><td>Itens do pedido</td><td>Esperar um item e receber vários</td></tr>\n</tbody>\n</table>\n<h2>Os três hábitos que evitam a maioria dos erros</h2>\n<h3>1. Padronize na entrada</h3>\n<p>Quanto mais controlada a origem, menos limpeza depois. Em formulários, prefira campos de seleção a texto livre sempre que possível. Em vez de deixar o cliente digitar \"SP\", \"São Paulo\" e \"sao paulo\", ofereça uma lista.</p>\n<h3>2. Limpe antes de usar</h3>\n<p>Mesmo com bom formulário, entram dados sujos. Procure nas ferramentas as opções de aparar espaços, converter para maiúsculas ou minúsculas e formatar datas. Aplique essas transformações logo depois do gatilho, para que o resto do fluxo trabalhe com dados limpos.</p>\n<h3>3. Valide antes de agir</h3>\n<p>Antes de enviar algo, confira o essencial com uma condição: o e-mail contém um arroba? A quantidade é um número maior que zero? O campo obrigatório veio preenchido? Se a validação falhar, desvie para o ramo de aviso em vez de enviar lixo.</p>\n<div class=\"exemplo\">\n<p>Situação hipotética de um escritório de contabilidade: o formulário de envio de documentos entrega o campo \"competência\" como texto livre.</p>\n<pre>Cliente digita: \"mar/25\", \"03-2025\", \"marco 2025\"\nProblema: o fluxo não sabe organizar pastas por mês.\nSolução: trocar o campo por uma lista de seleção (mês e ano)\ne, no fluxo, validar que o campo veio preenchido.</pre>\n<p>Resultado esperado: pastas sempre com o mesmo padrão, sem limpeza manual.</p>\n</div>\n<h2>Chave de identificação</h2>\n<p>Quando um fluxo precisa achar o mesmo registro em outro lugar (o cliente na planilha, o pedido no sistema), ele precisa de uma chave: um dado único e estável. O CPF ou CNPJ é único, mas é dado pessoal ou sensível, então avalie se realmente precisa trafegá-lo. Um código interno de cliente costuma ser melhor. Nome é péssima chave: dois clientes podem se chamar igual, e um mesmo cliente pode ser escrito de formas diferentes.</p>\n<div class=\"callout\"><p><strong>Regra prática:</strong> faça o fluxo carregar apenas os campos de que ele precisa. Menos dado pessoal trafegando é menos risco.</p></div>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Liste todos os campos que o seu fluxo recebe, com o tipo de cada um.</li>\n<li>Para cada campo, escreva o pior valor que poderia chegar (vazio, com espaços, em outro formato).</li>\n<li>Defina uma limpeza e uma validação para cada campo crítico.</li>\n<li>Escolha a chave de identificação e justifique por que ela é estável.</li>\n</ol></div>"
+        },
+        {
+          "slug": "n8n-make-e-zapier-lado-a-lado",
+          "titulo": "n8n, Make e Zapier lado a lado: como escolher",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: qual ferramenta escolher?</h2>\n<p>A primeira pergunta de quem começa é \"qual é a melhor plataforma\". A resposta honesta: depende do seu caso, da sua equipe e de quanto você quer controlar. Como planos e limites mudam com frequência, esta aula não compara preços. Ela ensina o que observar para decidir, de modo que a escolha continue valendo mesmo se o mercado mudar.</p>\n<h2>O que as três têm em comum</h2>\n<p>Todas permitem montar fluxos visualmente, conectar serviços populares, usar gatilhos e condições, guardar histórico de execuções e, hoje, incluir passos de IA. Tudo que você aprende neste curso se aplica às três.</p>\n<h2>Comparação por critério</h2>\n<table>\n<thead><tr><th>Critério</th><th>n8n</th><th>Make</th><th>Zapier</th></tr></thead>\n<tbody>\n<tr><td>Estilo do desenho</td><td>Diagrama de nós, com bastante flexibilidade</td><td>Diagrama visual de módulos, bom para lógica ramificada</td><td>Lista linear de passos, a mais simples de começar</td></tr>\n<tr><td>Curva de aprendizado</td><td>Maior; recompensa quem gosta de ajustar</td><td>Intermediária</td><td>Menor</td></tr>\n<tr><td>Onde roda</td><td>Na nuvem do fornecedor ou instalado por você, em servidor próprio</td><td>Na nuvem do fornecedor</td><td>Na nuvem do fornecedor</td></tr>\n<tr><td>Controle sobre os dados</td><td>Maior, se você hospedar (e assumir a manutenção)</td><td>Depende da política do fornecedor</td><td>Depende da política do fornecedor</td></tr>\n<tr><td>Ideal para</td><td>Quem tem apoio técnico e quer controle</td><td>Quem quer lógica visual mais elaborada sem programar</td><td>Quem quer o primeiro fluxo rápido</td></tr>\n</tbody>\n</table>\n<p>Essa tabela descreve tendências gerais. Antes de decidir, confira as informações atuais no site de cada uma.</p>\n<h2>As cinco perguntas de decisão</h2>\n<ol>\n<li><strong>Conecta com o que eu uso?</strong> Verifique se o seu e-mail, a sua planilha e o seu sistema de gestão aparecem na lista de integrações. Se o sistema essencial não aparece, veja se há formas alternativas de conexão.</li>\n<li><strong>Quem vai manter?</strong> Se ninguém na equipe tem familiaridade técnica, prefira a ferramenta mais simples de operar. Hospedar por conta própria exige alguém para atualizar, proteger e fazer cópias de segurança.</li>\n<li><strong>Onde ficam os dados?</strong> Leia a política de privacidade e os termos do fornecedor. Se o fluxo manipula dado de cliente, isso pesa na escolha. Falaremos mais no módulo 5.</li>\n<li><strong>Posso testar de graça?</strong> Há opções com plano gratuito. Teste o seu primeiro fluxo antes de se comprometer, observando limites atuais no próprio site.</li>\n<li><strong>Dá para sair?</strong> Pense no que aconteceria se você quisesse trocar de plataforma. Documentar cada fluxo (aula do módulo 3) ajuda a refazê-lo em outra.</li>\n</ol>\n<div class=\"exemplo\">\n<p>Dois cenários hipotéticos para ilustrar o raciocínio:</p>\n<ul>\n<li>Uma lojista sozinha, sem apoio técnico, quer salvar respostas de formulário numa planilha e avisar no e-mail. Prioridade: simplicidade e rapidez. A ferramenta de menor curva tende a servir.</li>\n<li>Uma indústria leve tem um colaborador de TI e dados sensíveis de fornecedores. Prioridade: controle e flexibilidade. Vale avaliar uma opção que possa ser hospedada internamente.</li>\n</ul>\n</div>\n<h2>Como comparar na prática</h2>\n<p>A melhor comparação é montar o mesmo fluxo simples, por exemplo o do formulário para planilha, em duas plataformas e anotar quanto tempo levou, o que foi confuso e o que foi fácil. Cerca de uma hora em cada uma costuma bastar para você sentir qual combina mais com o seu jeito de pensar. Anote também quão clara foi a documentação e a comunidade de ajuda de cada ferramenta, pois você vai precisar delas quando algo travar.</p>\n<div class=\"callout\"><p><strong>Não se prenda:</strong> o método vale mais que a marca. Se amanhã surgir outra plataforma, os conceitos de gatilho, ação, condição e dados continuam iguais.</p></div>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Responda por escrito às cinco perguntas de decisão para a sua empresa.</li>\n<li>Abra o site de duas das ferramentas e confira se os serviços que você usa estão nas integrações.</li>\n<li>Crie uma conta gratuita na candidata principal, sem montar nada ainda, e explore o ambiente por dez minutos.</li>\n<li>Registre qual escolheu e por quê.</li>\n</ol></div>"
+        },
+        {
+          "slug": "quando-nao-automatizar",
+          "titulo": "Quando NÃO automatizar (e o que fazer no lugar)",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: automatizar vira vício</h2>\n<p>Depois que o primeiro fluxo funciona, dá vontade de automatizar tudo. Só que existe um conjunto de situações em que automatizar é má ideia: piora o serviço, esconde problemas ou cria risco jurídico. Saber dizer \"aqui não\" é tão importante quanto saber montar um fluxo.</p>\n<h2>Sete sinais de que a tarefa não deve ser automatizada</h2>\n<ol>\n<li><strong>O processo ainda não está estável.</strong> Se as regras mudam toda semana, você vai passar mais tempo consertando o fluxo do que ele economiza.</li>\n<li><strong>O volume é muito baixo.</strong> Se a tarefa ocorre poucas vezes por ano, o tempo de montar e manter supera o ganho.</li>\n<li><strong>O erro é caro ou irreversível.</strong> Pagamento, cobrança, cancelamento de contrato, informação médica e decisão trabalhista pedem pessoa no comando.</li>\n<li><strong>Há relação humana em jogo.</strong> Pedido de desculpas a cliente irritado, negociação e condolências não são tarefas para um fluxo. O fluxo pode preparar informações, mas a conversa é sua.</li>\n<li><strong>Depende de julgamento e contexto.</strong> Se dois profissionais competentes decidiriam de formas diferentes, a regra não é clara.</li>\n<li><strong>Os dados não estão digitais ou confiáveis.</strong> Automatizar sobre cadastro bagunçado só espalha a bagunça com mais velocidade.</li>\n<li><strong>Há exigência legal sobre a decisão.</strong> Decisões que afetam direitos de pessoas exigem cuidado especial. A LGPD, no art. 20, garante ao titular o direito de pedir revisão de decisões tomadas unicamente com base em tratamento automatizado de dados. Veremos isso no módulo 5.</li>\n</ol>\n<h2>O que fazer no lugar</h2>\n<p>\"Não automatizar\" não significa \"não melhorar\". Existem passos intermediários:</p>\n<table>\n<thead><tr><th>Em vez de...</th><th>Considere...</th></tr></thead>\n<tbody>\n<tr><td>Automatizar um processo confuso</td><td>Simplificar e padronizar antes (nomes de arquivo, formulário único, modelo de resposta)</td></tr>\n<tr><td>Enviar a mensagem ao cliente automaticamente</td><td>Gerar um rascunho e deixar uma pessoa revisar e enviar</td></tr>\n<tr><td>Deixar a IA decidir</td><td>Fazer a IA sugerir e deixar um humano aprovar</td></tr>\n<tr><td>Automatizar tudo de uma vez</td><td>Automatizar só o trecho repetitivo e deixar a decisão fora</td></tr>\n<tr><td>Nada, por medo</td><td>Começar por uma tarefa de erro barato</td></tr>\n</tbody>\n</table>\n<h2>Automatizar em partes</h2>\n<p>Quase nunca a escolha é entre automatizar tudo ou nada. Muitos processos têm um trecho mecânico e outro de decisão. Automatize o primeiro e deixe o segundo com uma pessoa. Num atendimento por e-mail, por exemplo, o fluxo pode registrar, classificar e resumir, enquanto a resposta fica com o atendente. Você ganha tempo sem perder o toque humano nem o controle sobre o que sai da empresa.</p>\n<h2>O princípio do humano no circuito</h2>\n<p>Em muitos fluxos, o melhor desenho tem um ponto de aprovação: o fluxo faz o trabalho pesado e para antes do passo irreversível, avisando uma pessoa que confere e libera. Você ganha velocidade sem abrir mão do controle. Esse é o padrão que usaremos sempre que houver cliente, dinheiro ou dado pessoal envolvido.</p>\n<div class=\"exemplo\">\n<p>Situação hipotética em uma clínica: o fluxo pode organizar os pedidos de remarcação recebidos por e-mail em uma planilha, com o nome do paciente, a data desejada e um resumo. A recepção olha a lista e responde. Automatizar a resposta direta, sem revisão, arriscaria remarcações erradas e comunicação fria com o paciente.</p>\n</div>\n<div class=\"callout\"><p><strong>Teste final:</strong> se o fluxo errar e ninguém perceber por uma semana, o que acontece? Se a resposta o incomoda, adicione um aviso, um registro ou uma aprovação humana.</p></div>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Reveja suas candidatas do módulo 1 e passe cada uma pelos sete sinais.</li>\n<li>Para as que acenderam dois ou mais sinais, escreva a alternativa: simplificar, gerar rascunho ou aprovação humana.</li>\n<li>Responda ao teste final para a sua tarefa vencedora.</li>\n<li>Use o checklist \"vale automatizar?\" deste módulo para tomar a decisão final.</li>\n</ol></div>",
+          "material": {
+            "titulo": "Checklist: vale automatizar?",
+            "conteudo": "CHECKLIST: VALE AUTOMATIZAR?\n\nResponda Sim ou Não. Uma resposta marcada com (!) é sinal de alerta.\n\nESTABILIDADE E VOLUME\n[ ] O processo segue as mesmas regras há pelo menos alguns meses?  (Não = !)\n[ ] A tarefa acontece com frequência suficiente para compensar o esforço?  (Não = !)\n\nRISCO\n[ ] Se o fluxo errar, o prejuízo é pequeno e reversível?  (Não = !)\n[ ] A tarefa envolve pagamento, cobrança, contrato ou dado de saúde?  (Sim = !)\n[ ] A tarefa envolve conversa delicada com cliente (reclamação, negociação)?  (Sim = !)\n\nDADOS\n[ ] Os dados já estão em meio digital e razoavelmente organizados?  (Não = !)\n[ ] O fluxo vai manipular dado pessoal de cliente?  (Sim = ver módulo 5 e LGPD)\n\nDECISÃO\n[ ] A regra pode ser escrita como \"se isso, então aquilo\"?  (Não = !)\n[ ] Dois profissionais decidiriam do mesmo jeito?  (Não = !)\n\nCONTROLE\n[ ] Existe uma pessoa definida como dona do fluxo?  (Não = !)\n[ ] Haverá aviso se o fluxo falhar?  (Não = !)\n[ ] Um humano revisa antes de algo ser enviado ao cliente?  (Não = !)\n\nLEITURA\n0 a 1 alertas: pode automatizar.\n2 a 3 alertas: automatize só o trecho repetitivo e mantenha aprovação humana.\n4 ou mais: simplifique o processo antes, ou deixe como está.\n\nTESTE FINAL\nSe o fluxo errar e ninguém perceber por uma semana, o que acontece? ______________________"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Em \"toda segunda-feira às 8h, enviar o resumo da semana\", qual é o gatilho?",
+          "alternativas": [
+            "O envio do resumo",
+            "A planilha que gera o resumo",
+            "O horário, toda segunda-feira às 8h",
+            "O e-mail de destino"
+          ],
+          "correta": 2,
+          "explicacao": "Gatilho é o que acorda o fluxo. Aqui é um gatilho de horário. O envio é a ação."
+        },
+        {
+          "pergunta": "Um formulário recebe a data em formatos diferentes e o fluxo organiza pastas por mês. O que fazer?",
+          "alternativas": [
+            "Trocar o campo por uma lista de seleção e validar o preenchimento",
+            "Ignorar, o fluxo se adapta sozinho",
+            "Pedir que os clientes digitem com mais cuidado",
+            "Desligar o fluxo"
+          ],
+          "correta": 0,
+          "explicacao": "Padronizar na entrada e validar antes de agir evita a maioria dos erros de dados, sem depender de atenção do cliente."
+        },
+        {
+          "pergunta": "Qual pergunta é mais importante ao escolher entre plataformas de automação?",
+          "alternativas": [
+            "Qual tem o logotipo mais conhecido",
+            "Qual tem mais blocos disponíveis",
+            "Qual é a mais usada por influenciadores",
+            "Conecta com o que eu uso, quem vai manter e onde ficam os dados"
+          ],
+          "correta": 3,
+          "explicacao": "Integrações, manutenção e tratamento de dados definem se a ferramenta serve para o seu caso, não a popularidade."
+        },
+        {
+          "pergunta": "Uma tarefa envolve responder a um cliente irritado. Qual desenho é mais adequado?",
+          "alternativas": [
+            "Enviar a resposta automaticamente para ganhar tempo",
+            "Fluxo que prepara um resumo e um rascunho, e uma pessoa revisa e responde",
+            "Ignorar a mensagem até o cliente repetir",
+            "Usar uma resposta padrão única para todos"
+          ],
+          "correta": 1,
+          "explicacao": "Relação humana delicada pede pessoa no comando. O fluxo pode preparar informação, mas a conversa é humana."
+        }
+      ]
+    },
+    {
+      "titulo": "Primeiros fluxos",
+      "descricao": "Três fluxos clássicos, etapa por etapa: formulário que vira planilha e e-mail, e-mail que vira registro e lembrete automático. Mais um método para testar e ligar com segurança.",
+      "aulas": [
+        {
+          "slug": "formulario-planilha-email",
+          "titulo": "Fluxo 1: formulário, planilha e e-mail de confirmação",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: respostas espalhadas e cliente sem retorno</h2>\n<p>O cliente preenche o formulário do site, e a resposta vai parar numa caixa de e-mail onde alguém precisa lembrar de abrir, copiar para a planilha e responder. Nos dias corridos, a resposta atrasa. Este é o fluxo de entrada mais comum em pequenas empresas e o melhor primeiro projeto: poucos passos, erro barato e ganho visível.</p>\n<p>A aula é conceitual, porque cada ferramenta tem telas diferentes. Quando um passo depender da tela, procure a opção descrita pelo nome. O método é o mesmo em qualquer plataforma.</p>\n<h2>O que o fluxo faz</h2>\n<p>Quando alguém envia o formulário, o fluxo registra os dados numa planilha, avisa a equipe e envia ao cliente uma confirmação de recebimento.</p>\n<h2>Passo a passo</h2>\n<table>\n<thead><tr><th>Etapa</th><th>Tipo</th><th>O que configurar</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Gatilho</td><td>Procure o gatilho de \"novo envio\" do seu formulário (ou o de nova linha, se o formulário já grava numa planilha)</td></tr>\n<tr><td>2</td><td>Limpeza</td><td>Aparar espaços do nome, padronizar e-mail em minúsculas</td></tr>\n<tr><td>3</td><td>Validação</td><td>O e-mail tem arroba? O campo da mensagem não está vazio? Se falhar, ir para o ramo de aviso</td></tr>\n<tr><td>4</td><td>Ação</td><td>Procure a opção de adicionar linha na planilha e mapeie cada coluna a um campo do formulário</td></tr>\n<tr><td>5</td><td>Ação</td><td>Procure a opção de enviar e-mail para a equipe, com o resumo do pedido</td></tr>\n<tr><td>6</td><td>Ação</td><td>Enviar e-mail de confirmação ao cliente, com texto fixo e revisado por você</td></tr>\n<tr><td>7</td><td>Ramo de aviso</td><td>Se a validação falhou, avisar a equipe com o motivo, sem enviar nada ao cliente</td></tr>\n</tbody>\n</table>\n<h2>O texto da confirmação</h2>\n<p>Escreva uma única vez, com calma, e deixe fixo. A confirmação deve dizer apenas o que é verdade: que a mensagem foi recebida e quando a equipe costuma responder, se esse prazo for real. Evite prometer o que a empresa nem sempre cumpre.</p>\n<pre>Assunto: Recebemos sua solicitação\n\nOlá, [nome].\n\nRecebemos sua mensagem sobre [assunto]. Nossa equipe vai\nanalisar e responder no e-mail [e-mail do cliente].\n\nEste é um aviso automático de recebimento.</pre>\n<p>Dizer que é um aviso automático é honesto e evita mal-entendidos.</p>\n<div class=\"exemplo\">\n<p>Cenário hipotético de uma oficina mecânica com formulário de orçamento: nome, telefone, modelo do carro, problema relatado. O fluxo cria a linha na planilha \"Orçamentos\", com uma coluna extra \"Status\" preenchida com \"Novo\", avisa o responsável pelo atendimento e envia a confirmação ao cliente. A coluna Status permite à equipe acompanhar o que já foi tratado.</p>\n</div>\n<h2>Dica: a coluna de controle</h2>\n<p>Sempre adicione na planilha uma coluna que o fluxo preenche com data e hora do registro e outra para o status. Ela serve de prova do que aconteceu e facilita achar problemas depois.</p>\n<div class=\"callout\"><p><strong>LGPD desde o início:</strong> o formulário coleta dado pessoal. Colete só o que precisa, avise para que serve (finalidade) e proteja a planilha: acesso restrito às pessoas que realmente precisam. Pense também no que dizer ao cliente se ele pedir a exclusão dos dados.</p></div>\n<h2>Como testar sem risco</h2>\n<p>Antes de ligar de verdade, envie o formulário você mesmo, com um e-mail seu, e confira se a linha apareceu certa, se o aviso à equipe chegou e se a confirmação saiu com o texto esperado. Teste também um envio com campo faltando para ver o ramo de aviso funcionar.</p>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Crie (ou escolha) um formulário simples com três ou quatro campos.</li>\n<li>Monte o fluxo seguindo a tabela e use somente seu próprio e-mail nos testes.</li>\n<li>Faça três testes: envio normal, e-mail inválido e mensagem vazia.</li>\n<li>Escreva a confirmação e peça a uma pessoa da equipe para revisá-la antes de ligar o fluxo.</li>\n</ol></div>",
+          "material": {
+            "titulo": "Modelo de documentação de fluxo",
+            "conteudo": "FICHA DE DOCUMENTAÇÃO DO FLUXO (uma por fluxo, guarde numa pasta compartilhada)\n\nNome do fluxo: ______________________\nDono (quem responde por ele): ______________________\nSubstituto: ______________________\nData em que foi ligado: ____ / ____ / ____\nFerramenta e conta usada: ______________________ (não escreva senhas aqui)\n\nO QUE FAZ (uma frase)\nQuando ______________________, se ______________________, então ______________________.\n\nPASSOS\n1) ______________________\n2) ______________________\n3) ______________________\n\nSERVIÇOS CONECTADOS E COM QUE CONTA\n______________________\n\nDADOS PESSOAIS TRATADOS\nQuais: ______________________\nFinalidade: ______________________\nQuem tem acesso: ______________________\n\nO QUE ACONTECE SE FALHAR\nQuem é avisado: ______________________\nO que fazer primeiro: ______________________\n\nCOMO PAUSAR\n______________________ (onde desligar o fluxo)\n\nHISTÓRICO DE MUDANÇAS\nData | O que mudou | Quem mudou"
+          }
+        },
+        {
+          "slug": "email-recebido-para-registro",
+          "titulo": "Fluxo 2: do e-mail recebido ao registro organizado",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: informação importante soterrada na caixa de entrada</h2>\n<p>Pedidos, comprovantes, notas fiscais e solicitações chegam por e-mail e ficam misturados com tudo. Alguém tem de abrir cada mensagem, achar o que importa e digitar em outro lugar. É trabalho repetitivo, sujeito a esquecimento e a erro de digitação, e é um dos melhores usos de automação para escritórios e distribuidoras.</p>\n<h2>O que o fluxo faz</h2>\n<p>Quando chega um e-mail que atende a certos critérios, o fluxo registra numa planilha as informações básicas (remetente, assunto, data, link ou nome do anexo), salva o anexo na pasta certa e coloca um marcador na mensagem para você saber que já foi tratada.</p>\n<h2>A chave está no filtro do gatilho</h2>\n<p>O ponto mais delicado deste fluxo é decidir quais e-mails entram. Se o filtro for amplo demais, o fluxo processará propaganda e conversas pessoais. Combine critérios, usando as opções de filtro do gatilho de e-mail:</p>\n<ul>\n<li>remetente conhecido (ou domínio do cliente);</li>\n<li>palavra no assunto, como \"pedido\" ou \"comprovante\";</li>\n<li>presença de anexo, quando fizer sentido;</li>\n<li>uma etiqueta ou pasta específica, criada com uma regra no próprio e-mail.</li>\n</ul>\n<p>A forma mais robusta é combinar: uma regra no e-mail coloca tudo que interessa em uma pasta, e o fluxo só observa essa pasta. Assim o filtro fica em dois lugares e fácil de entender.</p>\n<h2>Passo a passo</h2>\n<table>\n<thead><tr><th>Etapa</th><th>Tipo</th><th>O que configurar</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Gatilho</td><td>Procure o gatilho de \"novo e-mail\" na pasta ou etiqueta escolhida</td></tr>\n<tr><td>2</td><td>Filtro</td><td>Continuar só se o remetente estiver na lista de clientes ou o assunto tiver a palavra combinada</td></tr>\n<tr><td>3</td><td>Ação</td><td>Adicionar linha na planilha com data, remetente, assunto e status \"Novo\"</td></tr>\n<tr><td>4</td><td>Condição</td><td>O e-mail tem anexo?</td></tr>\n<tr><td>5</td><td>Ação (se sim)</td><td>Salvar o anexo na pasta do cliente, com nome padronizado (data e remetente)</td></tr>\n<tr><td>6</td><td>Ação</td><td>Aplicar uma etiqueta \"Registrado\" no e-mail original</td></tr>\n<tr><td>7</td><td>Ramo de aviso</td><td>Se o remetente não estiver na lista, avisar uma pessoa para olhar manualmente</td></tr>\n</tbody>\n</table>\n<h2>Evitando duplicidade</h2>\n<p>Um problema clássico: o fluxo registrar o mesmo e-mail duas vezes. Duas defesas simples: (1) o fluxo só considera e-mails que ainda não têm a etiqueta \"Registrado\"; (2) a planilha tem uma coluna com um identificador único da mensagem, e o fluxo confere se ele já existe antes de adicionar.</p>\n<div class=\"exemplo\">\n<p>Cenário hipotético de um escritório de contabilidade: clientes enviam comprovantes por e-mail no começo do mês. O fluxo observa a pasta \"Comprovantes\", registra remetente, data e nome do anexo numa planilha, salva o arquivo em uma pasta com o nome do cliente e etiqueta o e-mail. No fim do dia, a planilha mostra quem já enviou e quem ainda falta.</p>\n</div>\n<h2>O que ainda é manual (por enquanto)</h2>\n<p>Note que o fluxo registra o que está no cabeçalho do e-mail: remetente, assunto, data. Ele não lê o conteúdo para entender, por exemplo, quais itens foram pedidos. Isso exige interpretar texto livre, e é onde a IA entra, no módulo 4. Por ora, o ganho está em organizar e guardar com segurança.</p>\n<div class=\"callout\"><p><strong>Atenção a anexos:</strong> anexos podem conter dados pessoais e arquivos mal-intencionados. Salve apenas em pastas controladas, nunca abra automaticamente e não os envie a serviços externos sem avaliar a política da ferramenta.</p></div>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Escolha um tipo de e-mail recebido com frequência na sua rotina.</li>\n<li>Crie uma regra no seu e-mail que coloca esses e-mails numa pasta ou etiqueta.</li>\n<li>Monte o fluxo da tabela, testando com e-mails enviados por você mesmo.</li>\n<li>Teste três casos: e-mail esperado, e-mail de remetente desconhecido e e-mail sem anexo.</li>\n</ol></div>"
+        },
+        {
+          "slug": "lembrete-automatico",
+          "titulo": "Fluxo 3: lembrete automático de prazo, consulta ou cobrança",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: o que depende de lembrar falha</h2>\n<p>Consulta que o paciente esquece, boleto que ninguém lembra de cobrar, documento que o cliente promete enviar e não envia. Lembretes são o caso de automação em que o ganho é menos tempo e mais consistência: o fluxo não esquece, não tem dia ruim e não deixa para amanhã. Por isso é um dos fluxos mais úteis em serviços.</p>\n<h2>A lógica: o gatilho de horário</h2>\n<p>Ao contrário dos fluxos anteriores, aqui o gatilho é o relógio. Todo dia, em um horário fixo, o fluxo olha uma planilha, separa quem precisa ser lembrado e envia a mensagem. Procure o gatilho de agenda, às vezes chamado de \"schedule\" ou \"a cada tantas horas\".</p>\n<h2>Os dados necessários</h2>\n<p>O fluxo depende de uma planilha bem organizada. As colunas mínimas:</p>\n<ul>\n<li>nome do contato;</li>\n<li>canal de contato (e-mail, por exemplo);</li>\n<li>a data relevante (consulta, vencimento, entrega);</li>\n<li>uma coluna \"lembrete enviado\" (sim ou vazio);</li>\n<li>consentimento ou base para contato, quando aplicável.</li>\n</ul>\n<h2>Passo a passo</h2>\n<table>\n<thead><tr><th>Etapa</th><th>Tipo</th><th>O que configurar</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Gatilho</td><td>Horário: todo dia útil, em um horário combinado (por exemplo, fim da tarde)</td></tr>\n<tr><td>2</td><td>Ação</td><td>Ler as linhas da planilha</td></tr>\n<tr><td>3</td><td>Filtro</td><td>Manter só as linhas cuja data é amanhã (ou a antecedência escolhida) e cuja coluna \"lembrete enviado\" está vazia</td></tr>\n<tr><td>4</td><td>Repetição</td><td>Para cada linha restante, executar os passos seguintes</td></tr>\n<tr><td>5</td><td>Validação</td><td>O contato tem e-mail válido? Se não, adicionar numa lista de pendências para a recepção</td></tr>\n<tr><td>6</td><td>Ação</td><td>Enviar o lembrete com texto fixo, usando nome e data da linha</td></tr>\n<tr><td>7</td><td>Ação</td><td>Marcar \"lembrete enviado\" e registrar data e hora na mesma linha</td></tr>\n<tr><td>8</td><td>Ação final</td><td>Enviar à equipe um resumo: quantos lembretes foram enviados e quantas pendências</td></tr>\n</tbody>\n</table>\n<h2>O passo 3 é o mais importante</h2>\n<p>A condição \"ainda não enviado\" é o que impede o fluxo de mandar o mesmo lembrete várias vezes se rodar duas vezes por engano. Sem ela, você corre o risco de enviar a mesma mensagem ao cliente cinco vezes e perder a confiança dele. Marcar a linha logo depois do envio é a trava.</p>\n<div class=\"exemplo\">\n<p>Texto hipotético de um lembrete de consulta numa clínica de fisioterapia:</p>\n<pre>Assunto: Lembrete da sua consulta de amanhã\n\nOlá, [nome].\n\nLembramos que sua consulta está marcada para amanhã,\n[data], às [horário], na [nome da clínica].\n\nSe precisar remarcar, responda este e-mail ou ligue\npara a recepção.</pre>\n<p>Repare que não há nenhuma informação clínica na mensagem. Em saúde, evite colocar diagnóstico ou procedimento em mensagens automáticas.</p>\n</div>\n<h2>Lembrete de cobrança exige mais cuidado</h2>\n<p>Cobrança é terreno sensível. Um aviso de vencimento próximo, cordial, costuma ser seguro. Uma cobrança de atraso errada ofende o cliente e pode ter consequências. Para cobranças, mantenha a aprovação humana: o fluxo monta a lista de quem está em atraso e avisa a pessoa responsável, que decide e envia.</p>\n<div class=\"callout\"><p><strong>Canal importa:</strong> se você pensa em enviar lembretes por WhatsApp, consulte a política de mensagens da Meta na documentação oficial (indicada nas fontes do curso) antes. Há regras sobre mensagens iniciadas pela empresa e consentimento do contato.</p></div>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Monte uma planilha com as colunas mínimas e cinco linhas de teste, todas com seus próprios e-mails.</li>\n<li>Monte o fluxo da tabela e rode manualmente primeiro.</li>\n<li>Confirme que, rodando duas vezes seguidas, ninguém recebe o lembrete em duplicidade.</li>\n<li>Escreva o texto do lembrete sem dado sensível e peça a alguém para revisar.</li>\n</ol></div>"
+        },
+        {
+          "slug": "testar-ligar-e-observar",
+          "titulo": "Testar, ligar e observar: o método para colocar um fluxo no ar",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: o fluxo funcionou no teste e quebrou na segunda-feira</h2>\n<p>Um fluxo que roda uma vez bonito na tela não está pronto. Dados reais trazem surpresas: nome com acento estranho, campo vazio, e-mail repetido. Esta aula ensina uma sequência segura de testes e de entrada em produção, válida para qualquer fluxo dos três anteriores e para os que você vai criar.</p>\n<h2>Os quatro estágios</h2>\n<h3>Estágio 1: teste com dados falsos</h3>\n<p>Use apenas contatos e e-mails seus ou de colegas que sabem do teste. Nunca teste com dados de clientes reais. Confirme o caminho feliz e depois force cada ramo de erro: campo vazio, e-mail inválido, remetente desconhecido.</p>\n<h3>Estágio 2: modo rascunho ou aviso</h3>\n<p>Antes de enviar algo a clientes, faça o fluxo enviar a mensagem apenas para você. Troque o destinatário por seu e-mail ou use um passo de \"aguardar aprovação\". Rode por alguns dias com dados reais, mas com o resultado só chegando para você.</p>\n<h3>Estágio 3: liga com supervisão</h3>\n<p>Ligue o envio de verdade, porém com você acompanhando de perto os primeiros dias. Olhe o histórico de execuções todos os dias e compare com o que aconteceu na prática: quantos formulários chegaram, quantos registros foram criados.</p>\n<h3>Estágio 4: rotina de observação</h3>\n<p>Depois de uma ou duas semanas estáveis, passe para uma conferência semanal rápida. O objetivo é ter um hábito, e não esperar o cliente reclamar para descobrir que parou.</p>\n<h2>O botão de parada</h2>\n<p>Antes de ligar, descubra onde fica a opção de desativar o fluxo e anote na ficha de documentação. Quem estiver de plantão precisa saber pausar sem pedir ajuda. É melhor pausar e investigar do que deixar rodando com erro.</p>\n<h2>Casos para testar sempre</h2>\n<table>\n<thead><tr><th>Caso</th><th>O que verificar</th></tr></thead>\n<tbody>\n<tr><td>Dados normais</td><td>O resultado é o esperado</td></tr>\n<tr><td>Campo vazio</td><td>O fluxo para e avisa, sem enviar lixo</td></tr>\n<tr><td>Texto muito longo</td><td>Nada é cortado ou quebra o formato</td></tr>\n<tr><td>Acento e caracteres especiais</td><td>Os nomes aparecem corretos na planilha e no e-mail</td></tr>\n<tr><td>Dois envios iguais</td><td>Não há duplicidade</td></tr>\n<tr><td>Volume</td><td>Se chegarem dez de uma vez, todos são tratados</td></tr>\n<tr><td>Serviço fora do ar</td><td>Você recebe um aviso</td></tr>\n</tbody>\n</table>\n<div class=\"exemplo\">\n<p>Cenário hipotético: uma loja liga o fluxo de formulário para planilha. No estágio 2, ao rodar com dados reais por três dias, percebe que clientes digitam o telefone em formatos muito diferentes. Antes de ligar o envio ao cliente, ajusta o formulário para aceitar só números e adiciona uma limpeza no fluxo. O problema foi descoberto sem que nenhum cliente fosse afetado.</p>\n</div>\n<h2>Peça a opinião de quem usa</h2>\n<p>Depois dos primeiros dias, converse com as pessoas que recebem o resultado do fluxo: a equipe que vê os avisos, a recepção que consulta a planilha. Pergunte se as informações chegam claras, se falta algum dado e se há avisos demais. Um fluxo tecnicamente correto, que a equipe ignora porque é confuso, não resolveu o problema. Ajuste o texto dos avisos e a organização da planilha com base nessas conversas.</p>\n<h2>Cuidado com o excesso de avisos</h2>\n<p>Se o fluxo avisa a equipe sobre tudo, em pouco tempo ninguém lê mais nada. Reserve os avisos para o que exige ação e use resumos diários para o resto. Um aviso só é útil quando as pessoas confiam que ele merece atenção.</p>\n<h2>Registre o que aprendeu</h2>\n<p>Depois de cada fluxo, escreva em três linhas: o que funcionou, o que surpreendeu, o que você faria diferente. Esse diário curto acelera os próximos fluxos mais do que qualquer tutorial.</p>\n<div class=\"callout\"><p><strong>Não ligue na sexta à tarde.</strong> Ligue em um dia em que você possa acompanhar nas próximas horas e nos dias seguintes.</p></div>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Pegue o fluxo que você montou nas aulas anteriores.</li>\n<li>Escreva os quatro estágios com datas previstas.</li>\n<li>Monte sua tabela de casos de teste e execute todos com dados falsos.</li>\n<li>Preencha a ficha de documentação do fluxo e descubra onde fica o botão de pausa.</li>\n</ol></div>"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "No fluxo de lembretes, o que impede o envio do mesmo lembrete várias vezes?",
+          "alternativas": [
+            "Rodar o fluxo só uma vez por mês",
+            "Desligar o fluxo todo dia",
+            "Um texto de lembrete mais curto",
+            "A condição \"ainda não enviado\" e a marcação da linha logo após o envio"
+          ],
+          "correta": 3,
+          "explicacao": "A coluna de controle é a trava. Sem ela, um fluxo que roda duas vezes reenvia a mensagem."
+        },
+        {
+          "pergunta": "Você vai ligar um fluxo que envia e-mails a clientes. Qual é o melhor primeiro teste?",
+          "alternativas": [
+            "Enviar para uma amostra de clientes reais",
+            "Usar dados e e-mails seus, forçando também os casos de erro",
+            "Ligar direto e corrigir se alguém reclamar",
+            "Testar só o caminho feliz"
+          ],
+          "correta": 1,
+          "explicacao": "Teste com dados falsos e force os ramos de erro. Cliente real nunca deve ser a cobaia."
+        },
+        {
+          "pergunta": "O fluxo de e-mail para registro está processando propagandas. Qual a causa mais provável?",
+          "alternativas": [
+            "A planilha está cheia",
+            "O e-mail está desatualizado",
+            "O filtro do gatilho está amplo demais",
+            "O fluxo foi ligado numa segunda-feira"
+          ],
+          "correta": 2,
+          "explicacao": "O filtro do gatilho decide quais e-mails entram. Combine remetente, assunto e pasta para restringir."
+        },
+        {
+          "pergunta": "Qual abordagem é mais segura para cobrança de clientes em atraso?",
+          "alternativas": [
+            "O fluxo monta a lista e uma pessoa decide e envia",
+            "Envio automático a todos da lista",
+            "Enviar por todos os canais ao mesmo tempo",
+            "Não registrar nada"
+          ],
+          "correta": 0,
+          "explicacao": "Cobrança é sensível e um erro tem custo alto. Manter aprovação humana preserva a relação com o cliente."
+        }
+      ]
+    },
+    {
+      "titulo": "Colocando IA no fluxo",
+      "descricao": "Use a IA como um passo do fluxo para classificar pedidos, extrair dados de textos, resumir e preparar rascunhos, sempre com validação e revisão humana.",
+      "aulas": [
+        {
+          "slug": "onde-a-ia-entra-no-fluxo",
+          "titulo": "Onde a IA entra no fluxo (e onde não deve entrar)",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: regra fixa não entende texto livre</h2>\n<p>Os fluxos do módulo 3 funcionam bem quando os dados são organizados: campos de formulário, colunas de planilha. Mas boa parte do trabalho real chega em texto livre: e-mails escritos de qualquer jeito, mensagens de clientes, descrições de problemas. Uma regra do tipo \"se o assunto tiver a palavra pedido\" falha quando o cliente escreve \"queria encomendar\".</p>\n<p>É aí que a IA ajuda: ela lê texto livre e devolve algo estruturado que o fluxo consegue usar. Neste módulo, você a trata como mais um passo do fluxo, nem mais nem menos.</p>\n<h2>O que um passo de IA faz bem</h2>\n<ul>\n<li><strong>Classificar:</strong> decidir a que categoria um texto pertence (pedido, dúvida, reclamação).</li>\n<li><strong>Extrair:</strong> tirar de um texto informações específicas (nome, data, itens, valor).</li>\n<li><strong>Resumir:</strong> condensar um texto longo em poucas linhas.</li>\n<li><strong>Rascunhar:</strong> escrever uma primeira versão de resposta para uma pessoa revisar.</li>\n<li><strong>Padronizar:</strong> reescrever dados bagunçados em formato único.</li>\n</ul>\n<h2>O que um passo de IA faz mal</h2>\n<ul>\n<li><strong>Contas e fatos exatos:</strong> a IA pode errar cálculo e inventar informação com aparência de certeza. Cálculo é com a planilha.</li>\n<li><strong>Decisões com consequência:</strong> aprovar crédito, cancelar contrato, diagnosticar.</li>\n<li><strong>Informação que não está no texto:</strong> se o dado não foi fornecido, ela pode completar com algo plausível e errado.</li>\n</ul>\n<h2>Como o passo de IA se encaixa</h2>\n<p>Na ferramenta, procure o módulo ou nó de IA (muitas plataformas trazem integrações com os principais serviços de IA, ou você usa uma chave de acesso do serviço escolhido). O passo recebe um texto e as instruções (o prompt) e devolve uma resposta. O fluxo usa essa resposta no passo seguinte.</p>\n<table>\n<thead><tr><th>Posição</th><th>Passo</th><th>Observação</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Gatilho</td><td>Chega e-mail ou mensagem</td></tr>\n<tr><td>2</td><td>Limpeza</td><td>Remover assinatura, histórico e dados desnecessários</td></tr>\n<tr><td>3</td><td>Passo de IA</td><td>Classificar, extrair ou resumir</td></tr>\n<tr><td>4</td><td>Validação</td><td>A resposta tem o formato esperado e valores aceitáveis?</td></tr>\n<tr><td>5</td><td>Condição</td><td>Caminho conforme a classificação ou a confiança</td></tr>\n<tr><td>6</td><td>Ação</td><td>Registrar, avisar ou preparar rascunho</td></tr>\n<tr><td>7</td><td>Aprovação humana</td><td>Quando o resultado vai a cliente ou envolve dinheiro</td></tr>\n</tbody>\n</table>\n<h2>A regra de ouro: IA sugere, regra e pessoa decidem</h2>\n<p>Em um fluxo bem desenhado, a IA transforma texto em dado e o resto do fluxo, que é determinístico, decide o que fazer. O resultado da IA nunca vai direto para uma ação irreversível. Passa antes por validação e, quando necessário, por um humano.</p>\n<div class=\"callout\"><p><strong>Privacidade primeiro:</strong> o texto que você manda para um passo de IA sai do seu ambiente e vai para um serviço de terceiros. Não envie dado pessoal de cliente, documentos, senhas ou segredos da empresa sem antes ler a política de privacidade e de retenção de dados da ferramenta e avaliar se é permitido. Quando possível, remova ou substitua nomes e números antes (por exemplo, trocando por \"CLIENTE-1\"). Retomamos isso no módulo 5.</p></div>\n<div class=\"exemplo\">\n<p>Cenário hipotético: uma loja recebe mensagens por e-mail. Antes, uma pessoa lia tudo para separar pedidos, dúvidas e reclamações. Agora o fluxo passa o texto por um passo de IA que devolve a categoria. Pedidos vão para a planilha de pedidos, dúvidas para a fila de atendimento e reclamações geram um aviso imediato ao responsável. A IA apenas rotula. Quem responde é uma pessoa.</p>\n</div>\n<h2>Por onde começar</h2>\n<p>Comece pelo caso mais seguro: classificar ou resumir internamente, onde o resultado vai para a equipe e não direto ao cliente. Erro de classificação é barato: alguém olha e corrige.</p>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Volte à sua lista de candidatas e marque as que envolvem texto livre.</li>\n<li>Para cada uma, escreva qual função da IA se aplicaria (classificar, extrair, resumir, rascunhar).</li>\n<li>Escreva o que aconteceria se a IA errasse e quem perceberia.</li>\n<li>Escolha o caso mais seguro para começar o módulo.</li>\n</ol></div>"
+        },
+        {
+          "slug": "classificar-pedidos-com-ia",
+          "titulo": "Classificar mensagens e pedidos com um passo de IA",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: triagem manual toma o dia</h2>\n<p>Quem atende o e-mail geral da empresa passa boa parte do tempo apenas decidindo para onde cada mensagem vai. Orçamento é com um colega, segunda via de boleto com o financeiro, reclamação com a gerência. Essa triagem é uma tarefa de classificação, e é um dos usos mais seguros de IA num fluxo.</p>\n<h2>O prompt de um passo automático é diferente</h2>\n<p>Quando você conversa com uma IA, pode corrigir na resposta seguinte. Dentro de um fluxo não há conversa: o prompt precisa funcionar sozinho, sempre, para mensagens que você ainda nem viu. Por isso ele precisa de cinco ingredientes:</p>\n<ol>\n<li><strong>Papel e tarefa:</strong> o que a IA é e o que faz.</li>\n<li><strong>Categorias fechadas:</strong> uma lista exata de opções permitidas.</li>\n<li><strong>Critérios:</strong> como diferenciar categorias parecidas.</li>\n<li><strong>Saída rígida:</strong> o formato exato da resposta, sem texto extra.</li>\n<li><strong>Saída para a dúvida:</strong> uma categoria \"OUTRO\" ou \"INCERTO\" para o que não se encaixa.</li>\n</ol>\n<h2>Exemplo completo</h2>\n<div class=\"exemplo\">\n<p>Prompt hipotético para a triagem de uma distribuidora fictícia:</p>\n<pre>Você classifica mensagens recebidas por uma distribuidora.\nLeia a mensagem entre as marcações e escolha UMA categoria.\n\nCategorias permitidas:\nPEDIDO: o cliente quer comprar ou encomendar produtos.\nORCAMENTO: o cliente pede preço ou condição, sem fechar compra.\nSEGUNDA_VIA: o cliente pede boleto, nota fiscal ou comprovante.\nRECLAMACAO: o cliente relata problema, atraso ou insatisfação.\nOUTRO: nada acima se aplica, ou a mensagem é ambígua.\n\nRegras:\n- Se houver pedido e reclamação na mesma mensagem, escolha RECLAMACAO.\n- Na dúvida entre duas categorias, escolha OUTRO.\n- Não invente informação. Use só o que está na mensagem.\n\nResponda somente com este formato JSON, sem comentários:\n{\"categoria\": \"...\", \"motivo\": \"uma frase curta\"}\n\nMENSAGEM:\n\"\"\"\n{{texto do e-mail}}\n\"\"\"</pre>\n<p>O trecho entre chaves duplas é onde a ferramenta insere o texto do e-mail recebido. Procure, no passo de IA, a opção de inserir campos dos passos anteriores.</p>\n<p>Resposta esperada para uma mensagem que diz \"Boa tarde, preciso repor 20 caixas do produto X até sexta\":</p>\n<pre>{\"categoria\": \"PEDIDO\", \"motivo\": \"Cliente pede reposição de 20 caixas com prazo.\"}</pre>\n</div>\n<h2>Por que cada parte importa</h2>\n<ul>\n<li><strong>Categorias fechadas</strong> permitem que o fluxo use a resposta numa condição. Sem lista, a IA pode devolver \"solicitação de compra\" um dia e \"pedido de venda\" no outro, e a condição quebra.</li>\n<li><strong>A regra de prioridade</strong> (reclamação vence) reflete uma decisão de negócio sua. Sem ela, a IA decide aleatoriamente.</li>\n<li><strong>Formato JSON</strong> deixa a resposta previsível para o fluxo ler. Procure, na ferramenta, opções de \"interpretar JSON\".</li>\n<li><strong>A categoria OUTRO</strong> dá uma saída honesta para o que a IA não sabe. Todo OUTRO vai para uma pessoa.</li>\n<li><strong>O campo motivo</strong> ajuda você a auditar: ao ler o motivo, entende por que a IA escolheu aquela categoria.</li>\n</ul>\n<h2>Como testar o classificador</h2>\n<p>Antes de ligar, monte uma lista de vinte mensagens reais ou realistas (sem dado pessoal), com a categoria que um humano escolheria. Rode o prompt em cada uma e conte os acertos. Estude os erros: normalmente são categorias mal definidas, e a correção está em ajustar os critérios do prompt. Repita até estar satisfeito.</p>\n<h2>O que o fluxo faz com o resultado</h2>\n<table>\n<thead><tr><th>Categoria</th><th>Ação do fluxo</th></tr></thead>\n<tbody>\n<tr><td>PEDIDO</td><td>Adicionar na planilha de pedidos e avisar o setor de vendas</td></tr>\n<tr><td>ORCAMENTO</td><td>Adicionar na fila de orçamentos</td></tr>\n<tr><td>SEGUNDA_VIA</td><td>Encaminhar ao financeiro</td></tr>\n<tr><td>RECLAMACAO</td><td>Avisar imediatamente o responsável</td></tr>\n<tr><td>OUTRO ou resposta fora do padrão</td><td>Enviar para triagem manual</td></tr>\n</tbody>\n</table>\n<div class=\"callout\"><p><strong>Sem dado pessoal desnecessário:</strong> o classificador só precisa do texto da mensagem. Remova assinaturas, telefones e documentos antes de enviar ao passo de IA sempre que der.</p></div>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Defina de três a cinco categorias para as mensagens da sua empresa, com uma frase de critério cada.</li>\n<li>Escreva o prompt com os cinco ingredientes.</li>\n<li>Monte um conjunto de teste com dez mensagens inventadas, sem dado de cliente real, e rode manualmente numa ferramenta de IA.</li>\n<li>Conte os acertos e ajuste os critérios até a maioria bater com a sua decisão.</li>\n</ol></div>",
+          "material": {
+            "titulo": "Biblioteca de prompts para etapas automáticas",
+            "conteudo": "BIBLIOTECA DE PROMPTS PARA ETAPAS AUTOMÁTICAS\nTroque o que está entre [colchetes] pelo seu caso. Onde aparece {{texto}}, a ferramenta insere o conteúdo do passo anterior.\nAVISO: antes de enviar qualquer texto a uma IA, remova dados pessoais desnecessários e confirme que a política da ferramenta permite o uso. Nunca inclua senhas ou segredos.\n\n1) CLASSIFICAR MENSAGENS\nVocê classifica mensagens recebidas por [tipo de empresa].\nEscolha UMA categoria entre: [CATEGORIA_1], [CATEGORIA_2], [CATEGORIA_3], OUTRO.\nCritérios: [CATEGORIA_1] = [quando]; [CATEGORIA_2] = [quando]; [CATEGORIA_3] = [quando].\nNa dúvida, escolha OUTRO. Não invente informação.\nResponda somente em JSON: {\"categoria\": \"...\", \"motivo\": \"uma frase curta\"}\nMENSAGEM:\n\"\"\"\n{{texto}}\n\"\"\"\n\n2) EXTRAIR DADOS DE UM E-MAIL\nExtraia do texto abaixo os campos: [cliente], [produto], [quantidade], [prazo].\nSe um campo não estiver no texto, use null. Não deduza nem complete.\nResponda somente em JSON: {\"cliente\": ..., \"produto\": ..., \"quantidade\": ..., \"prazo\": ...}\nTEXTO:\n\"\"\"\n{{texto}}\n\"\"\"\n\n3) RESUMIR PARA A EQUIPE\nResuma o texto em até [3] linhas para um colega que não leu a conversa.\nDestaque: o que o cliente quer, o prazo citado (se houver) e o que falta para responder.\nUse só o que está no texto. Se algo não estiver claro, escreva \"não informado\".\nTEXTO:\n\"\"\"\n{{texto}}\n\"\"\"\n\n4) RASCUNHO DE RESPOSTA (SEMPRE COM REVISÃO HUMANA)\nEscreva um rascunho curto e cordial de resposta ao cliente, em português do Brasil.\nUse apenas as informações do texto e da lista de fatos abaixo. Não prometa prazo, preço ou desconto.\nSe faltar informação, escreva [CONFIRMAR] no lugar.\nFATOS PERMITIDOS: [horário de funcionamento, endereço, política de troca...]\nMENSAGEM DO CLIENTE:\n\"\"\"\n{{texto}}\n\"\"\"\n\n5) PADRONIZAR DADOS BAGUNÇADOS\nReescreva o texto abaixo no formato: [nome em maiúsculas iniciais; telefone só com números; data como AAAA-MM-DD].\nSe não for possível, use null. Responda somente em JSON.\nTEXTO:\n\"\"\"\n{{texto}}\n\"\"\"\n\n6) CONFERÊNCIA DE CONFIANÇA\nDepois de responder, inclua o campo \"confianca\" com ALTA, MEDIA ou BAIXA.\nUse BAIXA se o texto for ambíguo, incompleto ou fora do que você foi instruído a tratar.\n(No fluxo, tudo que não for ALTA vai para revisão manual.)"
+          }
+        },
+        {
+          "slug": "extrair-dados-de-emails-e-notas",
+          "titulo": "Extrair dados de e-mails, mensagens e notas",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: digitar o que já está escrito</h2>\n<p>O cliente escreveu tudo no e-mail: quem é, o que quer, quantas unidades, para quando. Mesmo assim, alguém digita cada informação num sistema ou planilha. A extração com IA transforma texto livre em campos, prontos para o fluxo gravar. É o passo que faltava no fluxo 2 do módulo anterior, que só registrava o cabeçalho do e-mail.</p>\n<h2>As regras da boa extração</h2>\n<h3>1. Diga exatamente quais campos você quer</h3>\n<p>Nomeie cada campo e o formato esperado. \"Prazo\" pode ser data, \"em três dias\" ou \"urgente\". Defina: \"prazo em formato AAAA-MM-DD, ou null\".</p>\n<h3>2. Proíba a invenção</h3>\n<p>O maior risco da extração é a IA completar o que não está escrito. Escreva a regra de forma explícita: \"se o dado não estiver no texto, devolva null; nunca deduza\". Quando a IA chuta, o erro parece um dado válido e passa despercebido.</p>\n<h3>3. Peça a evidência</h3>\n<p>Para campos importantes, peça também o trecho do texto de onde a informação veio. Isso facilita a conferência: ao ver \"quantidade: 20 (trecho: 'preciso de 20 caixas')\", a pessoa valida em segundos.</p>\n<h3>4. Use formato rígido</h3>\n<p>Pedir JSON com chaves fixas permite ao fluxo mapear cada campo para uma coluna. Pessoas e fluxos têm necessidades diferentes: a pessoa lê frases, o fluxo precisa de campos.</p>\n<div class=\"exemplo\">\n<p>Prompt hipotético para extrair um pedido de e-mail:</p>\n<pre>Extraia os dados do pedido no texto entre as marcações.\nCampos: cliente, produto, quantidade (número inteiro),\nprazo (AAAA-MM-DD ou null), trecho_quantidade (cópia do trecho).\nRegras: se um campo não estiver explícito, use null.\nNão deduza nem some valores. Responda apenas em JSON.\n\nTEXTO:\n\"\"\"\nOi, aqui é da Mercearia Sol. Preciso repor 20 caixas de\nsabão em pó até o dia 15. Obrigado.\n\"\"\"</pre>\n<p>Resposta esperada, em linhas gerais:</p>\n<pre>{\"cliente\": \"Mercearia Sol\", \"produto\": \"sabão em pó\",\n \"quantidade\": 20, \"prazo\": null,\n \"trecho_quantidade\": \"20 caixas\"}</pre>\n<p>Note o prazo: o texto diz \"dia 15\", sem mês e ano. Um bom prompt devolve null em vez de adivinhar o mês, e o fluxo manda o caso para conferência. Se a regra não existisse, a IA poderia assumir o mês corrente e errar sem avisar.</p>\n</div>\n<h2>Notas fiscais e documentos</h2>\n<p>Extrair dados de notas e comprovantes é um uso comum, mas exige mais cuidado: eles trazem dados pessoais e financeiros. Antes de enviar o conteúdo a uma IA, avalie a política da ferramenta e, se possível, use apenas o necessário. Valores, datas e números de documentos extraídos por IA devem ser conferidos contra o documento original, principalmente se forem usados em contabilidade, impostos ou pagamentos.</p>\n<h2>Validação depois da extração</h2>\n<p>O que a IA devolve precisa passar por uma validação do fluxo:</p>\n<table>\n<thead><tr><th>Campo</th><th>Validação</th></tr></thead>\n<tbody>\n<tr><td>Quantidade</td><td>É número inteiro maior que zero e abaixo de um limite razoável</td></tr>\n<tr><td>Data</td><td>Tem o formato certo e não é anterior a hoje</td></tr>\n<tr><td>E-mail</td><td>Tem arroba e domínio</td></tr>\n<tr><td>Cliente</td><td>Existe no cadastro (quando houver cadastro)</td></tr>\n<tr><td>Qualquer campo null importante</td><td>Envia o caso para revisão humana</td></tr>\n</tbody>\n</table>\n<div class=\"callout\"><p><strong>Revisão por amostragem:</strong> mesmo com validações, confira periodicamente uma amostra de registros contra os textos originais. A IA pode ter uma semana pior sem avisar.</p></div>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Escolha um tipo de mensagem ou documento de onde você digita dados com frequência.</li>\n<li>Liste os campos que quer extrair e o formato de cada um.</li>\n<li>Escreva o prompt com regra de null, evidência e formato rígido.</li>\n<li>Teste com três textos de exemplo inventados, um deles com informação faltando de propósito, e confira se a IA devolveu null.</li>\n</ol></div>"
+        },
+        {
+          "slug": "resumir-rascunhar-e-validar-a-saida",
+          "titulo": "Resumir, gerar rascunho e validar a saída antes de usar",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: o texto da IA parece bom, mas pode estar errado</h2>\n<p>Resumos e rascunhos são os usos mais populares de IA, e também os que mais enganam, porque o texto sai fluente mesmo quando está errado. Esta aula fecha o módulo ensinando duas coisas: como usar a IA para resumir e rascunhar dentro do fluxo e como montar uma camada de validação que impede que um erro chegue ao cliente.</p>\n<h2>Resumir para a equipe</h2>\n<p>Resumo interno é de baixo risco e alto valor. Exemplos: resumir um e-mail longo em três linhas para o atendente, condensar o histórico de uma conversa antes de uma reunião, listar pendências de um texto. Peça sempre que o resumo informe o que está faltando, e não só o que está presente.</p>\n<div class=\"exemplo\">\n<pre>Resuma o texto abaixo em até 3 linhas para um atendente\nque não leu a conversa. Inclua:\n1) o que o cliente quer;\n2) prazo citado, se houver;\n3) o que falta para responder.\nUse só o que está no texto. Se algo não estiver claro,\nescreva \"não informado\".\n\nTEXTO:\n\"\"\"\n{{texto}}\n\"\"\"</pre>\n</div>\n<h2>Rascunho para revisão humana</h2>\n<p>Rascunhos de resposta ao cliente podem poupar muito tempo, desde que sigam três regras: (1) são sempre rascunho, nunca envio automático; (2) usam só fatos que você forneceu no prompt; (3) marcam com [CONFIRMAR] o que a IA não sabe. Assim o fluxo prepara a resposta, a pessoa confere e envia.</p>\n<p>Como entregar o rascunho para revisão: o fluxo pode salvar o texto como rascunho na caixa de e-mail ou enviá-lo à equipe junto com a mensagem original. O ponto é que a decisão de enviar é humana.</p>\n<h2>A camada de validação em três níveis</h2>\n<h3>Nível 1: formato</h3>\n<p>A resposta veio no formato pedido? Se você pediu JSON e veio texto solto, o fluxo desvia para o ramo de erro. Faça isso antes de qualquer outro passo.</p>\n<h3>Nível 2: regras de negócio</h3>\n<p>Os valores fazem sentido? A categoria está na lista permitida? O prazo está no futuro? A quantidade está abaixo do limite? Essas regras são determinísticas e baratas: faça o fluxo conferi-las sempre.</p>\n<h3>Nível 3: revisão humana</h3>\n<p>O que vai ao cliente, mexe com dinheiro ou tem baixa confiança passa por uma pessoa. Defina quais casos exigem isso, e por escrito. Um bom critério: tudo que sai da empresa passa por aprovação até você ter motivos sólidos, medidos, para relaxar a regra em casos específicos.</p>\n<table>\n<thead><tr><th>Situação</th><th>Tratamento</th></tr></thead>\n<tbody>\n<tr><td>Resumo interno</td><td>Validação de formato e amostragem periódica</td></tr>\n<tr><td>Classificação interna</td><td>Validação de categoria e revisão de OUTRO</td></tr>\n<tr><td>Extração para registro</td><td>Validação de campos e conferência de null</td></tr>\n<tr><td>Rascunho para cliente</td><td>Aprovação humana sempre</td></tr>\n<tr><td>Qualquer dado financeiro</td><td>Conferência contra o documento original</td></tr>\n</tbody>\n</table>\n<h2>Sinais de que a IA está errando</h2>\n<ul>\n<li>Respostas que citam informação que não estava no texto de origem.</li>\n<li>Valores arredondados ou números que não batem com o original.</li>\n<li>Tom diferente do da empresa.</li>\n<li>Mudança súbita no padrão das respostas (por exemplo, o formato começa a falhar).</li>\n</ul>\n<div class=\"callout\"><p><strong>Cuidado com decisões automatizadas:</strong> a LGPD, no art. 20, dá ao titular o direito de solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado que afetem seus interesses. Manter uma pessoa no circuito é também boa prática jurídica. Veja o módulo 5.</p></div>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Escreva um prompt de resumo para algum texto que sua equipe lê com frequência.</li>\n<li>Escreva um prompt de rascunho com a lista de fatos permitidos da sua empresa e a marcação [CONFIRMAR].</li>\n<li>Monte a camada de validação em três níveis para um dos seus fluxos.</li>\n<li>Defina por escrito quais casos exigem aprovação humana antes do envio.</li>\n</ol></div>"
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "Qual é o papel mais seguro da IA dentro de um fluxo?",
+          "alternativas": [
+            "Transformar texto livre em dado, com regras e pessoas decidindo depois",
+            "Decidir sozinha e executar ações irreversíveis",
+            "Fazer cálculos financeiros exatos",
+            "Substituir a validação do fluxo"
+          ],
+          "correta": 0,
+          "explicacao": "A IA lê texto livre e devolve algo estruturado. As regras do fluxo e as pessoas decidem. Cálculo exato fica com a planilha."
+        },
+        {
+          "pergunta": "Por que um prompt de classificação deve ter uma categoria OUTRO?",
+          "alternativas": [
+            "Para a IA gastar menos texto",
+            "Para evitar o formato JSON",
+            "Para dar uma saída honesta ao que não se encaixa e enviar para uma pessoa",
+            "Para aumentar o número de categorias"
+          ],
+          "correta": 2,
+          "explicacao": "Sem uma saída para a dúvida, a IA é forçada a escolher uma categoria errada. OUTRO encaminha o caso a um humano."
+        },
+        {
+          "pergunta": "O e-mail diz \"preciso até o dia 15\", sem mês. Qual deve ser o comportamento do extrator?",
+          "alternativas": [
+            "Assumir o mês atual",
+            "Devolver null no prazo e mandar o caso para conferência",
+            "Inventar uma data razoável",
+            "Ignorar o e-mail"
+          ],
+          "correta": 1,
+          "explicacao": "Se o dado não está explícito, o correto é null. Chutar gera um erro com aparência de dado válido."
+        },
+        {
+          "pergunta": "Qual situação exige aprovação humana antes do envio?",
+          "alternativas": [
+            "Resumo para uso interno da equipe",
+            "Registro de data em uma planilha",
+            "Classificação de mensagens por categoria",
+            "Rascunho de resposta que vai ao cliente"
+          ],
+          "correta": 3,
+          "explicacao": "O que sai da empresa para o cliente precisa de revisão. Os demais casos são internos e de baixo risco."
+        }
+      ]
+    },
+    {
+      "titulo": "Rodar com segurança",
+      "descricao": "Registro de execuções, tratamento de erro, dono do fluxo, cuidados com a LGPD e o momento certo de chamar um desenvolvedor.",
+      "aulas": [
+        {
+          "slug": "logs-erros-e-avisos",
+          "titulo": "Logs, tratamento de erro e avisos: saber quando algo quebrou",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: o fluxo para e ninguém percebe</h2>\n<p>A pior falha de uma automação não é a que dá erro. É a que para em silêncio. O formulário continua chegando, mas o fluxo não registra nada. O lembrete deixa de sair e ninguém repara até um paciente faltar. Como o trabalho deixou de ser feito por uma pessoa, a empresa perde o alarme natural. Você precisa construí-lo.</p>\n<h2>Três ferramentas contra o silêncio</h2>\n<h3>1. Histórico de execuções</h3>\n<p>Toda plataforma de automação guarda o histórico: cada vez que o fluxo rodou, se terminou bem ou com erro e o que passou em cada passo. Procure a seção de execuções, de histórico ou de logs. Aprenda a abrir uma execução com erro e a ver em qual passo ela parou e qual foi a mensagem.</p>\n<h3>2. Aviso de erro</h3>\n<p>Configure o fluxo (ou a conta) para avisar uma pessoa quando uma execução falhar. Muitas plataformas permitem criar um caminho de erro ou um fluxo separado que dispara quando algo dá errado. A mensagem de aviso deve dizer: qual fluxo, quando, qual passo e um link para a execução.</p>\n<h3>3. Registro próprio</h3>\n<p>Além do histórico da plataforma, grave uma linha numa planilha de controle a cada execução relevante: data, resultado e identificador do item. Esse registro é seu, fica fora da ferramenta e serve de prova caso você troque de plataforma ou o histórico seja apagado.</p>\n<div class=\"callout\"><p><strong>Cuidado com o conteúdo do log:</strong> históricos guardam os dados que passaram pelo fluxo, inclusive dados pessoais. Verifique por quanto tempo a ferramenta retém esse histórico e quem pode ler. Registros próprios devem conter só o necessário (um identificador, não o texto completo).</p></div>\n<h2>Tipos de erro e o que fazer</h2>\n<table>\n<thead><tr><th>Tipo de erro</th><th>Exemplo</th><th>Tratamento</th></tr></thead>\n<tbody>\n<tr><td>Dado inválido</td><td>E-mail sem arroba, campo vazio</td><td>Ramo de validação: pula o item e avisa a equipe</td></tr>\n<tr><td>Falha temporária</td><td>Serviço fora do ar por alguns minutos</td><td>Tentar de novo algumas vezes, com intervalo</td></tr>\n<tr><td>Autorização vencida</td><td>A conexão com o e-mail expirou</td><td>Avisar o dono do fluxo para reconectar</td></tr>\n<tr><td>Mudança na origem</td><td>Alguém renomeou uma coluna da planilha</td><td>Avisar e pausar; ajustar o mapeamento</td></tr>\n<tr><td>Resposta de IA fora do padrão</td><td>Veio texto em vez de JSON</td><td>Desviar o item para revisão manual</td></tr>\n<tr><td>Limite do serviço atingido</td><td>Muitos envios em pouco tempo</td><td>Espaçar execuções e avisar</td></tr>\n</tbody>\n</table>\n<h2>Repetir ou parar?</h2>\n<p>Tentar de novo resolve falhas temporárias, mas é perigoso em ações que não podem se repetir, como enviar e-mail a cliente. Para esses casos, garanta que o passo seja seguro de repetir (por exemplo, conferindo a coluna \"enviado\" antes) ou prefira parar e avisar. Pergunte sempre: \"se isso rodar duas vezes, o que acontece?\".</p>\n<h2>O batimento: aviso de que está vivo</h2>\n<p>Para fluxos que deveriam rodar todo dia, crie uma conferência que avisa se nada rodou. Pode ser algo simples: um segundo fluxo, às 18h, que confere na planilha de controle se existe registro de hoje e, se não houver, avisa o dono. É o equivalente a um alarme de ausência.</p>\n<div class=\"exemplo\">\n<p>Cenário hipotético de uma clínica: o fluxo de lembretes roda todo dia às 17h. Um segundo fluxo, às 17h30, verifica a planilha de controle. Se não encontrar o registro \"lembretes de hoje\", envia um e-mail à recepção: \"O lembrete automático de hoje não rodou. Envie manualmente e avise o responsável\". A clínica fictícia passa a descobrir a falha no mesmo dia, e não quando o paciente faltar.</p>\n</div>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>No seu fluxo, descubra onde fica o histórico de execuções e abra uma execução com atenção.</li>\n<li>Provoque um erro de propósito (por exemplo, enviando um dado inválido) e veja o que aparece.</li>\n<li>Configure um aviso de erro por e-mail para o dono do fluxo.</li>\n<li>Responda: \"se esse passo rodar duas vezes, o que acontece?\" e anote a defesa.</li>\n</ol></div>"
+        },
+        {
+          "slug": "dono-do-fluxo-e-manutencao",
+          "titulo": "Dono do fluxo, acessos e manutenção",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: o fluxo que ninguém sabe que existe</h2>\n<p>Um colaborador cria um fluxo bem-intencionado, depois muda de função ou sai da empresa. O fluxo continua rodando com a conta pessoal dele, com acesso a e-mails e planilhas. Ninguém sabe o que ele faz, o que acontece se for desligado, nem como alterá-lo. Fluxos sem dono são a principal fonte de problemas a médio prazo.</p>\n<h2>Cada fluxo precisa de um dono e de um substituto</h2>\n<p>O dono é a pessoa que responde por ele: recebe os avisos de erro, decide mudanças, confere o funcionamento periodicamente. O substituto sabe pausar o fluxo e entende o básico para cobrir férias e imprevistos. Anote os dois na ficha de documentação.</p>\n<h2>Acessos: o mínimo necessário</h2>\n<p>Um fluxo só deve ter acesso ao que precisa. Isso reduz o estrago se algo for mal configurado ou se alguém mal-intencionado conseguir entrar na conta da plataforma. Boas práticas:</p>\n<ul>\n<li>use contas da empresa, e não pessoais, para criar conexões;</li>\n<li>conecte apenas as pastas, planilhas e caixas de e-mail necessárias;</li>\n<li>ative a verificação em duas etapas na conta da plataforma de automação;</li>\n<li>revise quem tem acesso à plataforma sempre que alguém entra ou sai da equipe;</li>\n<li>nunca coloque senhas em planilhas, mensagens ou dentro do desenho do fluxo; use o cofre de credenciais da ferramenta, procurando a opção de conexões ou credenciais.</li>\n</ul>\n<h2>A rotina de manutenção</h2>\n<table>\n<thead><tr><th>Frequência</th><th>O que fazer</th></tr></thead>\n<tbody>\n<tr><td>Semanal</td><td>Olhar o histórico de execuções e a planilha de controle; conferir se há avisos de erro pendentes</td></tr>\n<tr><td>Mensal</td><td>Conferir uma amostra de resultados contra a origem; medir a métrica definida no módulo 1</td></tr>\n<tr><td>A cada mudança no processo</td><td>Revisar o fluxo antes de a mudança entrar em vigor</td></tr>\n<tr><td>Trimestral</td><td>Revisar acessos, conexões e a lista de fluxos: ainda são necessários?</td></tr>\n<tr><td>Quando alguém sai</td><td>Trocar donos, revogar acessos e reconectar o que dependia da conta dele</td></tr>\n</tbody>\n</table>\n<h2>O inventário de fluxos</h2>\n<p>Mantenha uma planilha simples listando todos os fluxos: nome, dono, o que faz, quais serviços conecta, se trata dado pessoal e data da última revisão. Esse inventário responde, em segundos, a perguntas que sem ele consumiriam dias: \"quais fluxos usam o e-mail do financeiro?\".</p>\n<h2>Mudanças com controle</h2>\n<p>Antes de alterar um fluxo que está no ar, duplique-o, mexa na cópia, teste com dados falsos e só depois troque. Anote na ficha o que mudou, quando e por quê. Procure a opção de duplicar ou de versões na plataforma.</p>\n<h2>Quando desligar</h2>\n<p>Um fluxo que não serve mais deve ser desligado e removido, com as conexões revogadas. Fluxo esquecido rodando é risco sem benefício. Se não tiver certeza, pause primeiro e veja se alguém sente falta.</p>\n<div class=\"exemplo\">\n<p>Cenário hipotético de um escritório: três fluxos, criados por pessoas diferentes. O inventário revela que dois usam a conta de e-mail pessoal de uma ex-estagiária. A equipe reconecta ambos a uma conta da empresa, atualiza os donos e revoga o acesso antigo. Nada quebrou, porque o problema foi achado antes de a conta ser desativada.</p>\n</div>\n<div class=\"callout\"><p><strong>Regra de ouro:</strong> se somente uma pessoa sabe como um fluxo funciona, ele é um risco para a empresa. Documente.</p></div>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Crie o inventário de fluxos com as colunas sugeridas e preencha para o que já existe.</li>\n<li>Defina dono e substituto para cada um.</li>\n<li>Verifique em que conta cada conexão foi criada e anote as que são pessoais.</li>\n<li>Ative a verificação em duas etapas na conta da plataforma, se ainda não estiver ativa.</li>\n</ol></div>"
+        },
+        {
+          "slug": "lgpd-e-dados-de-cliente",
+          "titulo": "LGPD e dados de cliente em automações e passos de IA",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: o dado de cliente passa por muitos lugares</h2>\n<p>Um fluxo típico pega dados de um formulário, grava numa planilha, envia por e-mail e, às vezes, passa por um serviço de IA. Cada parada é um tratamento de dado pessoal, e a empresa responde por ele. Esta aula não substitui um advogado, e não dá aconselhamento jurídico. Ela apresenta os pontos da Lei Geral de Proteção de Dados (Lei 13.709/2018) mais relevantes para automações, para você saber quando perguntar.</p>\n<h2>Dado pessoal: o que é</h2>\n<p>É qualquer informação relacionada a uma pessoa natural identificada ou identificável: nome, telefone, e-mail, CPF, endereço, dados de consulta. Alguns dados têm tratamento mais rigoroso, como os de saúde, que a lei classifica como dado pessoal sensível (art. 5º, II e art. 11). Clínicas e consultórios devem redobrar a atenção.</p>\n<h2>Princípios que se aplicam diretamente</h2>\n<p>O art. 6º lista os princípios do tratamento. Três são centrais em automação:</p>\n<ul>\n<li><strong>Finalidade:</strong> use o dado só para o propósito informado ao titular. Um e-mail coletado para confirmar pedido não deve virar lista de propaganda sem base apropriada.</li>\n<li><strong>Necessidade:</strong> trate o mínimo necessário. Se o fluxo não precisa do CPF, não o carregue.</li>\n<li><strong>Segurança:</strong> adote medidas técnicas e administrativas para proteger os dados, o que inclui acessos, senhas e contas separadas.</li>\n</ul>\n<h2>Base legal</h2>\n<p>O tratamento precisa de uma hipótese legal prevista, como o art. 7º (por exemplo, execução de contrato, cumprimento de obrigação legal, consentimento, legítimo interesse). Qual hipótese se aplica a cada caso é uma análise que deve ser feita com apoio jurídico, mas você pode, desde já, listar para cada fluxo \"que dados trata e para quê\".</p>\n<h2>Direitos do titular e decisões automatizadas</h2>\n<p>O art. 18 garante ao titular direitos como confirmação do tratamento, acesso, correção e eliminação de dados em certas hipóteses. Seu fluxo precisa permitir que você encontre e corrija ou apague os dados de uma pessoa: dados espalhados em cinco planilhas e três caixas de e-mail dificultam isso. O art. 20 prevê que o titular pode solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado que afetem seus interesses. Manter humano no circuito nas decisões relevantes é a defesa prática.</p>\n<h2>Registro e incidentes</h2>\n<p>O art. 37 prevê que o controlador e o operador mantenham registro das operações de tratamento. Sua ficha de documentação e o inventário de fluxos ajudam nisso. Os arts. 46 a 48 tratam de segurança e de comunicação de incidentes: se houver vazamento ou acesso indevido que possa causar risco ou dano relevante, há deveres de comunicação. Saiba a quem recorrer antes que aconteça.</p>\n<h2>Passos de IA e serviços de terceiros</h2>\n<p>Ao enviar texto com dados pessoais a um serviço de IA, você está compartilhando o dado com um terceiro. Antes de fazê-lo, avalie:</p>\n<ol>\n<li>A política de privacidade e de retenção do serviço: os dados são guardados? Usados para treinar modelos?</li>\n<li>Se existe um tipo de conta ou configuração corporativa com garantias contratuais.</li>\n<li>Se é possível anonimizar antes: trocar nomes por \"CLIENTE-1\", remover telefones e documentos.</li>\n<li>Se o dado é sensível (saúde, por exemplo), caso em que o cuidado deve ser máximo e um parecer jurídico é aconselhável.</li>\n</ol>\n<div class=\"exemplo\">\n<p>Cenário hipotético: um escritório quer resumir e-mails de clientes com IA. Em vez de enviar o e-mail inteiro, o fluxo remove assinatura, telefone e documentos, troca o nome do remetente por \"CLIENTE\" e só então envia o texto ao passo de IA. O resumo volta, e o fluxo o anexa ao registro do cliente, que fica na planilha da empresa. Menos dado exposto, mesma utilidade.</p>\n</div>\n<div class=\"callout\"><p><strong>Nunca coloque senhas, chaves de acesso ou segredos da empresa</strong> em prompts, planilhas compartilhadas ou desenhos de fluxo. Use o cofre de credenciais da plataforma.</p></div>\n<h2>Checklist mínimo por fluxo</h2>\n<p>Para cada fluxo que trata dado pessoal, responda por escrito: que dados, para qual finalidade, quem acessa, onde ficam, por quanto tempo, e se algum terceiro (incluindo IA) os recebe. Em caso de dúvida real, consulte um advogado ou o encarregado de dados da empresa, se existir.</p>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Escolha um dos seus fluxos que trata dado pessoal.</li>\n<li>Responda as seis perguntas do checklist mínimo.</li>\n<li>Identifique um dado que o fluxo carrega sem precisar e remova-o.</li>\n<li>Se houver passo de IA, leia a política do serviço e anote o que descobriu sobre retenção e uso dos dados.</li>\n</ol></div>"
+        },
+        {
+          "slug": "quando-chamar-um-desenvolvedor",
+          "titulo": "Quando chamar um desenvolvedor e o plano dos próximos 30 dias",
+          "duracao": "30 min",
+          "conteudo": "<h2>O problema: a ferramenta no-code tem um teto</h2>\n<p>Ferramentas visuais resolvem muita coisa, mas não tudo. Há um ponto em que insistir sozinho vira perda de tempo ou de segurança. Saber reconhecer esse ponto é parte da maturidade em automação. Esta aula fecha o curso com sinais claros de quando pedir ajuda técnica, como se preparar para essa conversa e um plano de 30 dias para consolidar o que você aprendeu.</p>\n<h2>Sinais de que é hora de chamar um desenvolvedor</h2>\n<ol>\n<li><strong>O fluxo ficou enorme.</strong> Dezenas de passos e ramificações, difíceis de entender e testar. Um sistema próprio pode ser mais claro.</li>\n<li><strong>O volume cresceu.</strong> Milhares de execuções começam a esbarrar em limites e a exigir desempenho previsível.</li>\n<li><strong>A empresa depende do fluxo.</strong> Se uma falha para a operação ou afeta pagamentos, precisa de engenharia, testes e monitoramento mais robustos.</li>\n<li><strong>Há integração inexistente.</strong> O sistema que você usa não tem conexão pronta e exige trabalho com interfaces de programação (APIs).</li>\n<li><strong>Dados sensíveis em grande escala.</strong> Saúde, finanças ou volume grande de dados pessoais justificam apoio técnico e jurídico.</li>\n<li><strong>Você está montando gambiarras.</strong> Se cada novo ajuste exige truques para contornar a ferramenta, o desenho passou do limite.</li>\n</ol>\n<h2>Como se preparar para a conversa</h2>\n<p>Quem chega com a documentação em mãos economiza tempo e dinheiro. Leve:</p>\n<ul>\n<li>a ficha do fluxo atual e o desenho (módulo 1);</li>\n<li>a métrica: quanto tempo ou erro a automação resolve hoje;</li>\n<li>a lista de sistemas envolvidos e o que cada um permite integrar;</li>\n<li>os dados pessoais tratados e a finalidade;</li>\n<li>o que acontece se falhar e quão rápido precisa voltar;</li>\n<li>quem será o dono do fluxo depois.</li>\n</ul>\n<p>Pergunte ao profissional como a solução será mantida, documentada e testada, e quem terá acesso ao código e aos dados. Você não deve depender de uma única pessoa para entender o que roda no seu negócio.</p>\n<h2>O que não precisa de desenvolvedor</h2>\n<p>Muita gente chama alguém cedo demais para algo que se resolve com o que você aprendeu: formulários, registros, lembretes, triagem com IA e rascunhos para revisão. Comece pelo no-code e só suba de nível quando houver motivo concreto.</p>\n<h2>Plano dos próximos 30 dias</h2>\n<table>\n<thead><tr><th>Semana</th><th>Meta</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Ligar o primeiro fluxo em modo supervisionado, com documentação e aviso de erro</td></tr>\n<tr><td>2</td><td>Observar diariamente, corrigir arestas e definir a rotina de manutenção</td></tr>\n<tr><td>3</td><td>Medir a métrica e comparar com o valor inicial; decidir o segundo fluxo</td></tr>\n<tr><td>4</td><td>Adicionar um passo de IA interno (classificar ou resumir) com validação, e atualizar o inventário</td></tr>\n</tbody>\n</table>\n<div class=\"exemplo\">\n<p>Cenário hipotético: uma distribuidora automatizou o registro de pedidos e a triagem de e-mails. Com o tempo, passou a querer integrar o estoque, que não tem conexão pronta com a plataforma. A equipe chega ao desenvolvedor com o inventário, o fluxo desenhado e a métrica. A conversa é direta: o profissional entende o que já existe e orça apenas a parte que falta.</p>\n</div>\n<div class=\"callout\"><p><strong>Última lembrança:</strong> automação não elimina responsabilidade. Dono definido, revisão humana onde há cliente e dinheiro, e cuidado com dados pessoais são o que mantém o ganho sem trazer risco.</p></div>\n<div class=\"exercicio\"><h3>Exercício</h3>\n<ol>\n<li>Passe seus fluxos pelos seis sinais e anote se algum acendeu.</li>\n<li>Preencha, com a checklist \"antes de ligar a automação\", o fluxo mais importante da sua empresa.</li>\n<li>Escreva o plano de 30 dias com datas na sua agenda.</li>\n<li>Defina a métrica que você vai comparar no fim do mês e o valor de hoje.</li>\n</ol></div>",
+          "material": {
+            "titulo": "Checklist: antes de ligar a automação",
+            "conteudo": "CHECKLIST: ANTES DE LIGAR A AUTOMAÇÃO\n\nMarque cada item. Se algum ficar sem marca, não ligue ainda.\n\nDESENHO\n[ ] Tenho o desenho do fluxo em papel (quando, entra, faz, sai).\n[ ] Defini o que acontece se faltar dado e se o serviço falhar.\n[ ] Escolhi a menor versão útil para começar.\n\nTESTES\n[ ] Testei com dados falsos, nunca com clientes reais.\n[ ] Testei: caso normal, campo vazio, e-mail inválido, texto longo, acentos e envio duplicado.\n[ ] Rodei duas vezes seguidas e confirmei que nada é enviado em duplicidade.\n[ ] Fiz uma fase de \"só aviso para mim\" antes do envio real.\n\nPASSO DE IA (se houver)\n[ ] O prompt tem categorias fechadas, formato rígido e saída para a dúvida.\n[ ] Testei com pelo menos dez exemplos e conferi os acertos.\n[ ] Dado ausente vira null, não chute.\n[ ] A saída é validada (formato e valores) antes de qualquer ação.\n[ ] Tudo que vai a cliente passa por revisão humana.\n\nDADOS E LGPD\n[ ] Sei que dados pessoais o fluxo trata e para qual finalidade.\n[ ] O fluxo carrega só o necessário.\n[ ] Li a política de privacidade e retenção da ferramenta e do serviço de IA.\n[ ] Nenhuma senha ou segredo aparece em prompt, planilha ou desenho.\n[ ] Os acessos são os mínimos e a conta é da empresa.\n\nCONTROLE\n[ ] Tem dono e substituto definidos.\n[ ] A ficha de documentação está preenchida.\n[ ] Há aviso por e-mail quando a execução falha.\n[ ] Existe um registro próprio (planilha de controle).\n[ ] Sei onde pausar o fluxo e quem pode fazer isso.\n[ ] Está no inventário de fluxos.\n\nENTRADA NO AR\n[ ] Escolhi um dia em que posso acompanhar de perto.\n[ ] Defini a métrica e anotei o valor de antes.\n[ ] Marquei na agenda as conferências da primeira semana."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "pergunta": "O fluxo de lembretes parou há dois dias e ninguém notou. Qual defesa evitaria isso?",
+          "alternativas": [
+            "Rodar o fluxo com mais frequência",
+            "Um fluxo de conferência que avisa quando não há registro de execução do dia",
+            "Usar uma ferramenta diferente",
+            "Reduzir o texto do lembrete"
+          ],
+          "correta": 1,
+          "explicacao": "O batimento (conferência de que o fluxo rodou) cria o alarme que a pessoa fazendo o trabalho manual daria naturalmente."
+        },
+        {
+          "pergunta": "Um colaborador criou um fluxo com a conta pessoal e vai sair da empresa. O que fazer?",
+          "alternativas": [
+            "Esperar o fluxo quebrar",
+            "Apagar o fluxo sem avisar",
+            "Reconectar a uma conta da empresa, trocar dono e revogar o acesso antigo",
+            "Pedir a senha dele e guardar numa planilha"
+          ],
+          "correta": 2,
+          "explicacao": "Conexões em conta pessoal quebram quando a conta é desativada. O inventário e a troca de dono evitam interrupção e risco de acesso."
+        },
+        {
+          "pergunta": "Você quer resumir e-mails de clientes com IA. Qual é o cuidado mais adequado?",
+          "alternativas": [
+            "Enviar o e-mail inteiro, com todos os dados",
+            "Incluir a senha do sistema para contextualizar",
+            "Colar também os documentos do cliente para ajudar",
+            "Avaliar a política do serviço e remover ou anonimizar dados pessoais desnecessários antes"
+          ],
+          "correta": 3,
+          "explicacao": "Princípios de necessidade e segurança pedem o mínimo de dado e avaliação do terceiro antes do compartilhamento."
+        },
+        {
+          "pergunta": "O fluxo cresceu para dezenas de passos, afeta pagamentos e usa um sistema sem conexão pronta. O que fazer?",
+          "alternativas": [
+            "Chamar um desenvolvedor levando documentação, métrica e dados tratados",
+            "Continuar acrescentando passos",
+            "Desligar tudo e voltar ao papel",
+            "Esconder o fluxo da equipe"
+          ],
+          "correta": 0,
+          "explicacao": "São vários sinais de que passou do teto do no-code. Chegar com documentação reduz custo e risco da conversa técnica."
+        }
+      ]
+    }
+  ],
+  "quizFinal": [
+    {
+      "pergunta": "Você calculou que um processo consome 2 horas por mês e o fluxo levaria dois dias para montar. Qual a melhor decisão?",
+      "alternativas": [
+        "Montar mesmo assim, automação sempre compensa",
+        "Reavaliar: talvez simplificar o processo ou deixar como está",
+        "Montar o fluxo mais complexo possível",
+        "Contratar um desenvolvedor imediatamente"
+      ],
+      "correta": 1,
+      "explicacao": "A conta mostra que o ganho é pequeno diante do esforço. Decida com números, e considere simplificar antes de automatizar."
+    },
+    {
+      "pergunta": "Qual tarefa é a melhor candidata a primeira automação?",
+      "alternativas": [
+        "Decidir descontos em negociações",
+        "Responder a reclamações graves",
+        "Cancelar contratos de clientes inadimplentes",
+        "Copiar respostas de formulário para planilha e confirmar o recebimento"
+      ],
+      "correta": 3,
+      "explicacao": "Frequente, de regra clara, dados digitais e erro barato: os quatro critérios favorecem essa tarefa."
+    },
+    {
+      "pergunta": "Em \"quando chega e-mail de cliente cadastrado, salvar o anexo na pasta dele\", o que é a parte \"de cliente cadastrado\"?",
+      "alternativas": [
+        "Uma condição ou filtro",
+        "O gatilho",
+        "A ação final",
+        "O log"
+      ],
+      "correta": 0,
+      "explicacao": "É uma condição (filtro) que decide se o fluxo segue. O gatilho é a chegada do e-mail e a ação é salvar o anexo."
+    },
+    {
+      "pergunta": "Um fluxo recebe telefones em vários formatos e falha ao enviar mensagens. A melhor correção é:",
+      "alternativas": [
+        "Aceitar o erro como normal",
+        "Enviar mesmo assim para todos",
+        "Padronizar na entrada (campo numérico), limpar no fluxo e validar antes do envio",
+        "Trocar de plataforma"
+      ],
+      "correta": 2,
+      "explicacao": "Padronizar, limpar e validar resolve a causa: dados inconsistentes. Trocar de ferramenta não muda o problema."
+    },
+    {
+      "pergunta": "A empresa tem uma pessoa de TI e dados sensíveis de fornecedores. Qual critério de escolha de plataforma ganha peso?",
+      "alternativas": [
+        "O logotipo",
+        "O nome mais curto",
+        "A quantidade de memes na comunidade",
+        "Controle sobre onde ficam os dados e possibilidade de hospedagem própria"
+      ],
+      "correta": 3,
+      "explicacao": "Com apoio técnico e dados sensíveis, controle sobre dados e hospedagem tem peso, assumindo o custo de manutenção."
+    },
+    {
+      "pergunta": "O fluxo envia lembretes e, por falha, rodou duas vezes. O que impede duplicidade?",
+      "alternativas": [
+        "Enviar com texto diferente na segunda vez",
+        "A condição de que o lembrete ainda não foi enviado, com marcação logo após o envio",
+        "Torcer para o cliente não ler",
+        "Desligar o aviso de erro"
+      ],
+      "correta": 1,
+      "explicacao": "A coluna de controle e a condição \"ainda não enviado\" tornam o fluxo seguro de rodar mais de uma vez."
+    },
+    {
+      "pergunta": "Em um prompt de classificação, a IA devolveu \"solicitação de compra\" em vez de \"PEDIDO\" e a condição do fluxo quebrou. Qual ajuste resolve?",
+      "alternativas": [
+        "Aumentar o tamanho da mensagem",
+        "Pedir a resposta em inglês",
+        "Fixar categorias fechadas e formato de resposta rígido, validando a saída",
+        "Remover a condição"
+      ],
+      "correta": 2,
+      "explicacao": "Categorias fechadas e formato rígido tornam a saída previsível, e a validação desvia o que fugir do padrão."
+    },
+    {
+      "pergunta": "O extrator de pedidos deve devolver a data quando o e-mail diz apenas \"até o dia 15\"?",
+      "alternativas": [
+        "Não: devolve null e manda para conferência humana",
+        "Sim, assumindo o mês atual",
+        "Sim, escolhendo o mês mais provável",
+        "Não, apaga o e-mail"
+      ],
+      "correta": 0,
+      "explicacao": "O que não está explícito não deve ser deduzido. Null com revisão evita erros que parecem dados válidos."
+    },
+    {
+      "pergunta": "Qual desenho é o mais seguro para respostas a clientes redigidas por IA?",
+      "alternativas": [
+        "Envio automático logo após a geração",
+        "A IA gera rascunho com [CONFIRMAR] nas lacunas e uma pessoa revisa e envia",
+        "Enviar e corrigir depois, se o cliente reclamar",
+        "Usar sempre a primeira versão"
+      ],
+      "correta": 1,
+      "explicacao": "A comunicação com cliente deve ter revisão humana. O rascunho poupa tempo sem abrir mão do controle."
+    },
+    {
+      "pergunta": "Um fluxo diário não rodou por três dias e ninguém soube. O que você implementa?",
+      "alternativas": [
+        "Uma planilha maior",
+        "Nada, é normal",
+        "Um segundo fluxo que confere o registro de execução do dia e avisa o dono se faltar",
+        "Mais um passo de IA"
+      ],
+      "correta": 2,
+      "explicacao": "O batimento cria o alarme que a ausência de um humano deixou de dar, e permite descobrir a falha no mesmo dia."
+    },
+    {
+      "pergunta": "Antes de mandar e-mails de clientes a um serviço de IA, o que fazer?",
+      "alternativas": [
+        "Mandar tudo, incluindo documentos",
+        "Ignorar, pois a LGPD não se aplica",
+        "Colar também as senhas",
+        "Ler a política do serviço e remover ou anonimizar dados pessoais desnecessários"
+      ],
+      "correta": 3,
+      "explicacao": "Os princípios de necessidade e segurança da LGPD pedem o mínimo de dado e avaliação do terceiro antes do compartilhamento."
+    },
+    {
+      "pergunta": "O fluxo ficou grande, é crítico para a operação e o sistema de estoque não tem conexão pronta. Qual o próximo passo?",
+      "alternativas": [
+        "Chamar um desenvolvedor levando fluxo documentado, métrica e dados tratados",
+        "Seguir acrescentando passos até funcionar",
+        "Pedir à IA que decida sozinha",
+        "Deixar de documentar para ganhar tempo"
+      ],
+      "correta": 0,
+      "explicacao": "Criticidade, tamanho e falta de integração são sinais de que o fluxo passou do teto do no-code. A documentação agiliza a conversa."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei Geral de Proteção de Dados Pessoais (Lei 13.709/2018)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    },
+    {
+      "titulo": "Autoridade Nacional de Proteção de Dados (ANPD)",
+      "url": "https://www.gov.br/anpd/pt-br"
+    },
+    {
+      "titulo": "Políticas do WhatsApp Business (Meta)",
+      "url": "https://business.whatsapp.com/policy"
+    },
+    {
+      "titulo": "Documentação do n8n",
+      "url": "https://docs.n8n.io/"
+    },
+    {
+      "titulo": "Central de ajuda do Make",
+      "url": "https://www.make.com/en/help"
+    },
+    {
+      "titulo": "Central de ajuda do Zapier",
+      "url": "https://help.zapier.com/"
+    }
+  ]
+}

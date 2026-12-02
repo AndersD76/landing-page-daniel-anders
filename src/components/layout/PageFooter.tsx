@@ -36,6 +36,9 @@ export function PageFooter({ narrow }: PageFooterProps) {
           <Link href="/alternativa-a" className="text-xs text-gray-600 no-underline hover:text-brand transition-colors">Alternativas</Link>
           <Link href="/calculadora-site" className="text-xs text-gray-600 no-underline hover:text-brand transition-colors">Calculadora</Link>
           <Link href="/apps" className="text-xs text-gray-600 no-underline hover:text-brand transition-colors">Apps</Link>
+          <Link href="/cursos" className="text-xs text-gray-600 no-underline hover:text-brand transition-colors">Cursos de IA</Link>
+          <Link href="/contratar" className="text-xs text-gray-600 no-underline hover:text-brand transition-colors">Contratar</Link>
+          <Link href="/ajuda" className="text-xs text-gray-600 no-underline hover:text-brand transition-colors">Ajuda</Link>
           <Link href="/guias" className="text-xs text-gray-600 no-underline hover:text-brand transition-colors">Guias</Link>
           <Link href="/ferramentas" className="text-xs text-gray-600 no-underline hover:text-brand transition-colors">Ferramentas</Link>
           <Link href="/modelos" className="text-xs text-gray-600 no-underline hover:text-brand transition-colors">Modelos</Link>

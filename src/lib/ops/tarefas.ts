@@ -12,6 +12,17 @@ export interface TarefaDono {
 
 export const TAREFAS: TarefaDono[] = [
   {
+    chave: "dominio-sem-www",
+    titulo: "Fazer andersdev.com.br (sem www) abrir o site",
+    minutos: 8,
+    passos: [
+      "Hoje quem digita andersdev.com.br sem www vê erro de certificado: o endereço aponta para o Railway, mas não está cadastrado no serviço.",
+      "Railway > projeto Landing AndersDev > serviço landing-page-daniel-anders > Settings > Networking > Custom Domain > digite andersdev.com.br > porta 8080 > Add.",
+      "O Railway mostra os registros de DNS. Abra registro.br > Entrar > andersdev.com.br > DNS > Editar zona e crie o registro TXT de verificação que ele mostrar. Mantenha o registro A atual.",
+      "Quando o Railway marcar o domínio como verificado, o site já manda andersdev.com.br para o www sozinho (o redirecionamento está pronto no código).",
+    ],
+  },
+  {
     chave: "conta-asaas-vendas",
     titulo: "Confirmar a conta que recebe as vendas de cursos e projetos",
     minutos: 3,

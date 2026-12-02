@@ -11,6 +11,11 @@ import { identificarBot } from "@/lib/ops/crawlers";
  * pelo provedor; é IP de infraestrutura de empresa, não de pessoa.
  */
 export const proxy: NextProxy = (request, event) => {
+  // Endereço sem www → www (um só endereço canônico, 301 preserva o caminho).
+  if (request.headers.get("host")?.split(":")[0] === "andersdev.com.br") {
+    const url = new URL(request.nextUrl.pathname + request.nextUrl.search, "https://www.andersdev.com.br");
+    return NextResponse.redirect(url, 301);
+  }
   const ua = request.headers.get("user-agent");
   const bot = identificarBot(ua);
   if (bot && process.env.DATABASE_URL) {

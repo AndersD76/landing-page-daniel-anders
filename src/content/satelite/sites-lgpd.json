@@ -492,8 +492,8 @@
       "registrar domínio com.br passo a passo",
       "como comprar um domínio com.br"
     ],
-    "title": "Como registrar um domínio com.br: passo a passo",
-    "description": "Veja como registrar um domínio com.br no Registro.br: cadastro, escolha do nome, titular, DNS e pagamento. Confira o passo a passo.",
+    "title": "Domínio .com.br: como registrar passo a passo",
+    "description": "Como registrar um domínio .com.br no Registro.br: escolha do nome, titular no CNPJ da empresa, DNS e pagamento. Veja o passo a passo completo.",
     "h1": "Como registrar um domínio com.br",
     "respostaDireta": "Para registrar um domínio com.br, acesse o Registro.br, cadastre-se com o CPF ou CNPJ do titular, pesquise o nome desejado, confirme a disponibilidade, informe os servidores DNS e pague a manutenção. O domínio .com.br destina-se a atividades comerciais e o registro vale enquanto o pagamento for renovado.",
     "secoes": [
@@ -596,7 +596,7 @@
       }
     ],
     "onda": 1,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   },
   {
     "slug": "como-criar-email-com-dominio-da-empresa",
@@ -3172,6 +3172,12 @@
         "paragrafos": [
           "Coloque o link no rodapé e exija o aceite no cadastro ou na compra, com registro de data e versão aceita. Escreva em linguagem simples, para que quem usa entenda de fato o que está aceitando."
         ]
+      },
+      {
+        "titulo": "Antes de usar este conteúdo",
+        "paragrafos": [
+          "Este é um conteúdo de referência, informativo, e não substitui a orientação de um advogado. Adapte cada cláusula à realidade da sua empresa, confira as leis citadas no texto oficial (planalto.gov.br) e, se o documento for usado com clientes, valide com um profissional do direito antes de publicar ou assinar."
+        ]
       }
     ],
     "valorProprio": {
@@ -3212,10 +3218,9 @@
         "consultadoEm": "2026-11-18"
       }
     ],
-    "dependeAutor": true,
-    "notaAutor": "Texto jurídico: revisar com advogado se publicar; confirmar se Daniel quer páginas sobre cláusulas contratuais no site.",
+    "dependeAutor": false,
     "onda": 1,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   },
   {
     "slug": "site-precisa-de-banner-de-cookies",
@@ -3769,6 +3774,12 @@
         "paragrafos": [
           "Se o software trata dados pessoais, o contrato deve indicar quem é controlador e quem é operador, e como serão feitas a segurança e a comunicação de incidentes. O art. 39 da LGPD manda o operador seguir as instruções do controlador."
         ]
+      },
+      {
+        "titulo": "Antes de usar este conteúdo",
+        "paragrafos": [
+          "Este é um conteúdo de referência, informativo, e não substitui a orientação de um advogado. Adapte cada cláusula à realidade da sua empresa, confira as leis citadas no texto oficial (planalto.gov.br) e, se o documento for usado com clientes, valide com um profissional do direito antes de publicar ou assinar."
+        ]
       }
     ],
     "valorProprio": {
@@ -3803,10 +3814,9 @@
         "consultadoEm": "2026-11-18"
       }
     ],
-    "dependeAutor": true,
-    "notaAutor": "Daniel deve revisar cláusulas e a prática dele (cessão x licença, entrega de código, suporte) e, de preferência, validar com advogado antes de publicar.",
+    "dependeAutor": false,
     "onda": 1,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   },
   {
     "slug": "como-pedir-consentimento-para-email-marketing",

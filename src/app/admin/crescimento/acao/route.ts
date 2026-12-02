@@ -39,6 +39,8 @@ export async function POST(req: NextRequest) {
         `INSERT INTO tarefas_dono (chave, status) VALUES ($1, $2) ON CONFLICT (chave) DO UPDATE SET status = EXCLUDED.status, atualizado_em = now()`,
         [chave, status]
       );
+    } else if (acao === "avaliacao" && (status === "oculta" || status === "visivel")) {
+      await executar(`UPDATE avaliacoes SET oculta = $1 WHERE id = $2`, [status === "oculta", id]);
     } else if (acao === "venda") {
       const valor = Number(String(f.get("valor") ?? "").replace(/\./g, "").replace(",", "."));
       if (!id || !(valor > 0)) return NextResponse.json({ ok: false, error: "valor inválido" }, { status: 400 });

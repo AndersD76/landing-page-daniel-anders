@@ -129,7 +129,8 @@ const INVENCAO = [
   /\b\d{1,3}% (das|dos) (empresas|usuários|consumidores|brasileiros|pequenas)\b/i,
 ];
 
-const REF_LEGAL = /\b(Lei n|Lei \d|Lei Complementar|Decreto|art\. ?\d|artigo \d|Resolução|Portaria|Instrução Normativa|MP \d)/i;
+// "Resolução" só como norma (Resolução CD/ANPD nº…), não resolução de imagem.
+const REF_LEGAL = /\b(Lei n|Lei \d|Lei Complementar|Decreto|art\. ?\d|artigo \d|Resolução (CD|CMN|BCB|n[º.]|\d)|Portaria|Instrução Normativa|MP \d)/i;
 const REF_NUMERICA = /(R\$ ?\d|US\$ ?\d|€ ?\d|\d+(,\d+)? ?%)/;
 
 function primeirasFrasesCobremConsulta(resposta: string, consulta: string): { ok: boolean; cobertura: number } {

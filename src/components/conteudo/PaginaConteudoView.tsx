@@ -348,6 +348,12 @@ export function PaginaConteudoView({ p }: { p: PaginaAvaliada }) {
               Como produzimos este conteúdo
             </Link>
           </p>
+          <p className="text-sm mt-3">
+            <span className="text-gray">Ferramenta grátis: </span>
+            <Link href={p.isca.href} className="text-brand underline" data-track="isca_iniciada" data-isca={p.isca.id} data-track-source="topo">
+              {p.isca.nome}
+            </Link>
+          </p>
         </header>
 
         {p.secoes.length > 2 && (

@@ -599,6 +599,11 @@
   "status": 200,
   "em": "2026-11-19"
  },
+ "https://kanbanguides.org/english/": {
+  "ok": true,
+  "status": 200,
+  "em": "2026-12-02"
+ },
  "https://learn.microsoft.com/en-us/office/dev/scripts/overview/excel": {
   "ok": true,
   "status": 200,

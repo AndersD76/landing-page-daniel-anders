@@ -16,6 +16,9 @@ import { join } from "node:path";
 import { CLUSTERS, getCluster, type ClusterId } from "@/lib/seo/taxonomia";
 import { getIsca, type Isca } from "@/data/iscas";
 import ondasConfig from "@/data/seo/ondas.json";
+import reforcoConfig from "@/data/seo/reforco.json";
+
+const REFORCO = reforcoConfig as string[];
 import {
   paginaConteudoSchema,
   ROTA_POR_TIPO,
@@ -190,6 +193,23 @@ function calcularLinks(paginas: PaginaAvaliada[], vetores: Map<string, Vetor>) {
   for (const [cluster, pilar] of pilarDoCluster) {
     const lista = saidas.get(pilar.url)!;
     for (const p of paginas) if (p.cluster === cluster && p.tipo === "satelite" && !lista.includes(p.url)) lista.push(p.url);
+  }
+
+  // Reforço: páginas em posição 4–20 no Search Console (src/data/seo/reforco.json)
+  // recebem link das 8 páginas mais parecidas — é o "apontar links das fortes".
+  for (const slug of REFORCO) {
+    const alvo = paginas.find((p) => p.slug === slug);
+    if (!alvo) continue;
+    const v = vetores.get(alvo.url)!;
+    paginas
+      .filter((o) => o.url !== alvo.url)
+      .map((o) => ({ o, s: cosseno(v, vetores.get(o.url)!) }))
+      .sort((a, b) => b.s - a.s)
+      .slice(0, 8)
+      .forEach(({ o }) => {
+        const lista = saidas.get(o.url)!;
+        if (!lista.includes(alvo.url)) lista.unshift(alvo.url);
+      });
   }
 
   // Garante 3 links de ENTRADA: quem tem menos recebe link das páginas mais parecidas.

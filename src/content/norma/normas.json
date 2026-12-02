@@ -2935,8 +2935,8 @@
       "assinatura eletrônica tem validade jurídica",
       "lei 14.063/2020"
     ],
-    "title": "Lei 14.063: assinatura eletrônica e seus 3 tipos",
-    "description": "Simples, avançada ou qualificada: veja o que a Lei 14.063/2020 define, onde ela se aplica e o que vale para contratos entre empresas e clientes.",
+    "title": "Lei 14.063/2020: assinatura eletrônica em 3 tipos",
+    "description": "Lei nº 14.063/2020 em linguagem simples: assinatura simples, avançada e qualificada, onde cada uma vale e qual usar em contratos. Veja a tabela.",
     "h1": "Lei 14.063/2020: assinatura eletrônica e seus tipos",
     "respostaDireta": "A Lei 14.063/2020 classifica a assinatura eletrônica em três tipos: simples, avançada e qualificada, esta última com certificado ICP-Brasil e maior nível de confiança. A classificação vale para interações com o poder público e alguns atos específicos. Entre empresas e clientes, a validade vem da MP 2.200-2/2001, que aceita outros meios de prova admitidos pelas partes.",
     "secoes": [
@@ -3031,7 +3031,7 @@
     ],
     "dependeAutor": false,
     "onda": 1,
-    "revisadoEm": "2026-11-18",
+    "revisadoEm": "2026-12-01",
     "norma": {
       "norma": "Lei nº 14.063/2020",
       "dispositivo": "Arts. 2º a 5º — classificação e uso das assinaturas eletrônicas",

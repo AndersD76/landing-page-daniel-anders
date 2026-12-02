@@ -12,6 +12,7 @@ interface Estado {
   parcelas: number;
   faturaUrl: string | null;
   pix: { imagem: string; copiaECola: string } | null;
+  indicacao: string | null;
 }
 
 const brl = (v: number) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
@@ -58,6 +59,13 @@ export function StatusPedido({ id, token }: { id: number; token: string }) {
             <a href="/cursos/meus-cursos" className="inline-block text-sm font-bold text-white bg-brand px-6 py-3 rounded-lg no-underline">
               Começar o curso
             </a>
+            {e.indicacao && (
+              <div className="mt-6 text-sm text-gray">
+                <p className="font-bold text-foreground mb-1">Indique e ganhe</p>
+                <p className="mb-2">Quem comprar pelo seu link ganha 10% de desconto, e você ganha o curso IA com segurança: LGPD e regras de uso na empresa.</p>
+                <code className="block break-all bg-white/5 p-2 rounded text-xs">{e.indicacao}</code>
+              </div>
+            )}
           </>
         ) : (
           <>

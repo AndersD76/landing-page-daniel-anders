@@ -3,10 +3,15 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageNavbar } from "@/components/layout/PageNavbar";
 import { PageFooter } from "@/components/layout/PageFooter";
+import { GuardarIndicacao } from "@/components/loja/GuardarIndicacao";
 import { CaixaPreco, DadosVendedor, ListaChecks } from "@/components/loja/Blocos";
 import { aulaGratis, getCurso, listarCursos, totalAulas } from "@/lib/cursos";
 import { brl, GARANTIA_CURSO_DIAS } from "@/lib/loja/catalogo";
 import { AUTOR, ORGANIZACAO, SITE_URL } from "@/data/autor";
+import { avaliacoesPublicas } from "@/lib/cursos/avaliacoes";
+
+/** Avaliações novas aparecem sem novo deploy. */
+export const revalidate = 3600;
 
 export async function generateStaticParams() {
   return listarCursos().map((c) => ({ slug: c.slug }));
@@ -30,6 +35,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const c = getCurso(slug);
   if (!c) notFound();
   const gratis = aulaGratis(c);
+  const avaliacoes = await avaliacoesPublicas(c.slug);
   const comprar = `/comprar/curso/${c.slug}`;
   const url = `${SITE_URL}/cursos/${c.slug}`;
   const garantia = `Garantia de ${GARANTIA_CURSO_DIAS} dias: se não servir, você pede o reembolso em "Meus cursos" com um clique e o valor volta pelo mesmo meio de pagamento.`;
@@ -140,6 +146,21 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               <p className="text-gray">{c.ferramentas.join(", ")}. Há opções com plano gratuito para acompanhar o curso.</p>
             </section>
 
+            {avaliacoes.length > 0 && (
+              <section className="mb-10">
+                <h2 className="font-heading text-2xl font-bold mb-4">O que dizem os alunos</h2>
+                <ul className="space-y-3">
+                  {avaliacoes.map((a) => (
+                    <li key={a.nome_publico + a.created_at} className="glass-card text-sm">
+                      <p className="text-foreground font-bold">{a.nota} de 5 · {a.nome_publico}</p>
+                      {a.comentario && <p className="text-gray mt-1">{a.comentario}</p>}
+                    </li>
+                  ))}
+                </ul>
+                <p className="text-xs text-gray mt-2">Avaliações de alunos que concluíram o curso, publicadas com autorização.</p>
+              </section>
+            )}
+
             <section className="mb-10">
               <h2 className="font-heading text-2xl font-bold mb-5">Perguntas frequentes</h2>
               {c.faq.map((f) => (
@@ -170,6 +191,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           Comprar
         </Link>
       </div>
+      <GuardarIndicacao />
       <PageFooter narrow />
     </>
   );

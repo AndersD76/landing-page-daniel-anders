@@ -3613,8 +3613,8 @@
       "cobrança recorrente",
       "modelo de assinatura"
     ],
-    "title": "O que é assinatura recorrente: como funciona a cobrança",
-    "description": "Assinatura recorrente é a cobrança repetida, mensal ou anual, para usar um serviço ou sistema. Veja como funciona e que cláusulas conferir antes.",
+    "title": "Assinatura recorrente: o que é e como funciona",
+    "description": "Assinatura recorrente é a cobrança automática mensal ou anual por um serviço. Veja como funciona, o que conferir antes de assinar e como cobrar a sua.",
     "h1": "O que é assinatura recorrente",
     "respostaDireta": "Assinatura recorrente é o modelo de cobrança em que o cliente paga um valor repetido, a cada mês ou ano, para continuar usando um produto ou serviço, como um sistema. A cobrança se renova sozinha até o cancelamento. Para quem vende, dá previsibilidade; para quem compra, troca investimento grande por parcela contínua.",
     "secoes": [
@@ -3661,7 +3661,7 @@
       }
     ],
     "fontes": [],
-    "revisadoEm": "2026-11-18",
+    "revisadoEm": "2026-12-01",
     "onda": 2,
     "glossario": {
       "termo": "assinatura recorrente",

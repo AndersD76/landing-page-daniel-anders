@@ -91,6 +91,14 @@ export default function HomePage() {
             <span className="block font-heading text-xl md:text-2xl font-bold text-foreground mt-2 mb-1">Cursos de IA para usar na empresa</span>
             <span className="block text-sm text-gray">1ª aula grátis, garantia de 7 dias e certificado. →</span>
           </Link>
+          <div className="md:col-span-2 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-gray">
+            <span className="text-[11px] font-bold tracking-[3px] uppercase">Ferramentas grátis:</span>
+            <Link href="/ferramentas/diagnostico-de-site" className="text-foreground hover:text-brand">Diagnóstico do seu site</Link>
+            <Link href="/ferramentas/custo-da-planilha" className="text-foreground hover:text-brand">Quanto custa a planilha</Link>
+            <Link href="/calculadora-site" className="text-foreground hover:text-brand">Calculadora de preço</Link>
+            <Link href="/ferramentas/checklist-lgpd" className="text-foreground hover:text-brand">Checklist LGPD</Link>
+            <Link href="/ferramentas" className="text-gray underline">todas</Link>
+          </div>
         </div>
       </section>
 

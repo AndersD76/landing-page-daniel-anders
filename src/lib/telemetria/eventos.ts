@@ -24,6 +24,8 @@ export const EVENTOS = {
   call_clicada: "Clique para agendar call",
   venda_registrada: "Venda marcada no painel (servidor; equivale a 'compra')",
   descadastro_concluido: "Descadastro de e-mail em 1 clique (servidor)",
+  checkout_iniciado: "Cobrança criada no Asaas (servidor)",
+  reembolso_concluido: "Garantia/arrependimento: estorno pedido pelo cliente (servidor)",
 } as const;
 
 export type NomeEvento = keyof typeof EVENTOS;

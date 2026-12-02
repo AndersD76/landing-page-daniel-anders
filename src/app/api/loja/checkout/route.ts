@@ -17,6 +17,7 @@ const corpo = z.object({
   canal: z.string().max(20).optional().nullable(),
   atribuicao: z.unknown().optional(),
   website: z.string().max(0).optional(),
+  indicacao: z.string().max(40).optional().nullable(),
 });
 
 export async function POST(req: NextRequest) {

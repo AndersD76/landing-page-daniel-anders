@@ -4,6 +4,14 @@ import { useState } from "react";
 import { attributionPayload } from "@/lib/attribution";
 import { rastrear } from "@/lib/telemetria/cliente";
 
+function lerIndicacao(): string | null {
+  try {
+    return new URLSearchParams(window.location.search).get("indicacao") || window.localStorage.getItem("indicacao");
+  } catch {
+    return null;
+  }
+}
+
 export function Checkout(props: { tipo: "curso" | "projeto"; slug: string; preco: number; termos: string[] }) {
   const [metodo, setMetodo] = useState<"PIX" | "CREDIT_CARD">("PIX");
   const [parcelas, setParcelas] = useState(12);
@@ -36,6 +44,7 @@ export function Checkout(props: { tipo: "curso" | "projeto"; slug: string; preco
           canal: attr.canal ?? null,
           atribuicao: attr.atribuicao,
           website: f.get("website") || undefined,
+          indicacao: lerIndicacao(),
         }),
       });
       const j = await r.json().catch(() => ({}));

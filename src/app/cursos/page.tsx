@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageNavbar } from "@/components/layout/PageNavbar";
 import { PageFooter } from "@/components/layout/PageFooter";
+import { GuardarIndicacao } from "@/components/loja/GuardarIndicacao";
 import { listarCursos, totalAulas } from "@/lib/cursos";
 import { brl, parcela } from "@/lib/loja/catalogo";
 import { SITE_URL } from "@/data/autor";
@@ -57,6 +58,7 @@ export default function Page() {
           ))}
         </ul>
       </main>
+      <GuardarIndicacao />
       <PageFooter />
     </>
   );

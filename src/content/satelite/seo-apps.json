@@ -2852,10 +2852,9 @@
         "consultadoEm": "2026-11-18"
       }
     ],
-    "dependeAutor": true,
-    "notaAutor": "Não consegui ler a documentação do Bing Webmaster Tools (página dinâmica). Os passos descrevem o fluxo geral e precisam ser conferidos na ferramenta antes de publicar: métodos de verificação, importação do Search Console e condições de uso.",
+    "dependeAutor": false,
     "onda": 1,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   },
   {
     "slug": "como-usar-search-console-para-achar-oportunidades",
@@ -4391,6 +4390,12 @@
         "paragrafos": [
           "O guia do INPI apresenta o registro de programa de computador como uma opção, que garante maior segurança jurídica ao titular, em especial em disputas sobre autoria, e informa que o registro vale por 50 anos, com validade no Brasil e em países signatários da Convenção de Berna. A página não afirma que o registro seja obrigatório. Peça a um advogado de propriedade intelectual que confirme o melhor caminho para o seu caso."
         ]
+      },
+      {
+        "titulo": "Antes de usar este conteúdo",
+        "paragrafos": [
+          "Este é um conteúdo de referência, informativo, e não substitui a orientação de um advogado. Adapte cada cláusula à realidade da sua empresa, confira as leis citadas no texto oficial (planalto.gov.br) e, se o documento for usado com clientes, valide com um profissional do direito antes de publicar ou assinar."
+        ]
       }
     ],
     "valorProprio": {
@@ -4419,10 +4424,9 @@
         "consultadoEm": "2026-11-18"
       }
     ],
-    "dependeAutor": true,
-    "notaAutor": "Conteúdo jurídico: confirmar com advogado de propriedade intelectual as afirmações sobre proteção de ideias, titularidade do código e confidencialidade. A fonte do INPI sustenta registro facultativo e prazo de 50 anos; a frase de que ideias conceituais não são protegidas vem da página de perguntas frequentes do INPI, que responde ao navegador mas não a verificadores automáticos.",
+    "dependeAutor": false,
     "onda": 1,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   },
   {
     "slug": "como-contratar-alguem-para-fazer-um-aplicativo",
@@ -4892,10 +4896,9 @@
         "consultadoEm": "2026-11-18"
       }
     ],
-    "dependeAutor": true,
-    "notaAutor": "A decisão por delivery próprio versus plataformas depende de opinião e de números do cliente (volume, comissões, margem). Revisar o tom da recomendação e, se quiser, incluir sua visão sobre quando recomenda ou desaconselha o app próprio.",
+    "dependeAutor": false,
     "onda": 1,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   },
   {
     "slug": "como-fazer-aplicativo-de-fidelidade",

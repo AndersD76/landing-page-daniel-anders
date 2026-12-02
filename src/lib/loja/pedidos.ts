@@ -52,6 +52,31 @@ export function linkPedido(id: number): string {
 
 export class ErroCheckout extends Error {}
 
+/* ----------------------------------------------------------- indique e ganhe */
+
+export const DESCONTO_INDICACAO = 0.1;
+/** Curso de entrada dado de presente a quem indicou, quando a indicação paga. */
+export const CURSO_RECOMPENSA = "ia-com-seguranca-lgpd-e-regras-de-uso";
+
+export function codigoIndicacao(pedidoId: number): string {
+  const assinatura = createHmac("sha256", segredo()).update("ind:" + pedidoId).digest("hex").slice(0, 5).toUpperCase();
+  return "IND" + pedidoId + assinatura;
+}
+
+export function linkIndicacao(pedidoId: number): string {
+  return SITE + "/cursos?indicacao=" + codigoIndicacao(pedidoId);
+}
+
+/** Indicação válida: pedido de curso pago, de outra pessoa. */
+async function indicacaoValida(codigo: string | null | undefined, emailComprador: string): Promise<Pedido | null> {
+  const cod = String(codigo || "").toUpperCase();
+  const m = /^IND(\d+)[0-9A-F]{5}$/.exec(cod);
+  if (!m || codigoIndicacao(Number(m[1])) !== cod) return null;
+  const ref = await lerPedido(Number(m[1]));
+  if (!ref || ref.tipo !== "curso" || ref.status !== "pago" || ref.cliente_email === emailComprador) return null;
+  return ref;
+}
+
 export interface EntradaCheckout {
   tipo: "curso" | "projeto";
   slug: string;
@@ -65,6 +90,7 @@ export interface EntradaCheckout {
   aceiteTermos: boolean;
   canal?: string | null;
   atribuicao?: unknown;
+  indicacao?: string | null;
 }
 
 export async function criarPedido(e: EntradaCheckout) {
@@ -96,20 +122,25 @@ export async function criarPedido(e: EntradaCheckout) {
     }
   }
 
+  // Indicação de quem já comprou um curso: 10% de desconto para quem chega pelo link.
+  const ref = e.tipo === "curso" ? await indicacaoValida(e.indicacao, email) : null;
+  const desconto = ref ? Math.round(p.preco * DESCONTO_INDICACAO * 100) / 100 : 0;
+  const valor = Math.round((p.preco - desconto) * 100) / 100;
+
   const [ped] = await consultar<{ id: number }>(
     `INSERT INTO pedidos (tipo, item_slug, item_nome, valor, metodo, parcelas, cliente_nome, cliente_email, cliente_doc, cliente_telefone,
-       ead_user_id, aceite_termos_em, termos_versao, canal, atribuicao)
-     VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11, now(), $12, $13, $14) RETURNING id`,
-    [e.tipo, e.slug, p.nome, p.preco, e.metodo, parcelas, e.nome.trim(), email, asaas.soDigitos(e.doc), e.telefone ?? null, eadUserId, TERMOS_VERSAO,
-      e.canal ?? null, e.atribuicao ? JSON.stringify(e.atribuicao).slice(0, 4000) : null]
+       ead_user_id, aceite_termos_em, termos_versao, canal, atribuicao, indicacao, desconto)
+     VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11, now(), $12, $13, $14, $15, $16) RETURNING id`,
+    [e.tipo, e.slug, p.nome, valor, e.metodo, parcelas, e.nome.trim(), email, asaas.soDigitos(e.doc), e.telefone ?? null, eadUserId, TERMOS_VERSAO,
+      e.canal ?? null, e.atribuicao ? JSON.stringify(e.atribuicao).slice(0, 4000) : null, ref ? String(e.indicacao).toUpperCase() : null, desconto]
   );
 
   try {
     const cliente = await asaas.criarCliente({ nome: e.nome.trim(), email, doc: e.doc, telefone: e.telefone });
     const cob = await asaas.criarCobranca({
       cliente: cliente.id,
-      valor: p.preco,
-      descricao: `AndersDev — ${p.nome}`,
+      valor,
+      descricao: "AndersDev — " + p.nome + (desconto ? " (indicação: 10% de desconto)" : ""),
       referencia: `adev-pedido-${ped.id}`,
       metodo: e.metodo,
       parcelas,
@@ -122,7 +153,7 @@ export async function criarPedido(e: EntradaCheckout) {
       `INSERT INTO eventos (nome, path, page_type, props, canal, origem_registro) VALUES ('checkout_iniciado', $1, $2, $3, $4, 'servidor')`,
       [p.href, e.tipo, JSON.stringify({ pedido: ped.id, valor: p.preco, metodo: e.metodo, parcelas }), e.canal ?? null]
     ).catch(() => {});
-    return { id: ped.id, token: tokenPedido(ped.id), invoiceUrl: cob.invoiceUrl ?? null };
+    return { id: ped.id, token: tokenPedido(ped.id), invoiceUrl: cob.invoiceUrl ?? null, desconto };
   } catch (err) {
     await executar(`UPDATE pedidos SET status = 'erro', atualizado_em = now() WHERE id = $1`, [ped.id]);
     console.error(`[loja] pedido ${ped.id}:`, err instanceof Error ? err.message : err);
@@ -184,6 +215,16 @@ async function entregar(p: Pedido) {
       corpoHtml: `<p>Olá, ${escapeHtml(p.cliente_nome.split(" ")[0])}!</p><p>Pagamento confirmado. O curso <strong>${escapeHtml(p.item_nome)}</strong> já está liberado por 12 meses, com ${c ? c.modulos.length : ""} módulos, quiz e certificado.</p><p>Entre com o e-mail desta mensagem e a senha que você criou na compra. Se o curso não servir para você, a garantia de ${GARANTIA_CURSO_DIAS} dias vale até ${new Date(Date.now() + GARANTIA_CURSO_DIAS * 86400_000).toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" })}: o reembolso é pedido em "Meus cursos", com um clique.</p>`,
       botao: { texto: "Começar o curso", href: `${SITE}/cursos/meus-cursos` },
     });
+    await enviarTransacional({
+      para: p.cliente_email,
+      assunto: "Indique e ganhe: um curso de presente",
+      corpoHtml:
+        "<p>Conhece alguém que aproveitaria um curso de IA? Pelo seu link, a pessoa ganha <strong>10% de desconto</strong> e, quando ela concluir a compra, você ganha o curso <strong>IA com segurança: LGPD e regras de uso na empresa</strong> de presente (se ainda não tiver).</p><p>Seu link: " +
+        linkIndicacao(p.id) +
+        "</p>",
+      botao: { texto: "Copiar meu link na página dos cursos", href: linkIndicacao(p.id) },
+    });
+    await recompensarIndicacao(p);
   } else if (p.tipo === "projeto") {
     const pac = getPacote(p.item_slug);
     await enviarTransacional({
@@ -193,6 +234,31 @@ async function entregar(p: Pedido) {
       botao: { texto: "Preencher o briefing", href: `${SITE}/ferramentas/gerador-de-briefing?pedido=${p.id}` },
     });
   }
+}
+
+/** Quem indicou ganha o curso de entrada, uma vez por indicação paga. */
+async function recompensarIndicacao(p: Pedido) {
+  const [linha] = await consultar<{ indicacao: string | null; recompensa_indicacao_em: string | null }>(
+    "SELECT indicacao, recompensa_indicacao_em FROM pedidos WHERE id = $1",
+    [p.id]
+  );
+  if (!linha?.indicacao || linha.recompensa_indicacao_em) return;
+  const ref = await indicacaoValida(linha.indicacao, p.cliente_email);
+  if (!ref?.ead_user_id) return;
+  await executar(
+    "INSERT INTO ead_enrollments (user_id, course_id, expira_em) SELECT $1, id, now() + interval '12 months' FROM ead_courses WHERE slug = $2 ON CONFLICT (user_id, course_id) DO NOTHING",
+    [ref.ead_user_id, CURSO_RECOMPENSA]
+  );
+  await executar("UPDATE pedidos SET recompensa_indicacao_em = now() WHERE id = $1", [p.id]);
+  await enviarTransacional({
+    para: ref.cliente_email,
+    assunto: "Sua indicação comprou: curso liberado de presente",
+    corpoHtml:
+      "<p>Olá, " +
+      escapeHtml(ref.cliente_nome.split(" ")[0]) +
+      "! Uma pessoa comprou pelo seu link de indicação. O curso <strong>IA com segurança: LGPD e regras de uso na empresa</strong> foi liberado na sua conta por 12 meses (se você já tinha, nada muda).</p>",
+    botao: { texto: "Abrir Meus cursos", href: SITE + "/cursos/meus-cursos" },
+  });
 }
 
 /**
@@ -262,5 +328,34 @@ export async function rodadaPedidos(): Promise<string> {
       }
     }
   }
-  return `${pend.length} pendentes conferidos, ${pagos} pagos, ${lembretes} lembretes`;
+  // Ativação: comprou o curso há 3+ dias e ainda não concluiu nenhuma aula.
+  const parados = await consultar<Pedido>(
+    "SELECT p.* FROM pedidos p WHERE p.tipo = 'curso' AND p.status = 'pago' AND p.ativacao_enviada_em IS NULL " +
+      "AND p.paid_at < now() - interval '3 days' AND p.paid_at > now() - interval '20 days' " +
+      "AND NOT EXISTS (SELECT 1 FROM ead_progress pr JOIN ead_lessons l ON l.id = pr.lesson_id JOIN ead_modules m ON m.id = l.module_id " +
+      "JOIN ead_courses c ON c.id = m.course_id WHERE pr.user_id = p.ead_user_id AND c.slug = p.item_slug AND pr.completed) LIMIT 50"
+  );
+  let ativacoes = 0;
+  for (const pa of parados) {
+    const c = getCurso(pa.item_slug);
+    const primeira = c ? c.modulos[0].aulas[0] : null;
+    const ok = await enviarTransacional({
+      para: pa.cliente_email,
+      assunto: "Comece por aqui: " + (primeira ? primeira.titulo : pa.item_nome),
+      corpoHtml:
+        "<p>Olá, " +
+        escapeHtml(pa.cliente_nome.split(" ")[0]) +
+        "! O curso <strong>" +
+        escapeHtml(pa.item_nome) +
+        "</strong> está esperando por você. A primeira aula leva cerca de " +
+        (primeira ? primeira.duracao : "meia hora") +
+        " e termina com um exercício para aplicar na sua empresa.</p>",
+      botao: { texto: "Abrir a primeira aula", href: SITE + "/cursos/meus-cursos" },
+    });
+    if (ok) {
+      ativacoes++;
+      await executar("UPDATE pedidos SET ativacao_enviada_em = now() WHERE id = $1", [pa.id]);
+    }
+  }
+  return pend.length + " pendentes conferidos, " + pagos + " pagos, " + lembretes + " lembretes, " + ativacoes + " ativações";
 }

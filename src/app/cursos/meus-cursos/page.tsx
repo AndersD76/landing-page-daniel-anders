@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { EadNavbar } from "@/components/ead/EadNavbar";
 import { PageFooter } from "@/components/layout/PageFooter";
+import { AvaliarCurso } from "@/components/loja/AvaliarCurso";
 
 interface EnrolledCourse {
   enrollmentId: number;
@@ -163,6 +164,7 @@ export default function MeusCursosPage() {
                               : "Começar"}
                         </Link>
                       </div>
+                      {course.progress >= 100 && <AvaliarCurso slug={course.slug} />}
                       {course.pedidoId && Date.now() - new Date(course.enrolledAt).getTime() < 7 * 86400_000 && (
                         <BotaoReembolso pedidoId={course.pedidoId} />
                       )}

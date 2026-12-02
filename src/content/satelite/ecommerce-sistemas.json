@@ -447,8 +447,8 @@
       "como aceitar pix na loja online",
       "pix com baixa automática no pedido"
     ],
-    "title": "Como receber pix na loja virtual: guia prático",
-    "description": "Veja como receber Pix na loja virtual com baixa automática do pedido: opções, passo a passo e erros de conciliação que você evita.",
+    "title": "Como receber Pix na loja virtual com baixa automática",
+    "description": "Como receber Pix na loja virtual sem conferir extrato: as duas formas, o passo a passo para a baixa automática e os erros de conciliação. Veja.",
     "h1": "Como receber pix na loja virtual",
     "respostaDireta": "Para receber Pix na loja virtual, ative esse meio de pagamento no seu gateway ou banco, gere um QR Code por pedido e deixe a loja ouvir o aviso de pagamento para dar baixa sozinha. Assim o pedido muda para pago sem você conferir o extrato à mão.",
     "secoes": [
@@ -512,7 +512,7 @@
     "fontes": [],
     "dependeAutor": false,
     "onda": 2,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   },
   {
     "slug": "como-calcular-o-frete-na-loja-virtual",

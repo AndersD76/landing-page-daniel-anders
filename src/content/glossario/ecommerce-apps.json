@@ -1800,11 +1800,25 @@
       "para que serve antecipação de recebíveis",
       "antecipação de recebíveis significado"
     ],
-    "title": "O que é antecipação de recebíveis: definição e exemplo",
-    "description": "Veja o que é antecipação de recebíveis: receber hoje o que o cartão só pagaria depois. Confira um exemplo prático para pequenas e médias empresas.",
+    "title": "Antecipação de recebíveis: o que é e como funciona",
+    "description": "Como funciona a antecipação de recebíveis: receber hoje a venda no cartão que cairia depois, quanto ela custa e quando vale a pena. Veja o exemplo.",
     "h1": "O que é antecipação de recebíveis",
     "respostaDireta": "Antecipação de recebíveis é receber antes do prazo o dinheiro de vendas parceladas no cartão, mediante um desconto. A antecipação de recebíveis converte parcelas futuras em caixa imediato, e o custo é descontado do valor. Serve para cobrir contas e estoque, mas reduz a margem se for usada sem controle.",
     "secoes": [
+      {
+        "titulo": "Como funciona a antecipação, passo a passo",
+        "paragrafos": [
+          "A venda no cartão parcelado entra na agenda de recebíveis da maquininha ou do gateway. Cada parcela tem uma data prevista de pagamento. Antecipar é pedir para receber agora o que está agendado para depois."
+        ],
+        "lista": [
+          "Você vende no cartão, à vista ou parcelado, e as parcelas entram na sua agenda de recebíveis.",
+          "No painel da maquininha, do gateway ou do banco, você escolhe quais valores quer receber antes (tudo ou só uma parte).",
+          "A empresa que antecipa calcula um desconto sobre o valor, proporcional ao tempo que falta para cada parcela vencer, e mostra o líquido antes de você confirmar.",
+          "Confirmado, o valor líquido cai na conta, e aquelas parcelas saem da agenda futura.",
+          "No mês em que as parcelas venceriam, esse dinheiro não entra mais: ele já foi recebido, com desconto."
+        ],
+        "listaOrdenada": true
+      },
       {
         "titulo": "Quando antecipar faz sentido",
         "paragrafos": [
@@ -1840,7 +1854,7 @@
       }
     ],
     "fontes": [],
-    "revisadoEm": "2026-11-18",
+    "revisadoEm": "2026-12-01",
     "onda": 1,
     "glossario": {
       "termo": "antecipação de recebíveis",
@@ -2810,8 +2824,8 @@
       "para que serve android",
       "android significado"
     ],
-    "title": "O que é Android: definição e exemplo",
-    "description": "Veja o que é Android: o sistema da maioria dos celulares no Brasil e o que ele exige de um app. Confira um exemplo prático para pequenas e médias empresas.",
+    "title": "O que é Android: o sistema dos celulares explicado",
+    "description": "Android é o sistema do Google usado na maioria dos celulares no Brasil. Veja a definição, o que muda ao criar um app para ele e por onde começar.",
     "h1": "O que é Android",
     "respostaDireta": "Android é o sistema operacional móvel do Google, usado em celulares e tablets de várias marcas. Para a empresa que quer um aplicativo, Android significa publicar no Google Play, atender uma grande variedade de modelos e telas e escolher a versão mínima do sistema que o app vai aceitar.",
     "secoes": [
@@ -2858,7 +2872,7 @@
         "consultadoEm": "2026-11-18"
       }
     ],
-    "revisadoEm": "2026-11-18",
+    "revisadoEm": "2026-12-01",
     "onda": 1,
     "glossario": {
       "termo": "Android",
@@ -2881,8 +2895,8 @@
       "para que serve ios",
       "ios significado"
     ],
-    "title": "O que é iOS: definição e exemplo",
-    "description": "Veja o que é iOS: o sistema do iPhone e o que ele exige de um app. Confira um exemplo prático para pequenas e médias empresas.",
+    "title": "O que é iOS? O sistema do iPhone explicado",
+    "description": "iOS é o sistema operacional do iPhone. Veja o significado, como ele difere do Android e o que sua empresa precisa para ter um app nele. Confira.",
     "h1": "O que é iOS",
     "respostaDireta": "iOS é o sistema operacional do iPhone, desenvolvido pela Apple. Para a empresa que quer um aplicativo, iOS significa publicar na App Store, passar pela revisão da Apple e atender menos modelos de aparelho que no Android, com regras mais rígidas de interface e de distribuição.",
     "secoes": [
@@ -2953,7 +2967,7 @@
         "consultadoEm": "2026-11-18"
       }
     ],
-    "revisadoEm": "2026-11-18",
+    "revisadoEm": "2026-12-01",
     "onda": 1,
     "glossario": {
       "termo": "iOS",
@@ -2976,8 +2990,8 @@
       "para que serve app store",
       "app store significado"
     ],
-    "title": "O que é App Store: definição e exemplo",
-    "description": "Veja o que é App Store: a loja da Apple e o que sua empresa precisa para publicar. Confira um exemplo prático para pequenas e médias empresas.",
+    "title": "App Store: o que é e como publicar o app da empresa",
+    "description": "App Store é a loja de apps da Apple para iPhone e iPad. Veja o que é preciso para publicar, os passos e o que costuma travar a aprovação. Confira.",
     "h1": "O que é App Store",
     "respostaDireta": "App Store é a loja oficial de aplicativos da Apple, a única forma comum de distribuir um app para o público em iPhones e iPads. Para publicar na App Store, a empresa precisa de uma conta de desenvolvedor, de um app que cumpra as diretrizes da Apple e de aprovação na revisão antes de cada lançamento.",
     "secoes": [
@@ -3026,7 +3040,7 @@
         "consultadoEm": "2026-11-18"
       }
     ],
-    "revisadoEm": "2026-11-18",
+    "revisadoEm": "2026-12-01",
     "onda": 1,
     "glossario": {
       "termo": "App Store",
@@ -3049,8 +3063,8 @@
       "para que serve google play console",
       "google play console significado"
     ],
-    "title": "O que é Google Play Console: definição e exemplo",
-    "description": "Veja o que é Google Play Console: o painel onde você publica e acompanha seu app Android. Confira um exemplo prático para pequenas e médias empresas.",
+    "title": "Google Play Console: o que é e como publicar seu app",
+    "description": "Google Play Console é o painel do Google para publicar e acompanhar apps Android. Veja o que dá para fazer nele, os acessos e os cuidados. Confira.",
     "h1": "O que é Google Play Console",
     "respostaDireta": "Google Play Console é o painel do Google em que a empresa publica, atualiza e monitora seus aplicativos Android no Google Play. No Google Play Console você envia o pacote do app, preenche a ficha da loja, define países e testadores, acompanha erros, avaliações e a distribuição de cada versão.",
     "secoes": [
@@ -3098,7 +3112,7 @@
         "consultadoEm": "2026-11-18"
       }
     ],
-    "revisadoEm": "2026-11-18",
+    "revisadoEm": "2026-12-01",
     "onda": 1,
     "glossario": {
       "termo": "Google Play Console",

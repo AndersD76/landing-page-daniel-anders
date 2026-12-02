@@ -2548,8 +2548,8 @@
       "intermediador de pagamento o que é",
       "qual o melhor meio de pagamento para loja virtual"
     ],
-    "title": "Gateway ou intermediador de pagamento: qual escolher",
-    "description": "Gateway ou intermediador de pagamento: entenda quem recebe o dinheiro, quem assume o risco de fraude e quando cada modelo compensa. Confira.",
+    "title": "Gateway de pagamento ou intermediador: qual escolher",
+    "description": "Gateway de pagamento ou intermediador: quem recebe o dinheiro, quem assume o risco de fraude e qual modelo combina com a sua loja. Confira a tabela.",
     "h1": "Gateway ou intermediador de pagamento: qual a sua loja precisa",
     "respostaDireta": "Gateway ou intermediador de pagamento: o gateway é a ponte técnica entre a sua loja e as empresas que processam o cartão, com quem você mantém contrato próprio. O intermediador resolve tudo num pacote só: processa, recebe o dinheiro em seu nome e repassa depois, com cadastro simples e antifraude incluído. Volume e controle definem a escolha.",
     "secoes": [
@@ -2683,7 +2683,7 @@
     "fontes": [],
     "dependeAutor": false,
     "onda": 1,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   },
   {
     "slug": "checkout-transparente-ou-redirecionado",

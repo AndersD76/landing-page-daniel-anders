@@ -2632,6 +2632,10 @@
       {
         "pergunta": "Posso negociar o valor?",
         "resposta": "Pode. Em vez de pedir só desconto, proponha ajustar o escopo ou dividir em fases. Assim o preço cabe no orçamento sem tirar o que é essencial."
+      },
+      {
+        "pergunta": "Vale escolher o orçamento mais barato?",
+        "resposta": "Só se o escopo for o mesmo dos outros. Coloque as propostas lado a lado com a mesma lista de funções, prazos e o que fica de fora. O mais barato costuma cortar etapas que reaparecem depois como custo extra."
       }
     ],
     "fontes": [
@@ -2644,7 +2648,7 @@
     ],
     "dependeAutor": false,
     "onda": 1,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   },
   {
     "slug": "o-que-perguntar-antes-de-contratar-um-desenvolvedor",
@@ -2713,6 +2717,10 @@
       {
         "pergunta": "Preciso de advogado para contratar?",
         "resposta": "Para projetos pequenos, um contrato claro costuma bastar. Em projetos grandes ou com dados sensíveis, vale a revisão de um advogado, principalmente nas cláusulas de propriedade e de proteção de dados."
+      },
+      {
+        "pergunta": "Devo pedir para ver projetos anteriores?",
+        "resposta": "Sim. Peça para ver um sistema ou site no ar, parecido com o seu, e pergunte o que o desenvolvedor fez nele. Ver funcionando diz mais do que uma lista de tecnologias."
       }
     ],
     "fontes": [
@@ -2725,7 +2733,7 @@
     ],
     "dependeAutor": false,
     "onda": 1,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   },
   {
     "slug": "como-acompanhar-o-andamento-de-um-projeto-de-software",
@@ -2817,12 +2825,16 @@
       {
         "pergunta": "O que fazer se o projeto parecer parado?",
         "resposta": "Peça uma demonstração do que foi feito e uma data realista para o próximo marco. Se não houver o que mostrar, registre por escrito a preocupação e renegocie o cronograma antes de pagar novas parcelas."
+      },
+      {
+        "pergunta": "Com que frequência devo ver o projeto?",
+        "resposta": "Combine uma entrega para você testar a cada uma ou duas semanas. Intervalos curtos mostram cedo se o caminho está certo e evitam descobrir um problema só no fim do prazo."
       }
     ],
     "fontes": [],
     "dependeAutor": false,
     "onda": 1,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   },
   {
     "slug": "como-evitar-atraso-em-projeto-de-software",
@@ -2927,6 +2939,10 @@
       {
         "pergunta": "Reduzir o escopo ajuda mesmo?",
         "resposta": "Ajuda muito. Entregar uma primeira versão menor, em operação, dá resultado cedo e reduz o risco. Os demais módulos entram em fases seguintes, com novo prazo e valor combinados."
+      },
+      {
+        "pergunta": "O que mais atrasa um projeto do lado do cliente?",
+        "resposta": "Material que não chega (textos, fotos, acessos) e decisões que ficam pendentes. Defina um responsável na empresa, com tempo reservado na agenda, para responder dúvidas e aprovar entregas."
       }
     ],
     "fontes": [
@@ -2945,7 +2961,7 @@
     ],
     "dependeAutor": false,
     "onda": 1,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   },
   {
     "slug": "como-validar-um-mvp",
@@ -3250,12 +3266,16 @@
       {
         "pergunta": "Posso reter a última parcela até receber tudo?",
         "resposta": "É prática comum atrelar a última parcela ao aceite e à entrega dos itens combinados. Deixe isso escrito no contrato para evitar discussão no final."
+      },
+      {
+        "pergunta": "E se eu não receber os acessos no final?",
+        "resposta": "Peça por escrito antes do último pagamento: domínio, hospedagem, repositório do código e painéis no nome da empresa. Sem isso, qualquer ajuste futuro depende de uma única pessoa."
       }
     ],
     "fontes": [],
     "dependeAutor": false,
     "onda": 1,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   },
   {
     "slug": "como-pedir-mudanca-no-escopo-sem-estourar-o-orcamento",
@@ -3342,6 +3362,10 @@
       {
         "pergunta": "Como evitar que o desenvolvedor cobre demais pela mudança?",
         "resposta": "Peça a estimativa por escrito, com horas ou valor por item, e compare com o preço do escopo original. Se a diferença parecer grande, pergunte o que justifica antes de aprovar."
+      },
+      {
+        "pergunta": "Toda mudança pedida no meio do projeto custa mais?",
+        "resposta": "Não necessariamente. Trocar uma função por outra de tamanho parecido pode caber no mesmo valor. O que encarece é acrescentar sem tirar nada, então negocie trocas antes de somas."
       }
     ],
     "fontes": [
@@ -3354,6 +3378,6 @@
     ],
     "dependeAutor": false,
     "onda": 1,
-    "revisadoEm": "2026-11-18"
+    "revisadoEm": "2026-12-01"
   }
 ]

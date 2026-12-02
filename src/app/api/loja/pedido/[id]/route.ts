@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { sincronizarPedido, tokenValido } from "@/lib/loja/pedidos";
+import { linkIndicacao, sincronizarPedido, tokenValido } from "@/lib/loja/pedidos";
 import { obterPix } from "@/lib/loja/asaas";
 import { rateLimit, getClientIp } from "@/lib/security";
 import { createToken, setEadCookie } from "@/lib/ead/auth";
@@ -36,6 +36,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ id: 
     parcelas: p.parcelas,
     faturaUrl: p.status === "pendente" ? p.asaas_invoice_url : null,
     pix,
+    indicacao: p.status === "pago" && p.tipo === "curso" ? linkIndicacao(p.id) : null,
   });
   if (p.status === "pago" && p.tipo === "curso" && p.ead_user_id) {
     setEadCookie(res as unknown as Parameters<typeof setEadCookie>[0], createToken(p.ead_user_id, p.cliente_email));

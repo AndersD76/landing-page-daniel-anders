@@ -523,6 +523,9 @@ async function AbaLoja() {
             count(*) FILTER (WHERE status = 'estornado')::int estornados, coalesce(sum(valor) FILTER (WHERE status = 'pago'),0)::float receita
        FROM pedidos WHERE created_at > now() - interval '90 days' GROUP BY 1,2 ORDER BY receita DESC, pagos DESC`
   );
+  const avaliacoes = await q<{ id: number; curso_slug: string; nota: number; nome_publico: string; comentario: string | null; autoriza_publicar: boolean; oculta: boolean }>(
+    `SELECT id, curso_slug, nota, nome_publico, comentario, autoriza_publicar, oculta FROM avaliacoes ORDER BY created_at DESC LIMIT 30`
+  );
   const projetos = await q(
     `SELECT id, item_nome AS projeto, to_char(paid_at,'DD/MM') pago_em, parcelas FROM pedidos WHERE tipo = 'projeto' AND status = 'pago' ORDER BY paid_at DESC LIMIT 20`
   );
@@ -530,6 +533,29 @@ async function AbaLoja() {
     <>
       <Tabela titulo="Loja (90 dias): cursos e projetos" linhas={vendas} vazio="Nenhum pedido ainda." />
       {projetos.length > 0 && <Tabela titulo="Projetos pagos (começar pelo briefing do cliente)" linhas={projetos} />}
+      {avaliacoes.length > 0 && (
+        <section className="mb-10">
+          <h3 className="font-heading text-lg font-bold text-foreground mb-3">Avaliações de alunos</h3>
+          <ul className="space-y-2 text-xs">
+            {avaliacoes.map((a) => (
+              <li key={a.id} className="border-b border-white/5 pb-2">
+                <span className="text-foreground">{a.curso_slug} · {a.nota}/5 · {a.nome_publico}</span>{" "}
+                <span className="text-gray">{a.autoriza_publicar ? (a.oculta ? "(oculta)" : "(publicada)") : "(sem autorização: não aparece)"}</span>
+                {a.comentario && <p className="text-gray">{a.comentario}</p>}
+                {a.autoriza_publicar && (
+                  <form method="post" action="/admin/crescimento/acao" className="mt-1">
+                    <input type="hidden" name="acao" value="avaliacao" />
+                    <input type="hidden" name="id" value={a.id} />
+                    <button name="status" value={a.oculta ? "visivel" : "oculta"} className="text-[11px] border border-white/15 rounded px-2 py-0.5 text-gray">
+                      {a.oculta ? "mostrar" : "ocultar"}
+                    </button>
+                  </form>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </>
   );
 }

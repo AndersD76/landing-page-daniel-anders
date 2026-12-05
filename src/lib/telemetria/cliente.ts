@@ -13,7 +13,7 @@
 
 import { temAnalytics } from "./consentimento";
 import type { NomeEvento } from "./eventos";
-import { lerFirstTouch, lerSessao, tipoDispositivo } from "@/lib/attribution";
+import { lerFirstTouch, lerSessao, navegadorAutomatizado, tipoDispositivo } from "@/lib/attribution";
 
 type Props = Record<string, string | number | boolean | null | undefined>;
 
@@ -61,6 +61,7 @@ export function rastrear(nome: NomeEvento, props: Props = {}): void {
     props: Object.fromEntries(Object.entries(props).filter(([k]) => k !== "isca_id")),
     sessionId: lt?.sessionId,
     device: tipoDispositivo(),
+    wd: navegadorAutomatizado(),
     lt: lt
       ? { canal: lt.canal, origem: lt.origem, landing: lt.landingPage, utmSource: lt.utmSource, utmMedium: lt.utmMedium, utmCampaign: lt.utmCampaign }
       : null,

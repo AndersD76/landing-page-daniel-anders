@@ -184,7 +184,7 @@ export async function gravarLinhaBase(): Promise<string> {
     `SELECT count(*) FILTER (WHERE verificada_em IS NOT NULL)::int AS verificadas, count(*) FILTER (WHERE indexada)::int AS indexadas FROM paginas_registro`
   );
   const [org] = await consultar<{ sessoes: number }>(
-    `SELECT count(DISTINCT session_id)::int AS sessoes FROM pageviews WHERE created_at > now() - interval '28 days' AND canal IN ('organico','ia')`
+    `SELECT count(DISTINCT session_id)::int AS sessoes FROM pageviews WHERE created_at > now() - interval '28 days' AND NOT is_bot AND canal IN ('organico','ia')`
   );
   const [leads] = await consultar<{ total: number; organicos: number; vendas: number; receita: number }>(
     `SELECT count(*)::int AS total,

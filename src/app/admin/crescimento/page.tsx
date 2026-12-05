@@ -254,7 +254,7 @@ async function AbaGeo({ desde, pagina }: { desde: string; pagina: string }) {
   );
   const visitasIa = await q(
     `SELECT coalesce(referrer_host, utm_source) origem, count(DISTINCT session_id)::int sessoes, count(*)::int pageviews
-       FROM pageviews WHERE created_at >= $1 AND canal = 'ia' GROUP BY 1 ORDER BY 2 DESC`,
+       FROM pageviews WHERE created_at >= $1 AND NOT is_bot AND canal = 'ia' GROUP BY 1 ORDER BY 2 DESC`,
     [desde]
   );
   const citacoes = await q(
@@ -285,7 +285,7 @@ async function AbaConversao({ desde, f }: { desde: string; f: Filtros }) {
     [desde, f.cluster, f.isca, f.pagina]
   );
   const [org] = await q<{ sessoes: number }>(
-    `SELECT count(DISTINCT session_id)::int sessoes FROM pageviews WHERE created_at >= $1 AND canal IN ('organico','ia')`,
+    `SELECT count(DISTINCT session_id)::int sessoes FROM pageviews WHERE created_at >= $1 AND NOT is_bot AND canal IN ('organico','ia')`,
     [desde]
   );
   const porIsca = await q(
@@ -350,7 +350,7 @@ async function AbaTop({ desde }: { desde: string }) {
   );
   const visitaSemLead = await q(
     `SELECT p.landing_page pagina, count(DISTINCT p.session_id)::int sessoes
-       FROM pageviews p WHERE p.created_at >= $1 AND p.landing_page IS NOT NULL
+       FROM pageviews p WHERE p.created_at >= $1 AND NOT p.is_bot AND p.landing_page IS NOT NULL
         AND NOT EXISTS (SELECT 1 FROM leads l WHERE l.landing_page = p.landing_page AND l.created_at >= $1)
       GROUP BY 1 ORDER BY 2 DESC LIMIT 20`,
     [desde]

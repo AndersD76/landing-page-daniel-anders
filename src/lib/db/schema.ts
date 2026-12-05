@@ -120,6 +120,12 @@ export const emailSends = pgTable("email_sends", {
  * Sem PII por desenho: nada de IP, nada de user-agent cru, nada de e-mail.
  * O sessionId é aleatório, vive só no sessionStorage do visitante e morre com
  * a aba — não identifica pessoa e não persiste entre visitas.
+ *
+ * Fora deste schema (migrações manuais, gravadas por UPDATE em /api/track):
+ * canal, page_type, cluster (2026-11-18) e is_bot + robo (2026-12-05). Visita
+ * de gente é `NOT is_bot`; robô fica gravado com o nome em `robo`. Não pôr
+ * is_bot aqui: o insert do Drizzle passaria a citar a coluna e falharia nos
+ * segundos entre o deploy e a migração do boot.
  */
 export const pageviews = pgTable(
   "pageviews",

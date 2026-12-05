@@ -21,7 +21,7 @@ export default function PrivacidadePage() {
           Política de Privacidade
         </h1>
         <p className="text-sm text-gray-500 mb-12">
-          Última atualização: 23 de agosto de 2026
+          Última atualização: 5 de dezembro de 2026
         </p>
 
         <div className="flex flex-col gap-8 text-gray-400 leading-relaxed text-sm">
@@ -50,9 +50,25 @@ export default function PrivacidadePage() {
                 você seleciona para gerar a estimativa. Nenhum dado pessoal é exigido.
               </li>
               <li>
-                <strong className="text-foreground">Analytics:</strong> dados anônimos de
-                navegação (páginas visitadas, duração, origem do tráfego) via Google
-                Analytics 4, somente após consentimento explícito.
+                <strong className="text-foreground">Contagem de visitas (sem cookie):</strong>{" "}
+                toda visita às páginas é contada pelo nosso próprio servidor, com ou sem
+                aceite do aviso de cookies. Registramos a página aberta, a página de
+                entrada, o site de origem (só o domínio, como google.com), os parâmetros
+                de campanha (UTM), se a tela é de celular ou computador, a data e a hora,
+                e os usos das ferramentas e botões da página (por exemplo, um clique em
+                pedir orçamento). Para juntar as páginas de uma mesma visita, o navegador
+                sorteia um número
+                aleatório que fica guardado só naquela aba (sessionStorage) e some quando
+                ela é fechada. Não usamos cookie para isso. O seu IP é usado só no
+                momento, para barrar abuso, e não é gravado. A identificação do navegador
+                (user-agent) é lida só para separar visitas de robôs (buscadores e
+                ferramentas automáticas): de robôs gravamos apenas o nome; a de pessoas
+                não é gravada. Nada disso identifica você.
+              </li>
+              <li>
+                <strong className="text-foreground">Analytics de terceiros:</strong> dados
+                de navegação (páginas visitadas, duração, origem do tráfego) via Google
+                Analytics 4, que usa cookies, somente após consentimento explícito.
               </li>
               <li>
                 <strong className="text-foreground">Cookies:</strong> utilizamos apenas
@@ -73,7 +89,8 @@ export default function PrivacidadePage() {
               </li>
               <li>
                 <strong className="text-foreground">Legítimo interesse:</strong> para
-                responder mensagens enviadas pelo formulário de contato.
+                responder mensagens enviadas pelo formulário de contato e para a contagem
+                de visitas sem cookie descrita acima.
               </li>
               <li>
                 <strong className="text-foreground">Execução de contrato:</strong> quando
@@ -114,7 +131,7 @@ export default function PrivacidadePage() {
               </li>
               <li>
                 <strong className="text-foreground">NeonDB:</strong> armazenamento seguro
-                dos dados do formulário.
+                dos dados do formulário e da contagem de visitas.
               </li>
             </ul>
           </section>
@@ -150,6 +167,10 @@ export default function PrivacidadePage() {
             <ul className="list-disc pl-5 flex flex-col gap-2">
               <li>Dados de formulário: mantidos por 2 anos ou até exclusão solicitada.</li>
               <li>Dados de analytics: retidos por 14 meses (padrão GA4), anonimizados.</li>
+              <li>
+                Contagem de visitas: não contém dado pessoal e fica no nosso banco para
+                comparar períodos.
+              </li>
               <li>Cookies: expiram conforme o tipo (sessão ou até 2 anos).</li>
             </ul>
           </section>

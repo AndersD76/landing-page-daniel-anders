@@ -1,11 +1,14 @@
 import { NextRequest, NextResponse } from "next/server";
 import { db } from "@/lib/db";
 import { pageviews, ctaEvents, leads } from "@/lib/db/schema";
-import { sql, gte, desc, countDistinct } from "drizzle-orm";
+import { sql, and, gte, desc, countDistinct } from "drizzle-orm";
 import { verifyToken, verifyAdminCookie, rateLimit, getClientIp } from "@/lib/security";
 
 /** Janela padrão do painel, em dias. */
 const DIAS_PADRAO = 30;
+
+/** Visita de gente: robô fica gravado com is_bot (migração 2026-12-05), fora do schema Drizzle. */
+const soGente = sql`NOT ${pageviews}.is_bot`;
 
 export async function GET(req: NextRequest) {
   const ip = getClientIp(req);
@@ -35,7 +38,7 @@ export async function GET(req: NextRequest) {
             sessoes: countDistinct(pageviews.sessionId),
           })
           .from(pageviews)
-          .where(gte(pageviews.createdAt, desde))
+          .where(and(gte(pageviews.createdAt, desde), soGente))
           .groupBy(sql`1`)
           .orderBy(sql`1`),
 
@@ -46,7 +49,7 @@ export async function GET(req: NextRequest) {
             sessoes: countDistinct(pageviews.sessionId),
           })
           .from(pageviews)
-          .where(gte(pageviews.createdAt, desde))
+          .where(and(gte(pageviews.createdAt, desde), soGente))
           .groupBy(pageviews.path)
           .orderBy(desc(sql`count(*)`))
           .limit(30),
@@ -58,7 +61,7 @@ export async function GET(req: NextRequest) {
             sessoes: countDistinct(pageviews.sessionId),
           })
           .from(pageviews)
-          .where(gte(pageviews.createdAt, desde))
+          .where(and(gte(pageviews.createdAt, desde), soGente))
           .groupBy(sql`1`, sql`2`)
           .orderBy(desc(countDistinct(pageviews.sessionId)))
           .limit(20),
@@ -69,7 +72,7 @@ export async function GET(req: NextRequest) {
             sessoes: countDistinct(pageviews.sessionId),
           })
           .from(pageviews)
-          .where(gte(pageviews.createdAt, desde))
+          .where(and(gte(pageviews.createdAt, desde), soGente))
           .groupBy(pageviews.landingPage)
           .orderBy(desc(countDistinct(pageviews.sessionId)))
           .limit(20),
@@ -101,7 +104,7 @@ export async function GET(req: NextRequest) {
             sessoes: countDistinct(pageviews.sessionId),
           })
           .from(pageviews)
-          .where(gte(pageviews.createdAt, desde)),
+          .where(and(gte(pageviews.createdAt, desde), soGente)),
       ]);
 
     const vistos = cta.find((c) => c.tipo === "visto")?.sessoes ?? 0;

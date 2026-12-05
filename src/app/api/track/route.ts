@@ -2,8 +2,9 @@ import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { db } from "@/lib/db";
 import { pageviews, ctaEvents } from "@/lib/db/schema";
-import { rateLimit, getClientIp } from "@/lib/security";
+import { rateLimit, getClientIp, verifyAdminCookie } from "@/lib/security";
 import { NOMES_EVENTOS } from "@/lib/telemetria/eventos";
+import { nomeDoRobo, rotaMedida } from "@/lib/telemetria/filtro";
 import { executar, temBanco } from "@/lib/ops/sql";
 import { classificarCanal } from "@/lib/seo/taxonomia";
 
@@ -12,9 +13,16 @@ import { classificarCanal } from "@/lib/seo/taxonomia";
  *
  * Grava pageview, evento de CTA e evento da taxonomia no mesmo banco do lead,
  * para responder "qual página gerou dinheiro" com um join em vez de
- * exportação do GA4.
+ * exportação do GA4. Não depende do aviso de cookies: não grava cookie nem
+ * dado pessoal.
+ *
+ * Fica de fora (resposta ok, nada gravado): painel/APIs/_next, o dono logado
+ * no /admin, e eventos e CTAs de robô. O pageview de robô é gravado com
+ * is_bot = true e o nome do robô em `robo`, para não perder o dado de rastreio
+ * sem contá-lo como visita.
  *
  * Privacidade: o IP é usado só para rate limit, em memória, e NÃO é gravado.
+ * O user-agent é lido só para reconhecer robô; de gente ele não é guardado.
  * Nada aqui identifica pessoa.
  */
 
@@ -33,6 +41,8 @@ const pageviewSchema = z.object({
   cluster: curto(40),
   sessionId: z.string().min(8).max(64),
   device: z.enum(["mobile", "desktop"]).optional(),
+  /** navigator.webdriver: o navegador declara que é automatizado */
+  wd: z.boolean().optional(),
 });
 
 const ctaSchema = z.object({
@@ -40,6 +50,7 @@ const ctaSchema = z.object({
   path: z.string().min(1).max(500),
   escopo: z.string().max(150).optional(),
   sessionId: z.string().min(8).max(64),
+  wd: z.boolean().optional(),
 });
 
 const toque = z
@@ -68,6 +79,7 @@ const eventoSchema = z.object({
   device: z.enum(["mobile", "desktop"]).optional(),
   lt: toque,
   ft: toque,
+  wd: z.boolean().optional(),
 });
 
 const corpoSchema = z.union([pageviewSchema, ctaSchema, eventoSchema]);
@@ -91,8 +103,18 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: false }, { status: 400 });
   }
 
+  const d = parsed.data;
+  // Painel, APIs e o dono logado no /admin não são visita.
+  if (!rotaMedida(d.path) || verifyAdminCookie(req.cookies.get("admin_session")?.value)) {
+    return NextResponse.json({ ok: true });
+  }
+  const robo = nomeDoRobo(req.headers.get("user-agent"), d.wd === true);
+  // Evento e CTA de robô não entram no funil; o rastreio fica no pageview marcado.
+  if (robo && d.tipo !== "pageview") {
+    return NextResponse.json({ ok: true });
+  }
+
   try {
-    const d = parsed.data;
     if (d.tipo === "pageview") {
       const canal =
         d.canal ?? classificarCanal({ referrerHost: d.referrerHost, utmSource: d.utmSource, utmMedium: d.utmMedium, hostProprio: "www.andersdev.com.br" });
@@ -117,6 +139,10 @@ export async function POST(req: NextRequest) {
           d.cluster ?? null,
           pv.id,
         ]).catch(() => {});
+        // Migração 2026-12-05: gente fica com o padrão (is_bot = false).
+        if (robo) {
+          await executar(`UPDATE pageviews SET is_bot = true, robo = $1 WHERE id = $2`, [robo, pv.id]).catch(() => {});
+        }
       }
     } else if (d.tipo === "evento") {
       await executar(

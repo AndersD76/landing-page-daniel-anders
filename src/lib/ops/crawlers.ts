@@ -21,6 +21,10 @@ export const BOTS: Array<{ nome: string; padrao: RegExp; familia: Familia; faixa
   { nome: "Applebot", padrao: /Applebot(?!-Extended)/i, familia: "busca" },
   { nome: "Google-Extended", padrao: /Google-Extended/i, familia: "ia-treino" },
   { nome: "Meta-ExternalAgent", padrao: /meta-externalagent/i, familia: "ia-treino" },
+  // Indexador da Meta AI (Chrome completo, executa JS). Desde 27/11/2026 é o
+  // maior rastreador do site e era invisível aqui.
+  { nome: "Meta-WebIndexer", padrao: /meta-webindexer/i, familia: "ia-busca" },
+  { nome: "Meta-ExternalFetcher", padrao: /meta-externalfetcher/i, familia: "ia-busca" },
   { nome: "CCBot", padrao: /CCBot/i, familia: "ia-treino" },
   { nome: "Bytespider", padrao: /Bytespider/i, familia: "ia-treino" },
   { nome: "DuckDuckBot", padrao: /DuckDuckBot/i, familia: "busca" },

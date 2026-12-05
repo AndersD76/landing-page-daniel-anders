@@ -44,14 +44,22 @@ export interface Attribution {
   startedAt: string;
 }
 
+/**
+ * Cópia em memória da sessão da aba. Se o sessionStorage estiver bloqueado,
+ * é ela que mantém o MESMO número entre as páginas da aba (antes, cada leitura
+ * sorteava um número novo e cada página virava uma "sessão").
+ */
+let sessaoEmMemoria: Attribution | null = null;
+
 function read(): Attribution | null {
   if (typeof window === "undefined") return null;
   try {
     const raw = window.sessionStorage.getItem(KEY);
-    return raw ? (JSON.parse(raw) as Attribution) : null;
+    if (raw) return JSON.parse(raw) as Attribution;
   } catch {
-    return null;
+    /* storage bloqueado: vale a cópia em memória */
   }
+  return sessaoEmMemoria;
 }
 
 /** Host do referrer apenas — o caminho completo pode carregar dado de terceiro. */
@@ -102,6 +110,7 @@ export function captureAttribution(): Attribution | null {
   };
 
   gravarFirstTouch(attrib);
+  sessaoEmMemoria = attrib;
   try {
     window.sessionStorage.setItem(KEY, JSON.stringify(attrib));
   } catch {
@@ -172,6 +181,15 @@ export function tipoDispositivo(): "mobile" | "desktop" {
   return window.matchMedia?.("(max-width: 767px)").matches ? "mobile" : "desktop";
 }
 
+/** O navegador declara que é automatizado (Puppeteer, Playwright, Selenium). */
+export function navegadorAutomatizado(): boolean {
+  try {
+    return navigator.webdriver === true;
+  } catch {
+    return false;
+  }
+}
+
 /**
  * Envia um evento para a coleta própria. Nunca lança e nunca bloqueia a
  * navegação: falha de medição não pode atrapalhar quem está lendo.
@@ -181,7 +199,7 @@ export function enviarTrack(payload: Record<string, unknown>): void {
   const a = lerSessao();
   if (!a) return;
 
-  const corpo = JSON.stringify({ ...payload, sessionId: a.sessionId });
+  const corpo = JSON.stringify({ ...payload, sessionId: a.sessionId, wd: navegadorAutomatizado() });
 
   try {
     // sendBeacon sobrevive à navegação; fetch é o plano B.

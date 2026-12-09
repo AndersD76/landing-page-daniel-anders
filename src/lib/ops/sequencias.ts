@@ -1,6 +1,7 @@
 /**
  * Rodada de hora em hora: próximo e-mail de cada sequência (só para quem
- * pediu, com descadastro em 1 clique) e conferência dos pedidos da loja.
+ * pediu, com descadastro em 1 clique), conferência dos pedidos da loja e o
+ * e-mail único da aula grátis (src/lib/ead/aula-gratis.ts).
  * Chamada pelo agendador interno (src/lib/ops/agendador.ts) e pela rota
  * /api/cron/sequencias (reserva).
  */
@@ -9,6 +10,7 @@ import { SEQUENCIAS } from "@/data/sequencias";
 import { enviarEmailSequencia, SITE } from "@/lib/email-crescimento";
 import { escapeHtml } from "@/lib/security";
 import { rodadaPedidos } from "@/lib/loja/pedidos";
+import { rodadaAulaGratis } from "@/lib/ead/aula-gratis";
 
 export async function rodarSequencias() {
   const devidas = await consultar<{ id: number; email: string; nome: string | null; cluster: string; passo: number; created_at: string }>(
@@ -51,5 +53,13 @@ export async function rodarSequencias() {
   } catch (e) {
     await registrarExecucao("loja:pedidos", false, e instanceof Error ? e.message : String(e));
   }
-  return { devidas: devidas.length, enviados, pedidos };
+  // Aula grátis: e-mail único 24 h depois de concluir a 1ª aula, só com consentimento.
+  let aulaGratis = "";
+  try {
+    aulaGratis = await rodadaAulaGratis();
+    await registrarExecucao("loja:aula-gratis", true, aulaGratis);
+  } catch (e) {
+    await registrarExecucao("loja:aula-gratis", false, e instanceof Error ? e.message : String(e));
+  }
+  return { devidas: devidas.length, enviados, pedidos, aulaGratis };
 }

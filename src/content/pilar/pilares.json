@@ -1543,5 +1543,966 @@
     "dependeAutor": false,
     "onda": 1,
     "revisadoEm": "2026-11-18"
+  },
+  {
+    "slug": "guia-melhor-inteligencia-artificial-para-empresas",
+    "tipo": "pilar",
+    "cluster": "automacao-integracao",
+    "consulta": "melhor inteligência artificial para empresas",
+    "consultasSecundarias": [
+      "qual a melhor ia para empresas",
+      "chatgpt, claude ou gemini para empresa",
+      "chatgpt para empresas",
+      "ia para pequenas empresas",
+      "qual ia usar no trabalho"
+    ],
+    "title": "Melhor inteligência artificial para empresas: como escolher",
+    "description": "ChatGPT, Claude, Gemini ou Copilot? Como escolher a IA da empresa pelo trabalho real, com teste de cinco tarefas, ficha de avaliação e regras de dados.",
+    "h1": "Qual é a melhor inteligência artificial para empresas",
+    "respostaDireta": "A melhor inteligência artificial para empresas é a que faz bem as tarefas da sua rotina, se encaixa nas ferramentas que a equipe já usa e tem plano empresarial com regra clara para os seus dados. ChatGPT, Claude, Gemini e Copilot resolvem bem textos e resumos; a diferença aparece na integração, no controle de dados e no teste com casos reais.",
+    "curso": "ia-no-dia-a-dia-da-empresa",
+    "secoes": [
+      {
+        "titulo": "Comece pela tarefa, não pela marca",
+        "paragrafos": [
+          "Perguntar qual é a melhor inteligência artificial para empresas é como perguntar qual é o melhor carro: depende do que vai ser carregado. Na pequena empresa, o grosso do uso cai em quatro trabalhos: escrever (propostas, e-mails, posts), resumir (contratos, relatórios, reuniões), analisar (planilhas e números) e organizar (procedimentos, listas, roteiros). Nesses trabalhos, os assistentes mais conhecidos entregam resultados parecidos quando recebem um bom pedido.",
+          "Os modelos por trás de cada ferramenta mudam a cada poucos meses, e uma lista de \"a melhor IA\" envelhece rápido. O que muda pouco é o resto: onde ficam os arquivos da empresa, quem administra as contas, o que o fornecedor faz com os dados e quanto trabalho de revisão a resposta exige. É por esses critérios que a escolha deve ser feita, e é por isso que este guia propõe um teste com as suas tarefas em vez de um ranking."
+        ]
+      },
+      {
+        "titulo": "Onde cada ferramenta se encaixa",
+        "paragrafos": [
+          "A tabela resume o encaixe de cada assistente pelo ambiente de trabalho da empresa. Ela não diz qual é mais inteligente; diz onde cada um dá menos atrito no dia a dia.",
+          "Se a empresa já paga Google Workspace ou Microsoft 365, comece testando a IA da própria plataforma, porque ela trabalha dentro dos arquivos e e-mails que a equipe já usa. Confira o que a sua edição inclui e o que é complemento pago. Se a empresa não tem um pacote central, ChatGPT e Claude são os pontos de partida mais simples, e vale testar os dois com as mesmas tarefas."
+        ],
+        "tabela": {
+          "colunas": [
+            "Ferramenta",
+            "Onde se encaixa melhor",
+            "Ponto de atenção"
+          ],
+          "linhas": [
+            [
+              "ChatGPT (OpenAI)",
+              "Assistente geral para quem não depende de um pacote de escritório específico; projetos com arquivos e assistentes personalizados para tarefas repetidas",
+              "Conta pessoal e planos Business ou Enterprise seguem regras diferentes de uso dos dados"
+            ],
+            [
+              "Claude (Anthropic)",
+              "Leitura e escrita de textos longos, análise de documentos extensos e projetos com material de referência fixo",
+              "Integração com e-mail, agenda e arquivos depende dos conectores liberados no plano"
+            ],
+            [
+              "Gemini no Google Workspace",
+              "Empresa que já trabalha no Gmail, Drive, Documentos e Planilhas: a IA atua dentro dessas telas",
+              "Os recursos disponíveis dependem da edição do Workspace contratada"
+            ],
+            [
+              "Microsoft 365 Copilot",
+              "Empresa que vive no Outlook, Word, Excel e Teams: a IA usa e-mails, arquivos e reuniões a que o usuário já tem acesso",
+              "Responde com base nas permissões existentes; pasta compartilhada com gente demais aparece nas respostas"
+            ]
+          ],
+          "legenda": "Recursos e planos mudam com frequência. Confira a página oficial de cada fornecedor antes de contratar."
+        }
+      },
+      {
+        "titulo": "Plano pessoal ou plano empresarial: o que muda com os dados",
+        "paragrafos": [
+          "A diferença mais importante entre planos não está na qualidade das respostas, e sim no tratamento dos dados. As páginas oficiais de privacidade dos planos empresariais (ChatGPT Business e Enterprise, Microsoft 365 Copilot, Gemini no Google Workspace e os produtos comerciais da Anthropic, como Claude for Work e a API) declaram que, por padrão, o conteúdo da empresa não é usado para treinar os modelos.",
+          "Nos planos pessoais, a regra é outra: em geral existe uma opção na configuração da conta que decide se as conversas podem ser usadas para melhorar os modelos, e cada funcionário escolhe sozinho. Além disso, a conta pessoal fica com a pessoa quando ela sai da empresa, com todo o histórico de conversas.",
+          "Planos empresariais também trazem administração central: a empresa cria e remove acessos, define o que pode ser compartilhado e paga numa fatura só. Para quem vai colar contrato, proposta ou dado de cliente, essa é a linha de corte. Use plano empresarial e, mesmo nele, cole só o necessário para a tarefa."
+        ]
+      },
+      {
+        "titulo": "O teste das cinco tarefas",
+        "paragrafos": [
+          "Em vez de confiar em comparativos genéricos, faça um teste curto com o trabalho real da empresa. Ele cabe em uma tarde e dá uma resposta que vale para o seu caso."
+        ],
+        "lista": [
+          "Escolha cinco tarefas que se repetem toda semana, de tipos diferentes: uma proposta comercial, uma resposta a reclamação, o resumo de um contrato, a análise de uma planilha de vendas e um procedimento interno.",
+          "Tire nomes, documentos e valores de clientes do material de teste, ou troque por dados fictícios com o mesmo formato.",
+          "Escreva um pedido completo para cada tarefa, com contexto, objetivo e formato da resposta, e use exatamente o mesmo texto em todas as ferramentas.",
+          "Rode as cinco tarefas em cada ferramenta no mesmo dia e guarde as respostas sem o nome da ferramenta, para avaliar sem preferência de marca.",
+          "Dê nota a cada resposta com a ficha de avaliação da seção seguinte e anote quanto tempo de correção cada uma exigiu.",
+          "Fique com a ferramenta que somou mais pontos e use-a por duas semanas nas tarefas reais antes de assinar planos para a equipe inteira."
+        ],
+        "listaOrdenada": true
+      },
+      {
+        "titulo": "Ficha de avaliação para comparar as respostas",
+        "paragrafos": [
+          "O critério de retrabalho costuma decidir a escolha. Uma resposta brilhante que exige meia hora de ajuste perde para uma resposta simples que sai pronta com dois minutos de revisão."
+        ],
+        "tabela": {
+          "colunas": [
+            "Critério",
+            "Pergunta para dar a nota (de 1 a 5)"
+          ],
+          "linhas": [
+            [
+              "Acerto",
+              "As informações estão corretas e batem com o material que você forneceu?"
+            ],
+            [
+              "Aderência ao pedido",
+              "A resposta seguiu o formato, o tamanho e as restrições pedidas?"
+            ],
+            [
+              "Tom",
+              "Soa como a sua empresa fala com o cliente, sem exagero nem frieza?"
+            ],
+            [
+              "Retrabalho",
+              "Quanto você precisou corrigir antes de usar? Pouca correção vale nota alta."
+            ],
+            [
+              "Conferência",
+              "Quando cita números, leis ou fatos, dá para verificar de onde vieram?"
+            ],
+            [
+              "Gestão e dados",
+              "O plano permite administrar contas e tem regra clara de uso dos dados?"
+            ]
+          ],
+          "legenda": "Some as notas por ferramenta. Empate se resolve pelo critério Gestão e dados."
+        }
+      },
+      {
+        "titulo": "Como pedir: o pedido em cinco partes",
+        "paragrafos": [
+          "A mesma ferramenta dá respostas muito diferentes conforme o pedido. Os guias de escrita de pedidos publicados pela OpenAI e pela Anthropic convergem em pontos simples: dar contexto, dizer o objetivo, mostrar o formato esperado e deixar claro o que não fazer. Na prática, isso vira um pedido em cinco partes.",
+          "Um pedido assim para uma proposta fica parecido com: \"Você é o vendedor de uma empresa de manutenção predial. O cliente é um condomínio de 40 apartamentos que pediu manutenção preventiva das bombas d'água. Escreva uma proposta de uma página com escopo, frequência das visitas e condições, em tom cordial e direto. Não invente preço: deixe o campo [valor] para eu preencher. Se faltar informação, liste as perguntas no final.\""
+        ],
+        "lista": [
+          "Papel: quem a IA deve ser naquela tarefa, como um vendedor técnico ou um revisor de contratos.",
+          "Contexto: o que ela precisa saber da empresa, do cliente e da situação, sem dados pessoais desnecessários.",
+          "Tarefa: o que deve ser feito, com um verbo claro (escrever, resumir, comparar, listar).",
+          "Formato: tamanho, estrutura e tom da resposta, de preferência com um modelo do resultado.",
+          "Critérios e limites: o que não pode aparecer, o que ela deve perguntar se faltar informação e como sinalizar dúvida."
+        ],
+        "listaOrdenada": true
+      },
+      {
+        "titulo": "Erros comuns na escolha",
+        "paragrafos": [],
+        "lista": [
+          "Escolher pela fama ou pelo ranking da semana, sem testar com as tarefas da empresa.",
+          "Deixar cada funcionário usar a conta pessoal que preferir, sem saber onde os dados vão parar.",
+          "Assinar o plano mais caro para todos antes de saber quem de fato usa.",
+          "Avaliar a IA com perguntas de curiosidade em vez de trabalho real.",
+          "Aceitar a primeira resposta sem pedir ajuste: a conversa faz parte do método.",
+          "Esperar que a ferramenta resolva um processo que nem as pessoas sabem descrever."
+        ]
+      },
+      {
+        "titulo": "As duas primeiras semanas depois da escolha",
+        "paragrafos": [],
+        "lista": [
+          "Dia 1: crie as contas no plano escolhido só para quem participou do teste e combine o que pode e o que não pode ser colado.",
+          "Dias 2 a 5: cada pessoa usa a IA em duas tarefas reais por dia e guarda os pedidos que funcionaram.",
+          "Dia 6: reúna os melhores pedidos numa biblioteca compartilhada, com um modelo por tarefa.",
+          "Dias 7 a 10: amplie para mais pessoas usando a biblioteca, e não do zero.",
+          "Dias 11 a 14: revise o que deu certo, o que exigiu muita correção e decida se vale ampliar o plano."
+        ],
+        "listaOrdenada": true
+      },
+      {
+        "titulo": "Limites: o que nenhuma ferramenta resolve sozinha",
+        "paragrafos": [
+          "Todas as ferramentas podem inventar fatos com aparência de verdade, o que se chama alucinação. Isso pesa mais em números, leis, datas e nomes. A regra prática é simples: o que vai para o cliente ou para uma decisão passa por uma pessoa que confere a fonte.",
+          "Cálculos também pedem cuidado. Peça à IA a fórmula e confira o resultado na própria planilha, em vez de confiar no número que ela escreve no texto. Informação recente, como regra tributária nova ou preço de fornecedor, deve vir de fonte oficial, não da memória do modelo.",
+          "Por fim, a IA acelera um processo que já existe. Se a empresa não sabe como uma proposta deve ser feita, a IA vai produzir propostas rápidas e inconsistentes. Defina o padrão primeiro e use a IA para segui-lo."
+        ]
+      }
+    ],
+    "valorProprio": {
+      "tipo": "tabela",
+      "descricao": "Ficha de avaliação com seis critérios, teste das cinco tarefas e tabela de encaixe de cada ferramenta pelo ambiente de trabalho"
+    },
+    "faq": [
+      {
+        "pergunta": "Qual é a melhor IA gratuita para usar na empresa?",
+        "resposta": "As versões gratuitas do ChatGPT, do Claude, do Gemini e do Copilot servem para testar o método e para tarefas sem dados da empresa. Para trabalho com contrato, proposta ou dado de cliente, a versão gratuita não é a escolha certa, porque não traz administração central e segue as regras de dados dos planos pessoais."
+      },
+      {
+        "pergunta": "Posso usar a minha conta pessoal do ChatGPT no trabalho?",
+        "resposta": "Para textos públicos e rascunhos sem dados, sim. Para qualquer coisa com dado de cliente, contrato ou informação estratégica, use a conta empresarial definida pela empresa. A conta pessoal fica com você ao sair e o uso das conversas para treino depende da configuração que você escolheu."
+      },
+      {
+        "pergunta": "Vale a pena assinar mais de uma IA?",
+        "resposta": "Para a maioria das pequenas empresas, uma ferramenta bem usada rende mais que três usadas pela metade. Vale ter uma segunda quando há uma tarefa específica em que ela foi claramente melhor no teste das cinco tarefas, como a leitura de documentos longos."
+      },
+      {
+        "pergunta": "A IA pode errar números e fatos?",
+        "resposta": "Pode, e erra com segurança na voz. Confira números na planilha de origem, leis no texto oficial e dados de clientes no sistema da empresa. Peça à IA que indique de onde tirou cada informação e que marque o que é suposição."
+      },
+      {
+        "pergunta": "Em quanto tempo a equipe aprende a usar bem?",
+        "resposta": "O básico, que é pedir com contexto e revisar, se aprende em poucos dias de uso real. O ganho maior vem quando a equipe monta uma biblioteca de pedidos testados para as tarefas que se repetem, o que leva algumas semanas de prática."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Enterprise privacy at OpenAI",
+        "url": "https://openai.com/enterprise-privacy/",
+        "orgao": "OpenAI",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Data, Privacy, and Security for Microsoft 365 Copilot",
+        "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+        "orgao": "Microsoft",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "IA generativa na Central de privacidade do Google Workspace",
+        "url": "https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub?hl=pt-BR",
+        "orgao": "Google",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Is my data used for model training? (produtos comerciais)",
+        "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
+        "orgao": "Anthropic",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Prompt engineering",
+        "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+        "orgao": "OpenAI",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Prompt engineering overview",
+        "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+        "orgao": "Anthropic",
+        "consultadoEm": "2026-12-09"
+      }
+    ],
+    "dependeAutor": false,
+    "onda": 4,
+    "revisadoEm": "2026-12-09"
+  },
+  {
+    "slug": "guia-inteligencia-artificial-no-whatsapp-business",
+    "tipo": "pilar",
+    "cluster": "automacao-integracao",
+    "consulta": "inteligência artificial no whatsapp business",
+    "consultasSecundarias": [
+      "ia no whatsapp business",
+      "atendimento com ia no whatsapp",
+      "como usar ia no atendimento do whatsapp",
+      "chatgpt no whatsapp business",
+      "assistente de ia para whatsapp"
+    ],
+    "title": "Inteligência artificial no WhatsApp Business: guia prático",
+    "description": "Três jeitos de usar IA no WhatsApp da empresa, a base de respostas, quando passar para um humano e o que a política do WhatsApp e a LGPD exigem.",
+    "h1": "Inteligência artificial no WhatsApp Business: como usar no atendimento",
+    "respostaDireta": "Dá para usar inteligência artificial no WhatsApp Business de três jeitos: a IA escreve rascunhos que o atendente revisa e envia, ajuda a montar as respostas rápidas e mensagens automáticas do app, ou responde sozinha por um assistente ligado à API oficial. Comece pelo rascunho revisado e só automatize o que tiver regra clara e saída para um humano.",
+    "curso": "atendimento-e-vendas-com-ia-no-whatsapp",
+    "secoes": [
+      {
+        "titulo": "Os três jeitos de usar IA no WhatsApp da empresa",
+        "paragrafos": [
+          "Os três caminhos não são excludentes. A maioria das pequenas empresas começa pelo primeiro, passa ao segundo quando as respostas ficam estáveis e só chega ao terceiro quando o volume de conversas justifica um assistente automático."
+        ],
+        "tabela": {
+          "colunas": [
+            "Jeito",
+            "Como funciona",
+            "Quando faz sentido",
+            "Cuidado principal"
+          ],
+          "linhas": [
+            [
+              "IA como rascunho do atendente",
+              "O atendente cola a pergunta, sem dados pessoais, numa ferramenta de IA, recebe uma sugestão, ajusta e envia pelo WhatsApp",
+              "Começo de tudo, poucas pessoas atendendo, perguntas variadas",
+              "Não colar nome, telefone ou documento do cliente na IA"
+            ],
+            [
+              "IA para montar os recursos do app",
+              "A IA ajuda a escrever respostas rápidas, mensagem de saudação, mensagem de ausência e descrições do catálogo; o app envia textos fixos",
+              "Perguntas que se repetem e respostas que mudam pouco",
+              "Revisar os textos sempre que preço, prazo ou política mudarem"
+            ],
+            [
+              "Assistente ligado à API oficial",
+              "Um sistema recebe as mensagens pela plataforma do WhatsApp Business, consulta a base de respostas e responde sozinho, com transferência para pessoas",
+              "Volume alto, atendimento fora do horário, triagem antes do atendente",
+              "Exige base de conhecimento, testes, regra de transferência e respeito à política da plataforma"
+            ]
+          ]
+        }
+      },
+      {
+        "titulo": "Antes da IA: as 20 perguntas que mais chegam",
+        "paragrafos": [
+          "Nenhuma IA responde bem o que a empresa nunca escreveu. O primeiro passo é levantar as perguntas que mais chegam, e isso se faz olhando as conversas das últimas semanas. Anote cada pergunta com as palavras do cliente, agrupe as que dizem a mesma coisa e conte quantas vezes cada grupo aparece.",
+          "Em comércio e serviços, a lista costuma juntar preço, prazo, horário, endereço, formas de pagamento, disponibilidade, troca e andamento do pedido. Ao lado de cada grupo, marque quem hoje sabe a resposta certa. Quando a resposta depende de uma pessoa específica, esse é o primeiro ponto a documentar."
+        ]
+      },
+      {
+        "titulo": "Monte a base de respostas aprovadas",
+        "paragrafos": [
+          "A base de respostas é a fonte única do atendimento: o atendente consulta, a IA usa como referência e o assistente automático só responde o que estiver nela. Cada linha tem a pergunta, a resposta aprovada e quem pode alterá-la.",
+          "Use a IA para transformar respostas soltas em textos claros e do mesmo tamanho, mas quem aprova o conteúdo é a pessoa responsável pelo assunto. Preço, prazo e política de troca nunca saem da cabeça da IA."
+        ],
+        "tabela": {
+          "colunas": [
+            "Pergunta do cliente",
+            "Resposta aprovada (modelo)",
+            "Quem pode mudar"
+          ],
+          "linhas": [
+            [
+              "Qual o horário de atendimento?",
+              "Atendemos de [dias], das [hora] às [hora]. Mensagens fora desse horário são respondidas no próximo atendimento.",
+              "Gerente"
+            ],
+            [
+              "Qual o prazo de entrega?",
+              "Para [região], o prazo é de [prazo] após a confirmação do pagamento. Você recebe o código de rastreio por aqui.",
+              "Logística"
+            ],
+            [
+              "Quais as formas de pagamento?",
+              "Aceitamos [formas]. No cartão, parcelamos em até [número] vezes.",
+              "Financeiro"
+            ],
+            [
+              "Posso trocar o produto?",
+              "Sim, em até [prazo] após o recebimento, com o produto sem uso. Me envie o número do pedido que eu explico o passo a passo.",
+              "Gerente"
+            ]
+          ],
+          "legenda": "Os colchetes são preenchidos com os dados reais da empresa antes de usar."
+        }
+      },
+      {
+        "titulo": "Tom de voz: respostas com a cara da empresa",
+        "paragrafos": [
+          "Um guia de tom curto evita que cada atendente, e cada resposta da IA, soe de um jeito. Ele cabe em meia página e deve ser colado no início de todo pedido de rascunho.",
+          "Com esse guia e a base de respostas, o pedido de rascunho fica assim: \"Use o guia de tom e a base abaixo. O cliente perguntou: [pergunta sem dados pessoais]. Escreva uma resposta de até três frases. Se a base não tiver a informação, diga que vai confirmar com a equipe.\""
+        ],
+        "lista": [
+          "Como tratamos o cliente: você, senhor ou pelo nome.",
+          "Tamanho: respostas curtas, de até três frases, com uma pergunta no final quando faltar informação.",
+          "Palavras que usamos e palavras que evitamos.",
+          "Emojis: se usamos, quais e em que situação.",
+          "Como pedimos desculpa e como dizemos não.",
+          "Como encerramos a conversa."
+        ]
+      },
+      {
+        "titulo": "Recursos do WhatsApp Business app que já resolvem muito",
+        "paragrafos": [
+          "Antes de contratar qualquer automação, vale usar bem o que o próprio app oferece. Os recursos abaixo são do WhatsApp Business app e funcionam com textos fixos, que a IA pode ajudar a escrever."
+        ],
+        "lista": [
+          "Respostas rápidas: atalhos para as respostas da base, chamados com uma barra seguida de uma palavra.",
+          "Mensagem de saudação: enviada a quem escreve pela primeira vez ou depois de um período sem conversa.",
+          "Mensagem de ausência: avisa, fora do horário, quando a resposta vai chegar.",
+          "Etiquetas: organizam as conversas por etapa, como novo pedido, aguardando pagamento e pós-venda.",
+          "Catálogo: mostra produtos e serviços com descrição, para o cliente consultar sem perguntar.",
+          "Perfil comercial: endereço, horário e site, que respondem sozinhos parte das perguntas."
+        ]
+      },
+      {
+        "titulo": "Quando passar a conversa para um humano",
+        "paragrafos": [
+          "A regra de transferência vale tanto para o atendente que usa rascunhos quanto para um assistente automático. Defina por escrito quando a conversa sai da IA.",
+          "Na transferência, o cliente precisa saber o que vai acontecer: quem vai responder e em quanto tempo. Uma transferência que deixa a pessoa sem resposta por horas é pior do que não ter automação."
+        ],
+        "lista": [
+          "O cliente pede para falar com uma pessoa.",
+          "Reclamação, pedido de reembolso ou cancelamento.",
+          "Negociação de preço ou condição fora da tabela.",
+          "Pergunta que não está na base de respostas.",
+          "Assunto de saúde, dívida em atraso ou outro tema delicado.",
+          "Duas respostas seguidas sem resolver a dúvida."
+        ]
+      },
+      {
+        "titulo": "Como ligar um assistente de IA à API oficial, passo a passo",
+        "paragrafos": [
+          "Quando o volume justifica um assistente que responde sozinho, o caminho é a WhatsApp Business Platform, a API oficial da Meta, usada direto ou por meio de um provedor. A sequência abaixo reduz o risco de colocar no ar um robô que irrita o cliente."
+        ],
+        "lista": [
+          "Defina o número e a conta que vão para a API oficial e confira com a Meta ou com o provedor o que acontece com o uso atual desse número no app.",
+          "Transforme a base de respostas no material de consulta do assistente, com a data da última revisão em cada item.",
+          "Escreva as instruções do assistente: o que ele faz, o que não faz, o tom e a regra de transferência.",
+          "Teste com conversas antigas, sem dados pessoais, e compare as respostas com o que a equipe responderia.",
+          "Corrija a base onde o assistente errou; muitas vezes o erro está na falta de informação, não na IA.",
+          "Ligue o assistente primeiro num horário ou num tipo de pergunta, com uma pessoa acompanhando.",
+          "Revise toda semana as conversas transferidas e as reclamações, e só então amplie o horário ou os assuntos."
+        ],
+        "listaOrdenada": true
+      },
+      {
+        "titulo": "O que a política do WhatsApp exige",
+        "paragrafos": [
+          "A Política de Mensagens do WhatsApp Business coloca na empresa a responsabilidade pela adesão: só envie mensagem a quem deu o número e espera receber contato, e respeite todo pedido para parar, feito dentro ou fora do WhatsApp. Para experiências automatizadas, a política pede caminhos de escalonamento acessíveis, como a transferência para um atendente humano.",
+          "Na API oficial, a empresa responde livremente dentro da janela de atendimento de 24 horas que se abre quando o cliente escreve. Fora dela, a conversa só pode ser retomada com modelos de mensagem aprovados pela Meta.",
+          "Os termos da plataforma também têm uma regra para provedores de IA: é proibido usar a API do WhatsApp Business para oferecer um assistente de IA de uso geral quando a IA é a funcionalidade principal. Usar IA como apoio ao atendimento da própria empresa é uso auxiliar, mas o enquadramento final é da Meta. Leia os termos atuais antes de contratar uma solução."
+        ]
+      },
+      {
+        "titulo": "LGPD no atendimento com IA",
+        "paragrafos": [
+          "Toda conversa de atendimento tem dado pessoal: nome, telefone e, muitas vezes, endereço e histórico de compras. Ao passar essas conversas por uma ferramenta de IA, a empresa compartilha dados com um fornecedor, que atua como operador. A LGPD pede finalidade clara, uso do mínimo necessário e medidas de segurança (art. 6º).",
+          "Na prática: no rascunho com IA, cole a pergunta sem identificar o cliente. No assistente automático, contrate o fornecedor com contrato que trate de dados pessoais, informe o uso de IA na política de privacidade e nunca peça dado sensível, como informação de saúde, pelo canal automático."
+        ]
+      },
+      {
+        "titulo": "Como medir se a IA está ajudando",
+        "paragrafos": [
+          "Compare semanas equivalentes. Se as transferências por falta de informação caem e as reclamações não sobem, a base está ficando completa."
+        ],
+        "lista": [
+          "Tempo até a primeira resposta, antes e depois.",
+          "Quantas conversas foram transferidas para pessoas, e por quê.",
+          "Respostas corrigidas pela equipe, por assunto da base.",
+          "Reclamações ligadas a respostas automáticas.",
+          "Vendas ou agendamentos fechados pelo WhatsApp no período."
+        ]
+      }
+    ],
+    "valorProprio": {
+      "tipo": "passo-a-passo",
+      "descricao": "Passo a passo para ligar um assistente à API oficial, base de respostas modelo, guia de tom e regras de transferência para humano"
+    },
+    "faq": [
+      {
+        "pergunta": "A IA pode responder sozinha no WhatsApp Business app?",
+        "resposta": "O app foi feito para atendimento por pessoas, com respostas rápidas e mensagens automáticas de texto fixo. A Meta tem lançado recursos de IA no app aos poucos, e eles não aparecem em todas as contas. Para um assistente que responde sozinho, com regras e testes, o caminho estável é a API oficial."
+      },
+      {
+        "pergunta": "Preciso da API oficial para usar IA no atendimento?",
+        "resposta": "Não. O jeito mais simples é usar a IA como rascunho: o atendente pede a sugestão numa ferramenta de IA, revisa e envia pelo app. A API só é necessária quando a resposta precisa sair sem uma pessoa no meio."
+      },
+      {
+        "pergunta": "Posso usar o ChatGPT para responder clientes?",
+        "resposta": "Pode usar para escrever rascunhos que alguém revisa antes de enviar. Não cole nome, telefone ou documento do cliente em conta pessoal; prefira plano empresarial e cole só a pergunta. Respostas sobre preço, prazo e política devem vir da base de respostas aprovada."
+      },
+      {
+        "pergunta": "O que fazer quando a IA responde errado para um cliente?",
+        "resposta": "Corrija com o cliente na mesma conversa, com uma pessoa assumindo o atendimento. Depois, descubra a causa: muitas vezes falta a informação na base ou a regra de transferência não cobriu o caso. Atualize a base antes de seguir."
+      },
+      {
+        "pergunta": "Posso mandar promoção para quem me chamou uma vez?",
+        "resposta": "Só se a pessoa aceitou receber esse tipo de mensagem. A política do WhatsApp exige adesão e respeito a pedidos para parar, e a LGPD pede finalidade clara. Registre quando e como cada pessoa aceitou."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Política de Mensagens do WhatsApp Business",
+        "url": "https://whatsappbusiness.com/pt-br/policy/",
+        "orgao": "WhatsApp",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Termos da Meta para a Plataforma do WhatsApp Business",
+        "url": "https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform",
+        "orgao": "Meta",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Enviar mensagens pela Cloud API",
+        "url": "https://developers.facebook.com/docs/whatsapp/cloud-api/guides/send-messages",
+        "orgao": "Meta for Developers",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Sobre o WhatsApp Business app",
+        "url": "https://faq.whatsapp.com/general/about-the-whatsapp-business-app",
+        "orgao": "WhatsApp",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "WhatsApp Business app",
+        "url": "https://whatsappbusiness.com/pt-br/products/business-app/",
+        "orgao": "WhatsApp",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Lei nº 13.709/2018 (LGPD)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+        "orgao": "Presidência da República",
+        "consultadoEm": "2026-12-09"
+      }
+    ],
+    "dependeAutor": false,
+    "onda": 4,
+    "revisadoEm": "2026-12-09"
+  },
+  {
+    "slug": "guia-automacao-de-processos-com-ia",
+    "tipo": "pilar",
+    "cluster": "automacao-integracao",
+    "consulta": "automação de processos com ia",
+    "consultasSecundarias": [
+      "automação com inteligência artificial",
+      "como usar ia para automatizar processos",
+      "automação com ia sem programar",
+      "n8n com ia",
+      "extrair dados de e-mail com ia"
+    ],
+    "title": "Automação de processos com IA: onde a IA entra no fluxo",
+    "description": "Onde um passo de IA entra num fluxo automático, como extrair dados de e-mails com validação, n8n, Make ou Zapier e quando não usar IA. Exemplo completo.",
+    "h1": "Automação de processos com IA, passo a passo",
+    "respostaDireta": "Automação de processos com IA é colocar um passo de inteligência artificial dentro de um fluxo automático, para fazer o que regra fixa não faz: classificar mensagens, extrair dados de textos, resumir e redigir rascunhos. O resto do processo continua com gatilhos e regras comuns, e a saída da IA passa por validação antes de ser usada.",
+    "curso": "automacao-de-processos-com-ia",
+    "secoes": [
+      {
+        "titulo": "Automação comum e automação com IA: a diferença",
+        "paragrafos": [
+          "Uma automação comum segue regras fixas: quando chega um formulário, copie os campos para a planilha e mande um e-mail de confirmação. Ela é barata, previsível e quase não erra. O problema aparece quando a entrada é texto livre, como um e-mail de cliente, uma mensagem de WhatsApp ou uma nota em PDF. Regra fixa não entende texto escrito de mil jeitos.",
+          "É aí que entra a inteligência artificial. Um passo de IA lê o texto e devolve algo estruturado, como uma categoria, uma lista de campos ou um resumo, e o fluxo segue com regras comuns. A IA não substitui a automação; ela resolve o trecho que a regra não alcança."
+        ],
+        "tabela": {
+          "colunas": [
+            "Situação",
+            "Regra fixa resolve?",
+            "Onde a IA ajuda"
+          ],
+          "linhas": [
+            [
+              "Formulário do site com campos definidos",
+              "Sim",
+              "Não precisa"
+            ],
+            [
+              "E-mail de pedido escrito livremente",
+              "Não",
+              "Extrair cliente, itens, quantidades e prazo"
+            ],
+            [
+              "Mensagens de vários assuntos num canal só",
+              "Em parte, por palavra-chave",
+              "Classificar por assunto e urgência"
+            ],
+            [
+              "Contrato ou relatório longo",
+              "Não",
+              "Resumir em tópicos para quem decide"
+            ],
+            [
+              "Resposta padrão a cliente",
+              "Sim, com texto fixo",
+              "Redigir rascunho personalizado para revisão"
+            ]
+          ]
+        }
+      },
+      {
+        "titulo": "Os quatro trabalhos que a IA faz bem dentro de um fluxo",
+        "paragrafos": [
+          "Dentro de um fluxo, peça à IA um trabalho por vez. Os quatro abaixo cobrem a maior parte dos casos da pequena empresa.",
+          "Decidir, aprovar pagamento, conceder desconto e responder reclamação sem revisão ficam fora dessa lista. São decisões com consequência, e o fluxo deve levá-las a uma pessoa."
+        ],
+        "lista": [
+          "Classificar: dizer a que categoria uma mensagem pertence (pedido, dúvida, reclamação, cobrança) e com que urgência.",
+          "Extrair: tirar de um texto os campos que o sistema precisa, como nome da empresa, CNPJ, itens e data de entrega.",
+          "Resumir: transformar um documento ou uma conversa longa em poucos tópicos, destacando o que exige decisão.",
+          "Redigir: escrever o rascunho de uma resposta, de um relatório ou de uma ficha, para uma pessoa revisar."
+        ]
+      },
+      {
+        "titulo": "Exemplo: do e-mail de pedido à planilha, com rascunho de resposta",
+        "paragrafos": [
+          "Uma distribuidora recebe pedidos por e-mail, cada cliente escrevendo do seu jeito. Hoje uma pessoa lê cada mensagem, digita os itens na planilha de pedidos e responde confirmando. O fluxo com IA faz o mesmo caminho, com a pessoa conferindo em vez de digitar.",
+          "O gatilho é a chegada de um e-mail na caixa de pedidos. O passo de IA recebe o corpo do e-mail e devolve os campos em formato estruturado: cliente, CNPJ, itens com quantidade e unidade, data desejada e observações. Um passo de validação confere se os campos obrigatórios vieram, se o CNPJ tem 14 dígitos e se cada item existe na tabela de produtos. Se tudo passa, o fluxo grava uma linha na planilha com a situação \"a conferir\" e pede à IA um rascunho de confirmação. Se algo falha, o e-mail vai para uma fila de revisão com o motivo.",
+          "A pessoa do comercial abre a planilha, confere a linha, ajusta o rascunho se preciso e envia. O ganho está em trocar digitação por conferência, e o controle continua com a equipe."
+        ],
+        "lista": [
+          "Gatilho: novo e-mail na caixa de pedidos.",
+          "A IA extrai os campos do pedido em formato estruturado.",
+          "A validação confere campos obrigatórios, CNPJ e produtos da tabela.",
+          "Se passou, o fluxo grava a linha na planilha como \"a conferir\".",
+          "A IA escreve o rascunho de confirmação com os itens extraídos.",
+          "Uma pessoa revisa a linha e o rascunho e envia ao cliente.",
+          "Se falhou, o e-mail vai para a fila de revisão com o motivo."
+        ],
+        "listaOrdenada": true
+      },
+      {
+        "titulo": "O pedido de extração que devolve dados prontos",
+        "paragrafos": [
+          "O passo de extração precisa de um pedido que não deixe margem para conversa. Ele diz exatamente quais campos devolver, em que formato e o que fazer quando a informação não está no texto.",
+          "Um modelo de pedido: \"Leia o e-mail abaixo e devolva somente um JSON com os campos cliente, cnpj, itens (lista com produto, quantidade e unidade), data_desejada e observacoes. Use null quando a informação não estiver no texto. Não invente produtos nem quantidades. Não escreva nada fora do JSON.\"",
+          "Algumas APIs de IA têm um modo de saída estruturada que obriga a resposta a seguir um formato definido. Vale usar quando a ferramenta oferece, mas ele garante o formato, não o conteúdo: um CNPJ bem formatado ainda pode estar errado. Por isso a validação vem logo depois."
+        ]
+      },
+      {
+        "titulo": "Validação: a IA erra e o fluxo não pode quebrar em silêncio",
+        "paragrafos": [
+          "Trate a saída da IA como a de um estagiário rápido: útil, mas conferida antes de virar registro oficial. As checagens abaixo cabem em qualquer ferramenta no-code."
+        ],
+        "lista": [
+          "Confira se a resposta é um JSON válido antes de seguir.",
+          "Verifique os campos obrigatórios e trate null como pendência, não como zero.",
+          "Compare valores com cadastros existentes: produto na tabela, cliente na base.",
+          "Barre valores fora do normal, como quantidade acima do maior pedido já registrado.",
+          "Mande para revisão humana tudo que falhar, com o motivo escrito.",
+          "Registre entrada, saída e resultado de cada execução para investigar erros.",
+          "Avise alguém quando o fluxo parar ou quando a fila de revisão crescer."
+        ]
+      },
+      {
+        "titulo": "n8n, Make ou Zapier para o passo de IA",
+        "paragrafos": [
+          "As três ferramentas no-code mais citadas têm passos prontos para chamar modelos de IA e se conectam a e-mail, planilhas e sistemas. A escolha depende mais de quem vai manter o fluxo do que da IA em si.",
+          "Para quem usa Microsoft 365, o Power Automate é a alternativa natural, porque já conversa com Outlook, Excel e SharePoint."
+        ],
+        "tabela": {
+          "colunas": [
+            "Ferramenta",
+            "Perfil",
+            "Ponto de atenção"
+          ],
+          "linhas": [
+            [
+              "n8n",
+              "Pode ser usado na nuvem do fornecedor ou instalado em servidor próprio; aceita trechos de código quando o visual não basta",
+              "Instalação própria exige alguém técnico para atualizar e manter"
+            ],
+            [
+              "Make",
+              "Editor visual de cenários, bom para fluxos com ramificações e muitos passos",
+              "A cobrança acompanha o volume de execuções; calcule com o volume real"
+            ],
+            [
+              "Zapier",
+              "Grande catálogo de integrações prontas e configuração simples para começar",
+              "O custo cresce com o número de tarefas executadas por mês"
+            ]
+          ],
+          "legenda": "Planos e limites mudam; confira a página de cada ferramenta antes de decidir."
+        }
+      },
+      {
+        "titulo": "Quando não usar IA no fluxo",
+        "paragrafos": [],
+        "lista": [
+          "Quando a entrada já é estruturada, como formulário ou planilha com colunas fixas.",
+          "Quando a regra é exata e conhecida, como calcular vencimento ou somar itens.",
+          "Quando o erro é caro e não há como validar a saída antes de agir.",
+          "Quando o volume é tão baixo que conferir à mão custa menos que montar e manter o fluxo.",
+          "Quando o texto tem dado sensível e a empresa não tem contrato adequado com o fornecedor de IA."
+        ]
+      },
+      {
+        "titulo": "O que entra na conta de custo",
+        "paragrafos": [
+          "O custo de um fluxo com IA tem quatro partes: a ferramenta de automação, cobrada por execução ou tarefa; a API de IA, cobrada pelo volume de texto processado; o tempo de quem monta e mantém; e o tempo de revisão humana que continua existindo.",
+          "Faça a conta com o volume real de um mês: quantos e-mails, quantas execuções, quanto texto por execução. Compare com as horas de digitação que deixam de existir. Se a revisão consome quase o mesmo tempo da digitação, o fluxo ainda não está pronto, e o problema costuma estar na validação ou no pedido de extração."
+        ]
+      },
+      {
+        "titulo": "Plano de 30 dias para o primeiro fluxo com IA",
+        "paragrafos": [],
+        "lista": [
+          "Semana 1: escolha um processo frequente, com entrada em texto livre e erro barato, e meça quanto tempo ele consome hoje.",
+          "Semana 1: desenhe o fluxo no papel, com gatilho, passo de IA, validação, destino e fila de revisão.",
+          "Semana 2: monte o fluxo numa ferramenta no-code e teste com mensagens antigas, sem dados pessoais reais quando possível.",
+          "Semana 2: ajuste o pedido de extração até a fila de revisão receber só casos realmente difíceis.",
+          "Semana 3: ligue o fluxo em paralelo ao processo manual e compare os resultados linha a linha.",
+          "Semana 4: desligue o processo manual, mantenha a revisão humana e defina o dono do fluxo e o aviso de falha."
+        ],
+        "listaOrdenada": true
+      },
+      {
+        "titulo": "LGPD e dados de cliente no passo de IA",
+        "paragrafos": [
+          "E-mails e mensagens de cliente têm dados pessoais. Envie ao passo de IA só o texto necessário para a tarefa, use conta empresarial ou API com contrato que trate de dados pessoais e registre o fluxo entre as operações de tratamento da empresa (art. 37 da LGPD). Se o texto pode conter dado sensível, como informação de saúde, trate a exceção antes de mandar para a IA."
+        ]
+      }
+    ],
+    "valorProprio": {
+      "tipo": "exemplo",
+      "descricao": "Exemplo completo de fluxo do e-mail de pedido à planilha, pedido de extração em JSON, checagens de validação e plano de 30 dias"
+    },
+    "faq": [
+      {
+        "pergunta": "Preciso saber programar para automatizar processos com IA?",
+        "resposta": "Não para os primeiros fluxos. n8n, Make e Zapier têm passos prontos para chamar modelos de IA. Programação passa a ajudar quando o volume cresce, quando há muitas exceções ou quando um sistema da empresa não tem integração pronta."
+      },
+      {
+        "pergunta": "Qual IA usar no passo de automação?",
+        "resposta": "Os modelos das grandes empresas de IA resolvem bem classificação, extração e resumo. Escolha pela integração com a ferramenta de automação, pelo contrato de dados e pelo custo no seu volume, e teste com textos reais antes de decidir."
+      },
+      {
+        "pergunta": "A IA pode tomar decisões sozinha no fluxo?",
+        "resposta": "Pode sugerir, mas decisões com consequência, como aprovar crédito, dar desconto ou recusar pedido, devem passar por uma pessoa. Além do risco de erro, a LGPD dá ao titular o direito de pedir revisão de decisões tomadas unicamente com base em tratamento automatizado (art. 20)."
+      },
+      {
+        "pergunta": "O que fazer quando a IA devolve um campo errado?",
+        "resposta": "A validação deve barrar o que for possível conferir, como CNPJ, produto e quantidade. O que passar e estiver errado aparece na revisão humana. Guarde o caso, ajuste o pedido de extração e teste de novo com o mesmo texto."
+      },
+      {
+        "pergunta": "Automação com IA substitui um sistema sob medida?",
+        "resposta": "Para fluxos entre ferramentas que a empresa já usa, muitas vezes basta. Quando o processo vira o centro do negócio, com regras próprias, muitos usuários e dados sensíveis, um sistema sob medida tende a ser mais estável e mais barato por operação."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Choose your n8n",
+        "url": "https://docs.n8n.io/choose-n8n/",
+        "orgao": "n8n",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "What is Zapier?",
+        "url": "https://help.zapier.com/hc/en-us/articles/37518970271245-What-is-Zapier",
+        "orgao": "Zapier",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Documentação do Power Automate",
+        "url": "https://learn.microsoft.com/pt-br/power-automate/",
+        "orgao": "Microsoft",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Prompt engineering",
+        "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+        "orgao": "OpenAI",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Enterprise privacy at OpenAI",
+        "url": "https://openai.com/enterprise-privacy/",
+        "orgao": "OpenAI",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Lei nº 13.709/2018 (LGPD)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+        "orgao": "Presidência da República",
+        "consultadoEm": "2026-12-09"
+      }
+    ],
+    "dependeAutor": false,
+    "onda": 4,
+    "revisadoEm": "2026-12-09"
+  },
+  {
+    "slug": "guia-politica-de-uso-de-ia-na-empresa",
+    "tipo": "pilar",
+    "cluster": "lgpd-legal",
+    "consulta": "política de uso de ia na empresa",
+    "consultasSecundarias": [
+      "posso colocar dados de clientes no chatgpt",
+      "lgpd e inteligência artificial",
+      "modelo de política de uso de ia",
+      "chatgpt e lgpd",
+      "regras de uso de ia para funcionários"
+    ],
+    "title": "Política de uso de IA na empresa: modelo e LGPD",
+    "description": "Modelo de política de uso de IA em uma página, semáforo de dados, o que nunca colar numa IA e os artigos da LGPD que valem para quem usa IA no trabalho.",
+    "h1": "Política de uso de IA na empresa: o que escrever e o que a LGPD pede",
+    "respostaDireta": "Uma política de uso de IA na empresa é um documento curto que diz quais ferramentas são liberadas, que dados nunca podem ser colados, quem revisa o que a IA produz e o que fazer se algo vazar. Na empresa pequena, uma página basta, desde que todos leiam e confirmem a leitura.",
+    "curso": "ia-com-seguranca-lgpd-e-regras-de-uso",
+    "secoes": [
+      {
+        "titulo": "O que acontece com o que você digita numa IA",
+        "paragrafos": [
+          "Quando alguém cola um texto numa ferramenta de IA, esse texto sai do computador da empresa e é processado nos servidores do fornecedor, muitas vezes fora do Brasil. Dependendo do plano e da configuração, ele fica guardado no histórico, pode ficar retido por um período para monitoramento de abuso e, nos planos pessoais, pode ser usado para melhorar os modelos.",
+          "Os planos empresariais e as APIs dos grandes fornecedores declaram que, por padrão, não usam o conteúdo da empresa para treinar modelos. Isso reduz o risco, mas não muda o fato principal: colar dado pessoal numa IA é compartilhar esse dado com um terceiro, e a LGPD vale para essa operação.",
+          "Por isso a política de uso começa pela pergunta \"o que pode ser colado e onde\", e não pela lista de ferramentas da moda."
+        ]
+      },
+      {
+        "titulo": "Os cinco tipos de informação que nunca vão para uma IA pública",
+        "paragrafos": [
+          "Chame de IA pública qualquer ferramenta usada em conta pessoal ou gratuita, sem contrato da empresa com o fornecedor. Nela, estes cinco tipos de informação ficam proibidos."
+        ],
+        "lista": [
+          "Dados pessoais de clientes, funcionários ou fornecedores que permitam identificar alguém: nome com CPF, telefone, endereço, e-mail.",
+          "Dados pessoais sensíveis, como saúde, religião, opinião política, filiação sindical, origem racial ou étnica, vida sexual, dado genético ou biométrico (art. 5º, II, da LGPD).",
+          "Senhas, chaves de acesso, tokens e qualquer credencial de sistema.",
+          "Segredos do negócio: custos, margens, propostas em negociação, estratégia e lista de clientes.",
+          "Documentos com sigilo contratual ou profissional, como contratos com cláusula de confidencialidade e prontuários."
+        ]
+      },
+      {
+        "titulo": "Semáforo de dados para a equipe",
+        "paragrafos": [
+          "Uma tabela simples resolve a maior parte das dúvidas do dia a dia. Deixe-a visível no canal da equipe e no documento da política."
+        ],
+        "tabela": {
+          "colunas": [
+            "Cor",
+            "Tipo de informação",
+            "Regra"
+          ],
+          "linhas": [
+            [
+              "Verde",
+              "Texto público, conteúdo do site, rascunhos sem nomes, ideias de post, dúvidas gerais",
+              "Pode usar em qualquer ferramenta aprovada"
+            ],
+            [
+              "Amarelo",
+              "Documentos internos sem dado pessoal, planilhas com dados anonimizados, procedimentos",
+              "Só em ferramenta com plano empresarial aprovado pela empresa"
+            ],
+            [
+              "Vermelho",
+              "Os cinco tipos da lista anterior",
+              "Não cole. Se a tarefa exigir, fale com o responsável pela política"
+            ]
+          ],
+          "legenda": "Anonimizar é tirar tudo que identifica a pessoa, inclusive combinações como cargo e cidade numa empresa pequena."
+        }
+      },
+      {
+        "titulo": "O que a LGPD diz sobre usar IA com dados pessoais",
+        "paragrafos": [
+          "A LGPD não tem um capítulo sobre inteligência artificial, mas quase todo uso de IA com dado pessoal cai em artigos que já existem. Estes são os principais para a empresa que usa IA no trabalho.",
+          "A Resolução CD/ANPD nº 15/2024 fixou o prazo de três dias úteis para a comunicação de incidente à ANPD, contado do conhecimento do incidente. A Resolução CD/ANPD nº 2/2022 criou regras simplificadas para agentes de tratamento de pequeno porte, com prazos em dobro em algumas obrigações, mas não dispensa a segurança nem a comunicação de incidentes."
+        ],
+        "lista": [
+          "Art. 6º: princípios de finalidade, necessidade e segurança. Use só o dado necessário para a tarefa declarada.",
+          "Art. 7º: toda operação precisa de uma base legal, como execução de contrato, legítimo interesse ou consentimento.",
+          "Art. 11: dado sensível tem regras mais estritas e não deve ir para ferramenta sem contrato e avaliação de risco.",
+          "Art. 20: o titular pode pedir revisão de decisão tomada unicamente com base em tratamento automatizado que afete seus interesses.",
+          "Art. 33: transferência internacional de dados só nos casos previstos, regulamentados pela Resolução CD/ANPD nº 19/2024.",
+          "Art. 37: controlador e operador mantêm registro das operações de tratamento.",
+          "Art. 46: medidas de segurança para proteger os dados de acessos não autorizados e de vazamentos.",
+          "Art. 48: incidente que possa causar risco ou dano relevante deve ser comunicado à ANPD e aos titulares."
+        ]
+      },
+      {
+        "titulo": "Modelo de política de uso de IA em uma página",
+        "paragrafos": [
+          "O modelo abaixo cabe numa página. Troque os colchetes pelos dados da empresa, revise com quem cuida do jurídico e peça que cada pessoa confirme a leitura."
+        ],
+        "lista": [
+          "Objetivo: esta política define como [empresa] usa ferramentas de inteligência artificial no trabalho, para ganhar tempo sem expor dados de clientes, funcionários ou do negócio.",
+          "Ferramentas aprovadas: [lista de ferramentas e planos]. Outras ferramentas só com autorização de [responsável].",
+          "Contas: o trabalho é feito em contas da empresa. Conta pessoal só para conteúdo verde do semáforo.",
+          "O que nunca colar: dados pessoais identificáveis, dados sensíveis, senhas e credenciais, segredos do negócio e documentos sob sigilo.",
+          "Semáforo: verde em qualquer ferramenta aprovada; amarelo só no plano empresarial; vermelho nunca.",
+          "Revisão humana: todo texto que vai para cliente ou que traz contrato, preço, lei ou número passa por uma pessoa que confere a fonte antes do envio.",
+          "Decisões: a IA pode sugerir, mas não decide sozinha sobre crédito, contratação, desconto ou recusa de atendimento.",
+          "Transparência: quando o cliente conversa com um assistente automático, ele é informado e pode pedir uma pessoa.",
+          "Registro: [responsável] mantém a lista de ferramentas, de quem tem acesso e dos processos automatizados com IA.",
+          "Incidentes: quem colar dado indevido ou perceber vazamento avisa [responsável] no mesmo dia, sem punição por avisar.",
+          "Saída de funcionário: os acessos às ferramentas são removidos no último dia de trabalho.",
+          "Revisão da política: a cada seis meses ou quando entrar ferramenta nova."
+        ],
+        "listaOrdenada": true
+      },
+      {
+        "titulo": "Como implantar a política em uma semana",
+        "paragrafos": [],
+        "lista": [
+          "Dia 1: pergunte a cada pessoa quais ferramentas de IA usa e para quê, sem julgamento.",
+          "Dia 2: escolha as ferramentas aprovadas e leia a página de privacidade de cada plano.",
+          "Dia 3: crie as contas empresariais e tire o trabalho das contas pessoais.",
+          "Dia 4: escreva a política a partir do modelo e do semáforo.",
+          "Dia 5: faça um treinamento de meia hora com exemplos do próprio trabalho da equipe.",
+          "Dia 5: colete a confirmação de leitura e marque a próxima revisão."
+        ],
+        "listaOrdenada": true
+      },
+      {
+        "titulo": "Se alguém colou dado de cliente numa IA",
+        "paragrafos": [
+          "Acontece, e o pior cenário é a pessoa esconder. A política deve tornar o aviso simples e sem punição. A partir do aviso, siga estes passos."
+        ],
+        "lista": [
+          "Registre o que foi colado, em qual ferramenta, em qual conta e quando.",
+          "Apague a conversa e, se a ferramenta permitir, peça a exclusão dos dados ao fornecedor.",
+          "Avalie o risco: havia dado sensível, documento ou dado financeiro? Quantas pessoas foram afetadas?",
+          "Se houver risco ou dano relevante aos titulares, comunique a ANPD e os titulares no prazo da regulamentação.",
+          "Corrija a causa: faltou ferramenta empresarial, treinamento ou modelo pronto para a tarefa?"
+        ],
+        "listaOrdenada": true
+      },
+      {
+        "titulo": "Quem responde pelo que a IA escreveu",
+        "paragrafos": [
+          "Para o cliente e para a lei, quem responde é a empresa. Uma proposta com preço errado, uma resposta com informação falsa ou um texto com dado de outro cliente são erros da empresa, mesmo que a IA tenha escrito. A revisão humana não é burocracia: é o ponto em que alguém assume a responsabilidade pelo conteúdo.",
+          "Defina quem revisa o quê. O vendedor confere a proposta, o financeiro confere números e o responsável pela política decide os casos de dúvida."
+        ]
+      },
+      {
+        "titulo": "Limites deste guia",
+        "paragrafos": [
+          "Este guia organiza boas práticas e os artigos da LGPD que se aplicam ao uso de IA. Ele não substitui parecer jurídico. Empresas que tratam dados sensíveis em volume, como clínicas, escolas e escritórios de contabilidade, devem revisar a política com um advogado e considerar um relatório de impacto à proteção de dados."
+        ]
+      }
+    ],
+    "valorProprio": {
+      "tipo": "checklist",
+      "descricao": "Modelo de política de uso de IA em 12 cláusulas, semáforo de dados e passos para quando alguém colar dado indevido"
+    },
+    "faq": [
+      {
+        "pergunta": "Posso colocar dados de clientes no ChatGPT?",
+        "resposta": "Em conta pessoal ou gratuita, não. Em plano empresarial com contrato que trate de dados pessoais, só o mínimo necessário para a tarefa, com base legal definida e registro da operação. Sempre que der, tire nome, documento e contato antes de colar."
+      },
+      {
+        "pergunta": "Preciso pedir consentimento do cliente para usar IA?",
+        "resposta": "Nem sempre. O consentimento é uma das bases legais do art. 7º da LGPD; execução de contrato e legítimo interesse também podem servir, conforme o caso. O que não pode faltar é transparência: informe o uso de IA na política de privacidade. Dado sensível segue as regras mais estritas do art. 11."
+      },
+      {
+        "pergunta": "Empresa pequena precisa de política de uso de IA?",
+        "resposta": "Precisa de regras, e uma página basta. Quanto menor a empresa, maior a chance de cada pessoa usar a ferramenta que quiser, com a própria conta, sem ninguém saber onde os dados estão."
+      },
+      {
+        "pergunta": "O funcionário pode usar a conta pessoal de IA no trabalho?",
+        "resposta": "Só para conteúdo verde do semáforo, como textos públicos e ideias sem dados. Trabalho com documentos e dados da empresa deve ficar em conta empresarial, que a empresa controla e encerra quando a pessoa sai."
+      },
+      {
+        "pergunta": "A IA pode tomar decisões sobre clientes?",
+        "resposta": "Pode apoiar, mas decisões que afetam o cliente, como negar crédito ou atendimento, devem ter revisão humana. O art. 20 da LGPD garante ao titular o direito de pedir revisão de decisões tomadas unicamente com base em tratamento automatizado."
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Lei nº 13.709/2018 (LGPD)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+        "orgao": "Presidência da República",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Resolução CD/ANPD nº 15/2024 (comunicação de incidente de segurança)",
+        "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024",
+        "orgao": "ANPD / Diário Oficial da União",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Resolução CD/ANPD nº 19/2024 (transferência internacional de dados)",
+        "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-19-de-23-de-agosto-de-2024-580095396",
+        "orgao": "ANPD / Diário Oficial da União",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Resolução CD/ANPD nº 2/2022 (agentes de tratamento de pequeno porte)",
+        "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-2-de-27-de-janeiro-de-2022-376562019",
+        "orgao": "ANPD / Diário Oficial da União",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Guia orientativo de segurança da informação para agentes de tratamento de pequeno porte",
+        "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte",
+        "orgao": "ANPD",
+        "consultadoEm": "2026-12-09"
+      },
+      {
+        "titulo": "Enterprise privacy at OpenAI",
+        "url": "https://openai.com/enterprise-privacy/",
+        "orgao": "OpenAI",
+        "consultadoEm": "2026-12-09"
+      }
+    ],
+    "dependeAutor": false,
+    "onda": 4,
+    "revisadoEm": "2026-12-09"
   }
 ]

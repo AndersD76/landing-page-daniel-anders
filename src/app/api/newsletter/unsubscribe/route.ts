@@ -13,13 +13,16 @@ import { executar, temBanco } from "@/lib/ops/sql";
  * POST — o cabeçalho List-Unsubscribe-Post (RFC 8058) que Gmail e Outlook
  *        usam no botão "cancelar inscrição" deles.
  *
- * Descadastrar encerra TODAS as sequências e o opt-in de marketing do lead.
+ * Descadastrar encerra TODAS as sequências, o opt-in de marketing do lead e o
+ * e-mail da aula grátis da conta de aluno.
  */
 async function descadastrar(email: string) {
   await db.update(emailSubscribers).set({ status: "unsubscribed" }).where(eq(emailSubscribers.email, email));
   if (temBanco()) {
     await executar(`UPDATE sequencias_inscricoes SET status = 'cancelada' WHERE email = $1 AND status = 'ativa'`, [email]).catch(() => {});
     await executar(`UPDATE leads SET optin_marketing = false WHERE email = $1`, [email]).catch(() => {});
+    // Conta de aluno: encerra o e-mail da aula grátis (e qualquer outro com consentimento da conta).
+    await executar(`UPDATE ead_users SET descadastrado_em = now() WHERE lower(email) = lower($1) AND descadastrado_em IS NULL`, [email]).catch(() => {});
     await executar(
       `INSERT INTO eventos (nome, path, origem_registro) VALUES ('descadastro_concluido', '/api/newsletter/unsubscribe', 'servidor')`
     ).catch(() => {});

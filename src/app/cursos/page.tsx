@@ -51,7 +51,7 @@ export default function Page() {
                   Ver o curso
                 </Link>
                 <Link href={`/cursos/${c.slug}/aula-gratis`} className="text-sm font-bold text-foreground border border-white/20 px-5 py-2.5 rounded-lg no-underline">
-                  Assistir à aula grátis
+                  Fazer a aula grátis
                 </Link>
               </div>
             </li>

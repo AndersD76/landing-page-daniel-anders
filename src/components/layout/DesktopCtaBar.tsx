@@ -14,7 +14,7 @@ export function DesktopCtaBar() {
 
   return (
     <div
-      className={`fixed bottom-6 left-1/2 -translate-x-1/2 z-[500] hidden md:flex items-center gap-3 bg-surface-black/90 backdrop-blur-xl border border-white/10 rounded-full px-2 py-2 shadow-lg transition-all duration-300 ${
+      className={`desktop-cta-global fixed bottom-6 left-1/2 -translate-x-1/2 z-[500] hidden md:flex items-center gap-3 bg-surface-black/90 backdrop-blur-xl border border-white/10 rounded-full px-2 py-2 shadow-lg transition-all duration-300 ${
         visible
           ? "opacity-100 translate-y-0"
           : "opacity-0 translate-y-4 pointer-events-none"

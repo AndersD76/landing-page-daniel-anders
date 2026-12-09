@@ -10,6 +10,42 @@ import {
 } from "@/lib/db/ead-schema";
 import { getEadUser } from "@/lib/ead/auth";
 import { eq, and, sql } from "drizzle-orm";
+import { consultar } from "@/lib/ops/sql";
+
+/**
+ * Cursos em que o aluno abriu a aula grátis e ainda não comprou. Lido por SQL
+ * direto (a tabela nasce na migração de boot 2026-12-08); se ainda não existir,
+ * a lista volta vazia e a página segue funcionando.
+ */
+async function aulasGratis(userId: number) {
+  try {
+    const linhas = await consultar<{ slug: string; titulo: string; concluida: boolean }>(
+      `SELECT c.slug, c.titulo,
+              EXISTS (
+                SELECT 1 FROM ead_progress p
+                 WHERE p.user_id = g.user_id AND p.completed = true
+                   AND p.lesson_id = (
+                     SELECT l.id FROM ead_lessons l
+                       JOIN ead_modules m ON m.id = l.module_id
+                      WHERE m.course_id = c.id
+                      ORDER BY m.ordem, l.ordem LIMIT 1)
+              ) AS concluida
+         FROM ead_aula_gratis g
+         JOIN ead_courses c ON c.id = g.course_id
+        WHERE g.user_id = $1
+          AND NOT EXISTS (
+            SELECT 1 FROM ead_enrollments e
+             WHERE e.user_id = g.user_id AND e.course_id = g.course_id
+               AND e.revogada_em IS NULL
+               AND (e.expira_em IS NULL OR e.expira_em > now()))
+        ORDER BY g.aberta_em DESC`,
+      [userId],
+    );
+    return linhas.map((l) => ({ slug: l.slug, titulo: l.titulo, concluida: Boolean(l.concluida) }));
+  } catch {
+    return [];
+  }
+}
 
 export async function GET(req: NextRequest) {
   try {
@@ -75,7 +111,9 @@ export async function GET(req: NextRequest) {
       };
     });
 
-    return NextResponse.json({ courses });
+    const gratis = await aulasGratis(payload.userId);
+
+    return NextResponse.json({ courses, gratis });
   } catch (err) {
     console.error("EAD my-courses error:", err);
     return NextResponse.json(

@@ -128,6 +128,46 @@ export async function enviarAlertaInterno(assunto: string, html: string): Promis
   }
 }
 
+/**
+ * E-mail único ligado a algo que a pessoa fez no site (ex.: concluiu a aula
+ * grátis) e para o qual ela deu consentimento à parte. Leva descadastro em 1
+ * clique no rodapé e no cabeçalho List-Unsubscribe. Nunca pede resposta.
+ */
+export async function enviarEmailComDescadastro(p: {
+  para: string;
+  assunto: string;
+  corpoHtml: string;
+  /** por que a pessoa recebe (rodapé) */
+  motivo: string;
+  botao?: { texto: string; href: string };
+}): Promise<boolean> {
+  const r = resend();
+  if (!r) return false;
+  const descadastro = urlDescadastro(p.para);
+  const botao = p.botao
+    ? `<p style="margin:24px 0"><a href="${p.botao.href}" style="display:inline-block;padding:12px 22px;background:#e63946;color:#fff;font-weight:bold;text-decoration:none;border-radius:8px">${escapeHtml(p.botao.texto)}</a></p>`
+    : "";
+  try {
+    await r.emails.send({
+      from: FROM,
+      to: p.para,
+      subject: p.assunto,
+      html: moldura(
+        `${p.corpoHtml}${botao}<p>— Daniel Anders, AndersDev</p>`,
+        `${escapeHtml(p.motivo)} <a href="${descadastro}" style="color:#718096">Não quero mais receber e-mails (cancelar em 1 clique)</a>.`
+      ),
+      headers: {
+        "List-Unsubscribe": `<${descadastro}>`,
+        "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
+      },
+    });
+    return true;
+  } catch (e) {
+    console.error("enviarEmailComDescadastro:", e instanceof Error ? e.message : e);
+    return false;
+  }
+}
+
 /** E-mail transacional ao cliente (compra, acesso, lembrete de pagamento). Nunca pede resposta. */
 export async function enviarTransacional(p: { para: string; assunto: string; corpoHtml: string; botao?: { texto: string; href: string } }): Promise<boolean> {
   const r = resend();

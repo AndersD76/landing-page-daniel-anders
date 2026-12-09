@@ -276,6 +276,12 @@
   }
 }
 
+/* Player do curso: sem as barras genéricas do site (a oferta do curso fica sem nada por cima). */
+body:has([data-page-type="player"]) .mobile-cta-global,
+body:has([data-page-type="player"]) .desktop-cta-global {
+  display: none;
+}
+
 /* Página com barra de isca no celular esconde a barra genérica (uma barra só). */
 body:has([data-barra-isca]) .mobile-cta-global {
   display: none;

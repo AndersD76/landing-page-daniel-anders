@@ -35,6 +35,7 @@ function RegistroContent() {
   const [senha, setSenha] = useState("");
   const [telefone, setTelefone] = useState("");
   const [empresa, setEmpresa] = useState("");
+  const [optin, setOptin] = useState(false);
 
   async function handleRegister(e: React.FormEvent) {
     e.preventDefault();
@@ -45,7 +46,7 @@ function RegistroContent() {
       const res = await fetch("/api/ead/register", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ nome, email, senha, telefone, empresa }),
+        body: JSON.stringify({ nome, email, senha, telefone, empresa, consentimentoEmail: optin }),
       });
 
       const data = await res.json();
@@ -135,7 +136,7 @@ function RegistroContent() {
               </h1>
               <p className="text-sm text-gray mb-8">
                 {mode === "register"
-                  ? "Cadastre-se para acessar os cursos gratuitos."
+                  ? "Com a conta de aluno, a 1ª aula de cada curso abre grátis. A mesma conta serve para comprar depois."
                   : "Entre com sua conta para continuar estudando."}
               </p>
 
@@ -194,10 +195,10 @@ function RegistroContent() {
                       id="senha"
                       type="password"
                       required
-                      minLength={6}
+                      minLength={8}
                       value={senha}
                       onChange={(e) => setSenha(e.target.value)}
-                      placeholder="Minimo 6 caracteres"
+                      placeholder="Mínimo 8 caracteres"
                       className="w-full bg-white/[0.04] border border-white/[0.08] rounded-lg px-4 py-3 text-sm text-foreground placeholder:text-gray-600 focus:outline-none focus:border-brand/40 transition-colors"
                     />
                   </div>
@@ -241,6 +242,14 @@ function RegistroContent() {
                       className="w-full bg-white/[0.04] border border-white/[0.08] rounded-lg px-4 py-3 text-sm text-foreground placeholder:text-gray-600 focus:outline-none focus:border-brand/40 transition-colors"
                     />
                   </div>
+
+                  <label className="flex items-start gap-2 text-xs text-gray cursor-pointer">
+                    <input type="checkbox" checked={optin} onChange={(e) => setOptin(e.target.checked)} className="mt-0.5" />
+                    <span>
+                      Quero receber por e-mail o resumo do curso completo depois da aula grátis. Opcional, cancelo em 1
+                      clique quando quiser.
+                    </span>
+                  </label>
 
                   <button
                     type="submit"

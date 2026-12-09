@@ -24,7 +24,9 @@
     "conteudo:validar": "tsx scripts/conteudo/validar-lote.ts",
     "conteudo:fontes": "tsx scripts/conteudo/verificar-fontes.ts",
     "conteudo:gate": "tsx scripts/conteudo/relatorio-gate.ts",
-    "producao:gerar": "tsx scripts/producao/gerar-conteudo.ts"
+    "producao:gerar": "tsx scripts/producao/gerar-conteudo.ts",
+    "test:crescimento": "tsx scripts/teste-crescimento.ts",
+    "preverificar": "npm run test:crescimento"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.1.0",

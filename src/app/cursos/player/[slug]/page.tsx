@@ -1,10 +1,13 @@
 "use client";
 
-import { useEffect, useState, useCallback } from "react";
+import { useEffect, useState, useCallback, useRef } from "react";
 import { useRouter, useParams } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import DOMPurify from "isomorphic-dompurify";
+import type { Oferta } from "@/lib/ead/aula-gratis";
+import { OfertaCurso } from "@/components/ead/OfertaCurso";
+import { rastrear } from "@/lib/telemetria/cliente";
 
 interface LessonSummary {
   id: number;
@@ -29,6 +32,11 @@ interface CourseData {
   modules: Module[];
   allCompleted: boolean;
   hasFinalExam: boolean;
+  /** 1ª aula do 1º módulo: aberta para quem tem conta de aluno */
+  aulaGratisId: number | null;
+  /** matrícula paga e válida; sem ela só a aula grátis abre */
+  matriculado: boolean;
+  oferta: Oferta | null;
 }
 
 interface LessonDetail {
@@ -57,6 +65,9 @@ export default function PlayerPage() {
   const [marking, setMarking] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [error, setError] = useState("");
+  /** título da aula paga que o aluno sem matrícula tentou abrir */
+  const [bloqueio, setBloqueio] = useState<string | null>(null);
+  const ofertaVista = useRef(false);
 
   const allLessons = course
     ? course.modules
@@ -80,7 +91,13 @@ export default function PlayerPage() {
 
         if (res.status === 401) {
           localStorage.removeItem("ead_user");
-          router.push("/cursos/registro");
+          router.push(`/cursos/${slug}/aula-gratis`);
+          return;
+        }
+
+        if (res.status === 402) {
+          setLessonDetail(null);
+          setBloqueio("");
           return;
         }
 
@@ -92,6 +109,7 @@ export default function PlayerPage() {
         if (!res.ok) return;
 
         const data = await res.json();
+        setBloqueio(null);
         setLessonDetail({ ...data.lesson, completed: data.completed });
 
         // Update completion status in the course sidebar
@@ -126,6 +144,17 @@ export default function PlayerPage() {
       }
 
       const data = await res.json();
+      const acesso: { logado: boolean; matriculado: boolean; concluidas: number[] } =
+        data.acesso ?? { logado: true, matriculado: true, concluidas: [] };
+
+      // Sem sessão: a porta de entrada é a página da aula grátis (conta + login).
+      if (!acesso.logado) {
+        localStorage.removeItem("ead_user");
+        router.replace(`/cursos/${slug}/aula-gratis`);
+        return;
+      }
+      const concluidas = new Set(acesso.concluidas);
+
       const modules: Module[] = (data.modules || []).map(
         (mod: {
           id: number;
@@ -155,7 +184,7 @@ export default function PlayerPage() {
               titulo: l.titulo,
               duracao: l.duracao,
               ordem: l.ordem ?? 0,
-              completed: false,
+              completed: concluidas.has(l.id),
             }),
           ),
         }),
@@ -168,24 +197,32 @@ export default function PlayerPage() {
         modules,
         allCompleted: false,
         hasFinalExam: false,
+        aulaGratisId: data.aulaGratisId ?? null,
+        matriculado: acesso.matriculado,
+        oferta: data.oferta ?? null,
       };
 
-      setCourse(courseData);
-
-      // Select initial lesson: first one
       const all = modules
         .sort((a, b) => a.ordem - b.ordem)
         .flatMap((m) => m.lessons.sort((a, b) => a.ordem - b.ordem));
+      courseData.allCompleted = all.length > 0 && all.every((l) => l.completed);
 
+      setCourse(courseData);
+
+      // Aula inicial: quem comprou continua da primeira não concluída; quem
+      // não comprou abre a aula grátis.
       if (all.length > 0 && !currentLessonId) {
-        setCurrentLessonId(all[0].id);
+        const inicial = acesso.matriculado
+          ? (all.find((l) => !l.completed) ?? all[0])
+          : (all.find((l) => l.id === courseData.aulaGratisId) ?? all[0]);
+        setCurrentLessonId(inicial.id);
       }
     } catch {
-      setError("Erro de conexao.");
+      setError("Erro de conexão.");
     } finally {
       setLoading(false);
     }
-  }, [slug, currentLessonId]);
+  }, [slug, currentLessonId, router]);
 
   useEffect(() => {
     fetchCourse();
@@ -237,6 +274,9 @@ export default function PlayerPage() {
       if (res.ok) {
         // Update lesson detail
         setLessonDetail({ ...lessonDetail, completed: true });
+        if (course && !course.matriculado) {
+          setTimeout(() => document.getElementById("oferta-curso")?.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
+        }
 
         // Update sidebar
         setCourse((prev) => {
@@ -269,10 +309,41 @@ export default function PlayerPage() {
     }
   }
 
-  function selectLesson(lesson: LessonSummary) {
-    setCurrentLessonId(lesson.id);
-    setSidebarOpen(false);
+  function aulaBloqueada(lesson: LessonSummary): boolean {
+    return !!course && !course.matriculado && lesson.id !== course.aulaGratisId;
   }
+
+  function selectLesson(lesson: LessonSummary) {
+    setSidebarOpen(false);
+    if (aulaBloqueada(lesson)) {
+      // Aula paga para quem não comprou: mostra a oferta, sem pedir a aula.
+      setCurrentLessonId(lesson.id);
+      setLessonDetail(null);
+      setBloqueio(lesson.titulo);
+      return;
+    }
+    setBloqueio(null);
+    setCurrentLessonId(lesson.id);
+  }
+
+  const modoGratis = !!course && !course.matriculado;
+  const mostrarOferta = modoGratis && !!course?.oferta && (bloqueio !== null || !!lessonDetail);
+
+  // Evento "oferta_curso_vista" uma vez, quando a oferta entra na tela.
+  useEffect(() => {
+    if (!mostrarOferta || ofertaVista.current) return;
+    const el = document.getElementById("oferta-curso");
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const obs = new IntersectionObserver((entradas) => {
+      if (entradas.some((e) => e.isIntersecting) && !ofertaVista.current) {
+        ofertaVista.current = true;
+        rastrear("oferta_curso_vista", { curso: slug, origem: bloqueio !== null ? "aula-bloqueada" : "aula-gratis" });
+        obs.disconnect();
+      }
+    });
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, [mostrarOferta, bloqueio, slug, lessonDetail?.id]);
 
   const completedCount = allLessons.filter((l) => l.completed).length;
   const progressPercent =
@@ -303,7 +374,7 @@ export default function PlayerPage() {
   }
 
   return (
-    <div className="min-h-screen bg-surface-black flex flex-col">
+    <div className="min-h-screen bg-surface-black flex flex-col" data-page-type="player" data-cluster="cursos">
       {/* TOP BAR */}
       <header className="border-b border-white/[0.04] bg-surface-black/90 backdrop-blur-md sticky top-0 z-nav">
         <div className="flex items-center justify-between px-4 md:px-6 py-3">
@@ -438,11 +509,14 @@ export default function PlayerPage() {
                         .sort((a, b) => a.ordem - b.ordem)
                         .map((lesson) => {
                           const isActive = currentLessonId === lesson.id;
+                          const trancada = aulaBloqueada(lesson);
+                          const gratis = modoGratis && lesson.id === course.aulaGratisId;
 
                           return (
                             <button
                               key={lesson.id}
                               onClick={() => selectLesson(lesson)}
+                              aria-label={trancada ? `${lesson.titulo} (aula do curso completo)` : undefined}
                               className={`text-left px-3 py-2 rounded-lg text-sm transition-colors flex items-center gap-2.5 cursor-pointer ${
                                 isActive
                                   ? "bg-brand/10 text-brand"
@@ -456,6 +530,21 @@ export default function PlayerPage() {
                                     : "border-white/[0.12]"
                                 }`}
                               >
+                                {trancada && (
+                                  <svg
+                                    width="9"
+                                    height="9"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    strokeWidth="2.5"
+                                    className="text-gray-600"
+                                    aria-hidden="true"
+                                  >
+                                    <rect x="5" y="11" width="14" height="10" rx="2" />
+                                    <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                                  </svg>
+                                )}
                                 {lesson.completed && (
                                   <svg
                                     width="8"
@@ -470,7 +559,12 @@ export default function PlayerPage() {
                                   </svg>
                                 )}
                               </span>
-                              <span className="truncate">{lesson.titulo}</span>
+                              <span className={`truncate ${trancada ? "text-gray-600" : ""}`}>{lesson.titulo}</span>
+                              {gratis && (
+                                <span className="ml-auto shrink-0 text-[0.65rem] font-bold tracking-[1px] uppercase text-brand bg-brand/10 px-2 py-0.5 rounded-full">
+                                  Grátis
+                                </span>
+                              )}
                             </button>
                           );
                         })}
@@ -494,6 +588,25 @@ export default function PlayerPage() {
           {loadingLesson ? (
             <div className="flex items-center justify-center h-full">
               <div className="text-gray">Carregando aula...</div>
+            </div>
+          ) : bloqueio !== null && course.oferta ? (
+            <div className="max-w-3xl mx-auto px-4 sm:px-6 md:px-8 py-8 md:py-12">
+              <OfertaCurso
+                oferta={course.oferta}
+                concluiu={allLessons.some((l) => l.id === course.aulaGratisId && l.completed)}
+                bloqueada={bloqueio || allLessons[currentIndex]?.titulo || "seguinte"}
+              />
+              {course.aulaGratisId && (
+                <button
+                  onClick={() => {
+                    const g = allLessons.find((l) => l.id === course.aulaGratisId);
+                    if (g) selectLesson(g);
+                  }}
+                  className="text-sm text-gray hover:text-brand transition-colors cursor-pointer"
+                >
+                  Voltar para a aula grátis
+                </button>
+              )}
             </div>
           ) : lessonDetail ? (
             <div className="max-w-3xl mx-auto px-4 sm:px-6 md:px-8 py-8 md:py-12">
@@ -541,7 +654,7 @@ export default function PlayerPage() {
                     disabled={marking}
                     className="w-full sm:w-auto bg-brand text-white font-bold py-3 px-8 rounded-full text-sm hover:scale-[1.02] transition-transform shadow-brand-sm disabled:opacity-50 cursor-pointer"
                   >
-                    {marking ? "Salvando..." : "Marcar como concluida"}
+                    {marking ? "Salvando..." : "Marcar como concluída"}
                   </button>
                 </div>
               )}
@@ -559,9 +672,14 @@ export default function PlayerPage() {
                     >
                       <polyline points="20 6 9 17 4 12" />
                     </svg>
-                    Aula concluida
+                    Aula concluída
                   </div>
                 </div>
+              )}
+
+              {/* Oferta do curso completo no fim da aula grátis */}
+              {mostrarOferta && course.oferta && (
+                <OfertaCurso oferta={course.oferta} concluiu={lessonDetail.completed} />
               )}
 
               {/* Navigation */}

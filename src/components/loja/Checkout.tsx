@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { attributionPayload } from "@/lib/attribution";
 import { rastrear } from "@/lib/telemetria/cliente";
 
@@ -18,6 +18,22 @@ export function Checkout(props: { tipo: "curso" | "projeto"; slug: string; preco
   const [aceite, setAceite] = useState(false);
   const [estado, setEstado] = useState<"ocioso" | "enviando">("ocioso");
   const [erro, setErro] = useState("");
+  // Aluno já logado (ex.: veio da aula grátis): nome e e-mail da conta já vêm
+  // preenchidos e a senha pedida é a da conta (o checkout confere).
+  const [conta, setConta] = useState<{ nome: string; email: string } | null>(null);
+  useEffect(() => {
+    if (props.tipo !== "curso") return;
+    let vivo = true;
+    fetch("/api/ead/me")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => {
+        if (vivo && j?.user?.email) setConta({ nome: String(j.user.nome ?? ""), email: String(j.user.email) });
+      })
+      .catch(() => {});
+    return () => {
+      vivo = false;
+    };
+  }, [props.tipo]);
   const campo = "w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2.5 text-sm text-foreground focus:outline-none focus:border-brand";
 
   async function enviar(e: React.FormEvent<HTMLFormElement>) {
@@ -61,14 +77,23 @@ export function Checkout(props: { tipo: "curso" | "projeto"; slug: string; preco
 
   return (
     <form onSubmit={enviar} className="space-y-4" aria-label="Pagamento">
-      <div className="grid sm:grid-cols-2 gap-3">
-        <input name="nome" required minLength={3} placeholder="Nome completo" className={campo} autoComplete="name" data-pii />
-        <input name="email" type="email" required placeholder="E-mail" className={campo} autoComplete="email" data-pii />
+      {conta && (
+        <p className="text-sm text-gray">
+          Você está na sua conta de aluno. O curso libera nela: use a senha desta conta.
+        </p>
+      )}
+      <div className="grid sm:grid-cols-2 gap-3" key={conta ? "conta" : "nova"}>
+        <input name="nome" required minLength={3} placeholder="Nome completo" className={campo} autoComplete="name" defaultValue={conta?.nome} data-pii />
+        <input name="email" type="email" required placeholder="E-mail" className={campo} autoComplete="email" defaultValue={conta?.email} data-pii />
         <input name="doc" required inputMode="numeric" placeholder="CPF ou CNPJ (para a cobrança)" className={campo} data-pii />
         <input name="telefone" inputMode="tel" placeholder="Celular (opcional)" className={campo} autoComplete="tel" data-pii />
       </div>
       {props.tipo === "curso" && (
-        <input name="senha" type="password" required minLength={8} placeholder="Crie uma senha para acessar o curso (mín. 8)" className={campo} autoComplete="new-password" />
+        conta ? (
+          <input name="senha" type="password" required placeholder="Senha da sua conta de aluno" className={campo} autoComplete="current-password" />
+        ) : (
+          <input name="senha" type="password" required minLength={8} placeholder="Crie uma senha para acessar o curso (mín. 8)" className={campo} autoComplete="new-password" />
+        )
       )}
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
 

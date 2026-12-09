@@ -132,6 +132,8 @@ export const paginaConteudoSchema = z.object({
   faq: z.array(faqSchema).default([]),
   fontes: z.array(fonteSchema).default([]),
   iscaId: z.string().optional(),
+  /** curso da loja que resolve o tema da página (slug de src/data/cursos) */
+  curso: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/).optional(),
   /** true = depende de experiência, número ou decisão do autor → rascunho, não publica */
   dependeAutor: z.boolean().default(false),
   notaAutor: z.string().optional(),

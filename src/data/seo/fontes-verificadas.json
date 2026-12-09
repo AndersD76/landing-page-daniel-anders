@@ -604,6 +604,16 @@
   "status": 200,
   "em": "2026-12-02"
  },
+ "https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub?hl=pt-BR": {
+  "ok": true,
+  "status": 200,
+  "em": "2026-12-09"
+ },
+ "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy": {
+  "ok": true,
+  "status": 200,
+  "em": "2026-12-09"
+ },
  "https://learn.microsoft.com/en-us/office/dev/scripts/overview/excel": {
   "ok": true,
   "status": 200,
@@ -679,6 +689,11 @@
   "status": 200,
   "em": "2026-11-19"
  },
+ "https://openai.com/enterprise-privacy/": {
+  "ok": true,
+  "status": 200,
+  "em": "2026-12-09"
+ },
  "https://opensource.org/osd": {
   "ok": true,
   "status": 200,
@@ -708,6 +723,11 @@
   "ok": true,
   "status": 200,
   "em": "2026-11-19"
+ },
+ "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training": {
+  "ok": true,
+  "status": 200,
+  "em": "2026-12-09"
  },
  "https://reactnative.dev/docs/getting-started": {
   "ok": true,
@@ -1039,6 +1059,11 @@
   "status": 200,
   "em": "2026-11-19"
  },
+ "https://whatsappbusiness.com/pt-br/policy/": {
+  "ok": true,
+  "status": 200,
+  "em": "2026-12-09"
+ },
  "https://whatsappbusiness.com/pt-br/products/business-app/": {
   "ok": true,
   "status": 200,
@@ -1078,6 +1103,11 @@
   "ok": true,
   "status": 200,
   "em": "2026-11-19"
+ },
+ "https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform": {
+  "ok": true,
+  "status": 200,
+  "em": "2026-12-09"
  },
  "https://www.gov.br/anpd": {
   "ok": true,

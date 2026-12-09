@@ -11,6 +11,7 @@
 
 import { getIsca } from "@/data/iscas";
 import { getCluster } from "@/lib/seo/taxonomia";
+import { getCurso } from "@/lib/cursos";
 import type { PaginaConteudo, TipoConteudo } from "./schema";
 import { contarPalavras, frases, semAcento, tokens } from "./texto";
 import fontesVerificadas from "@/data/seo/fontes-verificadas.json";
@@ -250,6 +251,9 @@ export function avaliarPagina(p: PaginaConteudo): ResultadoQualidade {
 
   const isca = getIsca(p.iscaId) ?? getIsca(getCluster(p.cluster)?.isca);
   c.push({ id: "isca-presente", ok: !!isca, detalhe: isca?.id });
+
+  // Curso ligado à página: tem que existir na loja (link quebrado não publica).
+  if (p.curso) c.push({ id: "curso-existe", ok: !!getCurso(p.curso), detalhe: p.curso });
 
   if (p.tipo === "glossario") c.push({ id: "glossario-exemplo", ok: !!p.glossario, detalhe: "bloco glossario obrigatório" });
   if (p.tipo === "modelo") c.push({ id: "modelo-previa", ok: !!p.modelo, detalhe: "bloco modelo obrigatório" });

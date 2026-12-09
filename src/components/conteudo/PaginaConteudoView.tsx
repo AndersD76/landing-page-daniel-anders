@@ -5,6 +5,8 @@ import { IscaCard, BarraIscaMobile } from "@/components/iscas/IscaContextual";
 import { CapturaEmail } from "@/components/iscas/CapturaEmail";
 import { AUTOR, ORGANIZACAO, SITE_URL } from "@/data/autor";
 import { getCluster } from "@/lib/seo/taxonomia";
+import { getCurso, totalAulas } from "@/lib/cursos";
+import { brl, GARANTIA_CURSO_DIAS, parcela } from "@/lib/loja/catalogo";
 import {
   linksNoAr,
   ROTA_POR_TIPO,
@@ -256,8 +258,60 @@ function BlocoTipo({ p }: { p: PaginaAvaliada }) {
   return null;
 }
 
+/**
+ * Curso da loja que resolve o tema (campo `curso` da página). Preço, parcelas,
+ * carga e aulas vêm do JSON do curso e do catálogo, nunca do texto da página.
+ */
+function BlocoCurso({ slug, posicao }: { slug: string; posicao: "topo" | "fim" }) {
+  const c = getCurso(slug);
+  if (!c) return null;
+  if (posicao === "topo") {
+    return (
+      <p className="text-sm mt-1">
+        <span className="text-gray">Curso sobre o tema: </span>
+        <Link href={`/cursos/${c.slug}`} className="text-brand underline" data-track="cta_produto_clicado" data-track-source="guia-topo">
+          {c.titulo}
+        </Link>
+        <span className="text-gray"> (1ª aula grátis)</span>
+      </p>
+    );
+  }
+  return (
+    <aside className="glass-card border border-brand/40 mb-10" aria-labelledby="curso-relacionado">
+      <p className="text-xs font-bold tracking-[3px] text-brand uppercase mb-2">Curso da AndersDev</p>
+      <h2 id="curso-relacionado" className="font-heading text-xl md:text-2xl font-bold text-foreground mb-2">
+        {c.titulo}
+      </h2>
+      <p className="text-gray leading-relaxed mb-3">{c.subtitulo}</p>
+      <p className="text-sm text-gray mb-5">
+        {c.cargaHoraria} · {totalAulas(c)} aulas em {c.modulos.length} módulos · {brl(c.preco)} à vista ou {parcela(c.preco)} no
+        cartão · garantia de {GARANTIA_CURSO_DIAS} dias
+      </p>
+      <div className="flex flex-wrap gap-3">
+        <Link
+          href={`/cursos/${c.slug}/aula-gratis`}
+          data-track="cta_produto_clicado"
+          data-track-source="guia-aula-gratis"
+          className="text-sm font-bold text-white bg-brand px-5 py-2.5 rounded-lg no-underline hover:bg-brand-bright"
+        >
+          Fazer a 1ª aula grátis
+        </Link>
+        <Link
+          href={`/cursos/${c.slug}`}
+          data-track="cta_produto_clicado"
+          data-track-source="guia-curso"
+          className="text-sm font-bold text-foreground border border-white/20 px-5 py-2.5 rounded-lg no-underline"
+        >
+          Ver o curso
+        </Link>
+      </div>
+    </aside>
+  );
+}
+
 export function PaginaConteudoView({ p }: { p: PaginaAvaliada }) {
   const cluster = getCluster(p.cluster)!;
+  const curso = p.curso ? getCurso(p.curso) : undefined;
   const hub = HUB_POR_TIPO[p.tipo];
   const links = linksNoAr(p);
   const meio = Math.ceil(p.secoes.length / 2);
@@ -284,6 +338,17 @@ export function PaginaConteudoView({ p }: { p: PaginaAvaliada }) {
       author: { "@type": "Person", "@id": AUTOR.id, name: AUTOR.nome, url: AUTOR.url },
       publisher: { "@type": "Organization", "@id": ORGANIZACAO.id, name: ORGANIZACAO.nome, logo: { "@type": "ImageObject", url: ORGANIZACAO.logo } },
       about: cluster.nome,
+      ...(curso
+        ? {
+            mentions: {
+              "@type": "Course",
+              name: curso.titulo,
+              description: curso.subtitulo,
+              url: `${SITE_URL}/cursos/${curso.slug}`,
+              provider: { "@type": "Organization", "@id": ORGANIZACAO.id, name: ORGANIZACAO.nome },
+            },
+          }
+        : {}),
       ...(p.fontes.length ? { citation: p.fontes.filter((f) => !f.url.startsWith("/")).map((f) => f.url) } : {}),
     },
     {
@@ -354,6 +419,7 @@ export function PaginaConteudoView({ p }: { p: PaginaAvaliada }) {
               {p.isca.nome}
             </Link>
           </p>
+          {curso && <BlocoCurso slug={curso.slug} posicao="topo" />}
         </header>
 
         {p.secoes.length > 2 && (
@@ -387,6 +453,8 @@ export function PaginaConteudoView({ p }: { p: PaginaAvaliada }) {
         {p.secoes.slice(meio).map((s, i) => (
           <SecaoView key={i + meio} s={s} i={i + meio} />
         ))}
+
+        {curso && <BlocoCurso slug={curso.slug} posicao="fim" />}
 
         {p.faq.length > 0 && (
           <section id="perguntas-frequentes" className="mb-10 scroll-mt-24">

@@ -22,6 +22,13 @@ interface EnrolledCourse {
   pedidoId: number | null;
 }
 
+/** Curso em que o aluno abriu a aula grátis e ainda não comprou. */
+interface AulaGratis {
+  slug: string;
+  titulo: string;
+  concluida: boolean;
+}
+
 /** Garantia de 7 dias: reembolso pedido pelo próprio aluno, sem falar com ninguém. */
 function BotaoReembolso({ pedidoId }: { pedidoId: number }) {
   const [estado, setEstado] = useState<"" | "confirmar" | "ok" | string>("");
@@ -53,6 +60,7 @@ function BotaoReembolso({ pedidoId }: { pedidoId: number }) {
 export default function MeusCursosPage() {
   const router = useRouter();
   const [courses, setCourses] = useState<EnrolledCourse[]>([]);
+  const [gratis, setGratis] = useState<AulaGratis[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
@@ -74,6 +82,7 @@ export default function MeusCursosPage() {
 
         const data = await res.json();
         setCourses(data.courses || []);
+        setGratis(data.gratis || []);
       } catch {
         setError("Erro de conexao. Tente novamente.");
       } finally {
@@ -95,6 +104,44 @@ export default function MeusCursosPage() {
             Meus <span className="text-brand">Cursos</span>
           </h1>
 
+          {!loading && !error && gratis.length > 0 && (
+            <section className="max-w-3xl mb-10" aria-labelledby="aulas-gratis-titulo">
+              <h2 id="aulas-gratis-titulo" className="font-heading text-xl font-bold text-foreground mb-4">
+                Aulas grátis
+              </h2>
+              <ul className="flex flex-col gap-3">
+                {gratis.map((g) => (
+                  <li key={g.slug} className="glass-card flex flex-col sm:flex-row sm:items-center gap-4">
+                    <div className="flex-1">
+                      <p className="font-bold text-foreground">{g.titulo}</p>
+                      <p className="text-sm text-gray">
+                        {g.concluida
+                          ? "Aula 1 concluída. As outras aulas abrem com a compra do curso."
+                          : "A aula 1 está liberada na sua conta."}
+                      </p>
+                    </div>
+                    <div className="flex items-center gap-3 shrink-0">
+                      <Link
+                        href={`/cursos/player/${g.slug}`}
+                        className="text-sm font-bold text-foreground border border-white/20 px-4 py-2 rounded-full no-underline"
+                      >
+                        {g.concluida ? "Rever a aula" : "Continuar a aula"}
+                      </Link>
+                      <Link
+                        href={`/comprar/curso/${g.slug}`}
+                        data-track="cta_produto_clicado"
+                        data-track-source="meus-cursos-aula-gratis"
+                        className="text-sm font-bold text-white bg-brand px-4 py-2 rounded-full no-underline"
+                      >
+                        Comprar o curso
+                      </Link>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           {loading ? (
             <div className="flex flex-col gap-4 max-w-3xl">
               {[1, 2, 3].map((i) => (
@@ -112,7 +159,7 @@ export default function MeusCursosPage() {
             <div className="glass-card max-w-xl">
               <p className="text-brand">{error}</p>
             </div>
-          ) : courses.length === 0 ? (
+          ) : courses.length === 0 && gratis.length > 0 ? null : courses.length === 0 ? (
             <div className="glass-card text-center py-16 max-w-xl mx-auto">
               <div className="text-4xl font-mono text-brand/30 mb-4">
                 {"{ }"}

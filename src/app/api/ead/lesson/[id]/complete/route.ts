@@ -1,16 +1,16 @@
 import { NextRequest, NextResponse } from "next/server";
-import { matriculaValida } from "@/lib/ead/acesso";
 import { db } from "@/lib/db";
-import {
-  eadLessons,
-  eadModules,
-  eadEnrollments,
-  eadProgress,
-} from "@/lib/db/ead-schema";
+import { eadProgress } from "@/lib/db/ead-schema";
 import { getEadUser } from "@/lib/ead/auth";
 import { verifyCsrf } from "@/lib/ead/csrf";
+import { decidirAcesso, infoAula, podeAbrir, registrarAbertura, registrarEvento, STATUS_ACESSO } from "@/lib/ead/aula-gratis";
 import { eq, and } from "drizzle-orm";
 
+/**
+ * Marca a aula como concluída. Vale para aula de curso com matrícula e para a
+ * aula grátis de quem tem conta de aluno — é essa conclusão que o painel conta
+ * como "usou" (ead_progress).
+ */
 export async function POST(
   req: NextRequest,
   { params }: { params: Promise<{ id: string }> },
@@ -37,50 +37,19 @@ export async function POST(
       );
     }
 
-    const [lesson] = await db
-      .select({ id: eadLessons.id, moduleId: eadLessons.moduleId })
-      .from(eadLessons)
-      .where(eq(eadLessons.id, lessonId))
-      .limit(1);
-
-    if (!lesson) {
+    const info = await infoAula(lessonId, payload.userId);
+    if (!info) {
       return NextResponse.json(
         { error: "Aula não encontrada." },
         { status: 404 },
       );
     }
 
-    // Verificar modulo e curso
-    const [mod] = await db
-      .select({ courseId: eadModules.courseId })
-      .from(eadModules)
-      .where(eq(eadModules.id, lesson.moduleId))
-      .limit(1);
-
-    if (!mod) {
+    const acesso = decidirAcesso({ logado: true, matriculado: info.matriculado, aulaGratis: info.gratis });
+    if (!podeAbrir(acesso)) {
       return NextResponse.json(
-        { error: "Módulo não encontrado." },
-        { status: 404 },
-      );
-    }
-
-    // Verificar matrícula
-    const [enrollment] = await db
-      .select({ id: eadEnrollments.id })
-      .from(eadEnrollments)
-      .where(
-        and(
-          eq(eadEnrollments.userId, payload.userId),
-          eq(eadEnrollments.courseId, mod.courseId),
-          matriculaValida(),
-        ),
-      )
-      .limit(1);
-
-    if (!enrollment) {
-      return NextResponse.json(
-        { error: "Você não está matriculado neste curso." },
-        { status: 403 },
+        { error: "Esta aula faz parte do curso completo.", comprar: `/comprar/curso/${info.cursoSlug}` },
+        { status: STATUS_ACESSO[acesso] },
       );
     }
 
@@ -109,6 +78,12 @@ export async function POST(
       completed: true,
       completedAt: new Date(),
     });
+
+    if (acesso === "gratis") {
+      // A linha de abertura garante o e-mail de 24 h mesmo se a aula foi aberta antes da migração.
+      await registrarAbertura(payload.userId, info.courseId);
+      await registrarEvento("aula_gratis_concluida", info.cursoSlug);
+    }
 
     return NextResponse.json({
       success: true,

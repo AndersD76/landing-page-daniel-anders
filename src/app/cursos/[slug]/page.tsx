@@ -9,6 +9,7 @@ import { aulaGratis, getCurso, listarCursos, totalAulas } from "@/lib/cursos";
 import { brl, GARANTIA_CURSO_DIAS } from "@/lib/loja/catalogo";
 import { AUTOR, ORGANIZACAO, SITE_URL } from "@/data/autor";
 import { avaliacoesPublicas } from "@/lib/cursos/avaliacoes";
+import { paginasNoAr } from "@/lib/conteudo";
 
 /** Avaliações novas aparecem sem novo deploy. */
 export const revalidate = 3600;
@@ -37,6 +38,8 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const gratis = aulaGratis(c);
   const avaliacoes = await avaliacoesPublicas(c.slug);
   const comprar = `/comprar/curso/${c.slug}`;
+  // Guias no ar que apontam para este curso (campo `curso` do conteúdo).
+  const guias = paginasNoAr().filter((g) => g.curso === c.slug);
   const url = `${SITE_URL}/cursos/${c.slug}`;
   const garantia = `Garantia de ${GARANTIA_CURSO_DIAS} dias: se não servir, você pede o reembolso em "Meus cursos" com um clique e o valor volta pelo mesmo meio de pagamento.`;
 
@@ -91,9 +94,12 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <h1 className="font-heading text-3xl md:text-5xl font-bold leading-tight mb-4">{c.titulo}</h1>
             <p className="text-xl text-foreground/90 mb-4">{c.subtitulo}</p>
             <p className="text-gray leading-relaxed mb-6">{c.descricao}</p>
-            <Link href={`/cursos/${c.slug}/aula-gratis`} className="inline-block text-sm font-bold text-foreground border border-white/20 px-5 py-2.5 rounded-lg no-underline mb-10">
-              Assistir à 1ª aula grátis: {gratis.titulo}
-            </Link>
+            <div className="mb-10">
+              <Link href={`/cursos/${c.slug}/aula-gratis`} className="inline-block text-sm font-bold text-foreground border border-white/20 px-5 py-2.5 rounded-lg no-underline">
+                Fazer a 1ª aula grátis: {gratis.titulo}
+              </Link>
+              <p className="text-xs text-gray mt-2">Com uma conta de aluno grátis, sem cartão. A mesma conta serve para comprar depois.</p>
+            </div>
 
             <section className="mb-10">
               <h2 className="font-heading text-2xl font-bold mb-4">Ao final, você consegue</h2>
@@ -158,6 +164,21 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                   ))}
                 </ul>
                 <p className="text-xs text-gray mt-2">Avaliações de alunos que concluíram o curso, publicadas com autorização.</p>
+              </section>
+            )}
+
+            {guias.length > 0 && (
+              <section className="mb-10">
+                <h2 className="font-heading text-xl font-bold mb-3">Guias gratuitos sobre o tema</h2>
+                <ul className="space-y-2">
+                  {guias.map((g) => (
+                    <li key={g.url}>
+                      <Link href={g.url} className="text-brand underline">
+                        {g.h1}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </section>
             )}
 

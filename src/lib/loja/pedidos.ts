@@ -176,11 +176,13 @@ export async function sincronizarPedido(id: number): Promise<Pedido | null> {
   if (novo === "pago") {
     // O valor da cobrança tem que bater com o pedido (parcelado: a 1ª parcela confirma a compra).
     if (cob.externalReference !== `adev-pedido-${p.id}`) return p;
+    // paid_at = dia do pagamento no Asaas, não a hora da conferência (até 1 h depois).
+    const pagoEm = asaas.momentoPagamento(cob).toISOString();
     const [ok] = await consultar<{ id: number }>(
-      `UPDATE pedidos SET status = 'pago', paid_at = now(), atualizado_em = now() WHERE id = $1 AND status IN ('pendente','vencido') RETURNING id`,
-      [p.id]
+      `UPDATE pedidos SET status = 'pago', paid_at = $2::timestamptz, atualizado_em = now() WHERE id = $1 AND status IN ('pendente','vencido') RETURNING id`,
+      [p.id, pagoEm]
     );
-    if (ok) await entregar({ ...p, status: "pago" });
+    if (ok) await entregar({ ...p, status: "pago", paid_at: pagoEm });
   } else {
     await executar(`UPDATE pedidos SET status = $1, atualizado_em = now() WHERE id = $2`, [novo, p.id]);
   }
@@ -212,7 +214,7 @@ async function entregar(p: Pedido) {
     await enviarTransacional({
       para: p.cliente_email,
       assunto: `Seu acesso ao curso: ${p.item_nome}`,
-      corpoHtml: `<p>Olá, ${escapeHtml(p.cliente_nome.split(" ")[0])}!</p><p>Pagamento confirmado. O curso <strong>${escapeHtml(p.item_nome)}</strong> já está liberado por 12 meses, com ${c ? c.modulos.length : ""} módulos, quiz e certificado.</p><p>Entre com o e-mail desta mensagem e a senha que você criou na compra. Se o curso não servir para você, a garantia de ${GARANTIA_CURSO_DIAS} dias vale até ${new Date(Date.now() + GARANTIA_CURSO_DIAS * 86400_000).toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" })}: o reembolso é pedido em "Meus cursos", com um clique.</p>`,
+      corpoHtml: `<p>Olá, ${escapeHtml(p.cliente_nome.split(" ")[0])}!</p><p>Pagamento confirmado. O curso <strong>${escapeHtml(p.item_nome)}</strong> já está liberado por 12 meses, com ${c ? c.modulos.length : ""} módulos, quiz e certificado.</p><p>Entre com o e-mail desta mensagem e a senha que você criou na compra. Se o curso não servir para você, a garantia de ${GARANTIA_CURSO_DIAS} dias vale até ${new Date(new Date(p.paid_at ?? Date.now()).getTime() + GARANTIA_CURSO_DIAS * 86400_000).toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" })}: o reembolso é pedido em "Meus cursos", com um clique.</p>`,
       botao: { texto: "Começar o curso", href: `${SITE}/cursos/meus-cursos` },
     });
     await enviarTransacional({
@@ -288,19 +290,42 @@ async function reembolsar(p: Pedido): Promise<{ ok: boolean; motivo?: string }> 
     console.error(`[loja] estorno ${p.id}:`, e instanceof Error ? e.message : e);
     return { ok: false, motivo: "O estorno não foi aceito agora. Tente de novo em alguns minutos." };
   }
-  await executar(`UPDATE pedidos SET status = 'estornado', reembolsado_em = now(), atualizado_em = now() WHERE id = $1`, [p.id]);
+  await registrarEstorno(p);
+  return { ok: true };
+}
+
+/** Estorno (pelo site ou visto no Asaas): o pedido sai de pago e o curso deixa de estar liberado. Uma vez só. */
+async function registrarEstorno(p: Pedido, props: Record<string, unknown> = {}): Promise<boolean> {
+  const [ok] = await consultar<{ id: number }>(
+    `UPDATE pedidos SET status = 'estornado', reembolsado_em = now(), atualizado_em = now() WHERE id = $1 AND status = 'pago' RETURNING id`,
+    [p.id]
+  );
+  if (!ok) return false;
   if (p.tipo === "curso" && p.ead_user_id)
     await executar(
       `UPDATE ead_enrollments SET revogada_em = now() WHERE user_id = $1 AND course_id = (SELECT id FROM ead_courses WHERE slug = $2)`,
       [p.ead_user_id, p.item_slug]
     );
-  await executar(`INSERT INTO eventos (nome, props, origem_registro) VALUES ('reembolso_concluido', $1, 'servidor')`, [JSON.stringify({ pedido: p.id })]).catch(() => {});
-  return { ok: true };
+  await executar(`INSERT INTO eventos (nome, props, origem_registro) VALUES ('reembolso_concluido', $1, 'servidor')`, [JSON.stringify({ pedido: p.id, ...props })]).catch(() => {});
+  return true;
+}
+
+/**
+ * Pedido pago também muda depois: chargeback do cartão, ou estorno/arrependimento
+ * feito direto no Asaas, fora do site. Se o Asaas diz estornado, vale o mesmo
+ * que o estorno pelo site.
+ */
+async function conferirEstorno(p: Pedido): Promise<boolean> {
+  if (p.status !== "pago" || !p.asaas_payment_id) return false;
+  const cob = await asaas.obterCobranca(p.asaas_payment_id).catch(() => null);
+  if (!cob || cob.externalReference !== `adev-pedido-${p.id}` || asaas.traduzirStatus(cob.status) !== "estornado") return false;
+  return registrarEstorno(p, { origem: "asaas", status_asaas: cob.status });
 }
 
 /**
  * Rodada de hora em hora: confere pedidos pendentes no Asaas e manda UM
- * lembrete automático de pagamento a quem gerou a cobrança e não pagou.
+ * lembrete automático de pagamento a quem gerou a cobrança e não pagou;
+ * reconfere os pagos dos últimos 60 dias (estorno/chargeback feito no Asaas).
  */
 export async function rodadaPedidos(): Promise<string> {
   const pend = await consultar<Pedido>(
@@ -328,6 +353,12 @@ export async function rodadaPedidos(): Promise<string> {
       }
     }
   }
+  // Pagos dos últimos 60 dias (garantia de 7 dias e chargeback do cartão): estorno no Asaas tira o pedido de "pago".
+  const pagosRecentes = await consultar<Pedido>(
+    `SELECT * FROM pedidos WHERE status = 'pago' AND asaas_payment_id IS NOT NULL AND paid_at > now() - interval '60 days' ORDER BY id LIMIT 200`
+  );
+  let estornos = 0;
+  for (const p of pagosRecentes) if (await conferirEstorno(p)) estornos++;
   // Ativação: comprou o curso há 3+ dias e ainda não concluiu nenhuma aula.
   const parados = await consultar<Pedido>(
     "SELECT p.* FROM pedidos p WHERE p.tipo = 'curso' AND p.status = 'pago' AND p.ativacao_enviada_em IS NULL " +
@@ -357,5 +388,8 @@ export async function rodadaPedidos(): Promise<string> {
       await executar("UPDATE pedidos SET ativacao_enviada_em = now() WHERE id = $1", [pa.id]);
     }
   }
-  return pend.length + " pendentes conferidos, " + pagos + " pagos, " + lembretes + " lembretes, " + ativacoes + " ativações";
+  return (
+    pend.length + " pendentes conferidos, " + pagos + " pagos, " + lembretes + " lembretes, " +
+    pagosRecentes.length + " pagos reconferidos, " + estornos + " estornos, " + ativacoes + " ativações"
+  );
 }

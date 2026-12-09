@@ -80,6 +80,25 @@ export interface Cobranca {
   invoiceUrl?: string;
   externalReference?: string;
   installment?: string | null;
+  /** Só o dia (AAAA-MM-DD, horário de Brasília). */
+  clientPaymentDate?: string | null;
+  confirmedDate?: string | null;
+  paymentDate?: string | null;
+}
+
+/**
+ * Quando o cliente pagou. O Asaas devolve só o dia: clientPaymentDate (Pix e
+ * cartão), confirmedDate (cartão) e paymentDate (no cartão é o dia do crédito,
+ * até 30 dias depois — por isso vem por último). Conferido no mesmo dia: a hora
+ * da conferência. Conferido depois (rodada da madrugada, servidor fora do ar):
+ * o fim daquele dia — o dia certo e nunca antes do pagamento real, então a
+ * garantia de 7 dias não encurta. Sem data do Asaas: agora.
+ */
+export function momentoPagamento(cob: Pick<Cobranca, "clientPaymentDate" | "confirmedDate" | "paymentDate">, agora = new Date()): Date {
+  const dia = [cob.clientPaymentDate, cob.confirmedDate, cob.paymentDate].find((d) => /^\d{4}-\d{2}-\d{2}/.test(String(d ?? "")));
+  if (!dia) return agora;
+  const fimDoDia = new Date(`${dia.slice(0, 10)}T23:59:59.999-03:00`);
+  return fimDoDia < agora ? fimDoDia : agora;
 }
 
 /**

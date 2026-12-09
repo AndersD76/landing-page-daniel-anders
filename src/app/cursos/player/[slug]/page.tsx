@@ -68,6 +68,8 @@ export default function PlayerPage() {
   /** título da aula paga que o aluno sem matrícula tentou abrir */
   const [bloqueio, setBloqueio] = useState<string | null>(null);
   const ofertaVista = useRef(false);
+  /** coluna da aula: no desktop ela rola sozinha, com a lista de aulas fixa ao lado */
+  const conteudoRef = useRef<HTMLDivElement>(null);
 
   const allLessons = course
     ? course.modules
@@ -235,6 +237,13 @@ export default function PlayerPage() {
     }
   }, [currentLessonId, fetchLesson]);
 
+  // Aula nova começa do topo: com a lista de aulas sempre à vista no desktop,
+  // o aluno troca de aula no meio da leitura. No celular a coluna não rola
+  // sozinha (quem rola é a página), então isto não muda nada lá.
+  useEffect(() => {
+    conteudoRef.current?.scrollTo({ top: 0 });
+  }, [currentLessonId]);
+
   // Check if quiz exists for this course (to show "Fazer Prova Final" button)
   useEffect(() => {
     if (!course) return;
@@ -373,8 +382,11 @@ export default function PlayerPage() {
     );
   }
 
+  // No desktop o player ocupa a altura da tela: a lista de aulas (com cadeado e
+  // selo "Grátis") fica fixa à esquerda com rolagem própria e só a aula rola.
+  // No celular a página rola como antes e a lista abre pelo menu.
   return (
-    <div className="min-h-screen bg-surface-black flex flex-col" data-page-type="player" data-cluster="cursos">
+    <div className="min-h-screen md:h-screen bg-surface-black flex flex-col" data-page-type="player" data-cluster="cursos">
       {/* TOP BAR */}
       <header className="border-b border-white/[0.04] bg-surface-black/90 backdrop-blur-md sticky top-0 z-nav">
         <div className="flex items-center justify-between px-4 md:px-6 py-3">
@@ -584,7 +596,7 @@ export default function PlayerPage() {
         )}
 
         {/* MAIN CONTENT */}
-        <div className="flex-1 overflow-y-auto">
+        <div ref={conteudoRef} className="flex-1 overflow-y-auto">
           {loadingLesson ? (
             <div className="flex items-center justify-center h-full">
               <div className="text-gray">Carregando aula...</div>
